@@ -1,0 +1,103 @@
+{
+ "potential": "ZFS_Fe",
+ "structure": "bcc",
+ "n_params": 28,
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "host": "tc-dgx001",
+ "torch": "2.11.0+cu128",
+ "torch_cuda": "12.8",
+ "slurm_job_id": "8958528",
+ "settings": {
+  "EAM_SURF_NEWTON": "30,4,14",
+  "EAM_TARGET_SET": "franken_v3",
+  "gsfe_points": 17,
+  "relax_layers": [
+   8,
+   16
+  ],
+  "batches": [
+   512
+  ],
+  "cap_s": 3600.0
+ },
+ "cold_s": 68.72548260493204,
+ "b1": [
+  {
+   "B": 1,
+   "chunk": 1,
+   "eval8_s": 18.535605205688626,
+   "eval16_s": 45.17947712820023,
+   "cpu_surf_s": 0.0,
+   "total_s": 63.71508233388886,
+   "per_cand_s": 63.71508233388886,
+   "per_cand_gpu_only_s": 63.71508233388886,
+   "a0_spread": 0.0,
+   "sfe_row0": 1014.9773386914896,
+   "sfe_finite": 1,
+   "sfe_spread": 0.0,
+   "peak_mem_GB": 0.15050496
+  },
+  {
+   "B": 1,
+   "chunk": 1,
+   "eval8_s": 18.496154225897044,
+   "eval16_s": 45.23989262105897,
+   "cpu_surf_s": 0.0,
+   "total_s": 63.736046846956015,
+   "per_cand_s": 63.736046846956015,
+   "per_cand_gpu_only_s": 63.736046846956015,
+   "a0_spread": 0.0,
+   "sfe_row0": 1014.9773386914896,
+   "sfe_finite": 1,
+   "sfe_spread": 0.0,
+   "peak_mem_GB": 0.15050496
+  },
+  {
+   "B": 1,
+   "chunk": 1,
+   "eval8_s": 18.593279727734625,
+   "eval16_s": 45.20956314401701,
+   "cpu_surf_s": 0.0,
+   "total_s": 63.802842871751636,
+   "per_cand_s": 63.802842871751636,
+   "per_cand_gpu_only_s": 63.802842871751636,
+   "a0_spread": 0.0,
+   "sfe_row0": 1014.9773386914896,
+   "sfe_finite": 1,
+   "sfe_spread": 0.0,
+   "peak_mem_GB": 0.15050496
+  }
+ ],
+ "latency_s": 63.736046846956015,
+ "gpu_vs_cpu_pct": {
+  "a0": 0.0,
+  "E_coh": 2.075867985793469e-14,
+  "C11": 0.0,
+  "C12": 0.0,
+  "C44": 5.009636885514514e-09,
+  "S100": -2.7842217793652165e-13,
+  "S110": -8.344856377522535e-13,
+  "S111": -1.358686310579962e-13,
+  "VFE": -3.79374544542342e-11,
+  "SFE": 0.0
+ },
+ "gpu_vs_cpu_max_abs_pct": 5.009636885514514e-09,
+ "batches": [
+  {
+   "B": 512,
+   "chunk": 512,
+   "eval8_s": 102.16026475885883,
+   "eval16_s": 287.64921346399933,
+   "cpu_surf_s": 0.0,
+   "total_s": 389.80947822285816,
+   "per_cand_s": 0.7613466371540198,
+   "per_cand_gpu_only_s": 0.7613466371540198,
+   "a0_spread": 0.0,
+   "sfe_row0": 1014.9773386913321,
+   "sfe_finite": 512,
+   "sfe_spread": 0.0,
+   "peak_mem_GB": 68.514516992,
+   "valid": true
+  }
+ ]
+}

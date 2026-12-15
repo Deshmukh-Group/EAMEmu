@@ -1,0 +1,2 @@
+element,paper_id,doi,crystal_structure,eam_alloy_file,element_index,rep_a0,rep_E_coh,rep_C11,rep_C12,rep_C44,rep_B,rep_mass_amu,notes
+Cu,Mishin2001,10.1103/PhysRevB.63.224106,fcc,Cu01.eam.alloy,0,3.615,-3.540,169.9,122.6,76.2,138.367,63.546,"Mishin-Mehl-Papaconstantopoulos-Voter-Kress 2001 Cu, Phys. Rev. B 63, 224106. LAMMPS setfl from NIST IPR (C. Becker 2009 conversion)."

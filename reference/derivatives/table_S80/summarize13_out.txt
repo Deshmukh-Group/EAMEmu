@@ -1,0 +1,118 @@
+ZJW Cu   from adaudit\out            entries  140 own-FD  112
+ZJW Mo   from adaudit\out            entries  200 own-FD  160
+ZJW W    from adaudit\out            entries  200 own-FD  160
+ZFS Cr   from adaudit\out            entries  180 own-FD  144
+ZFS Fe   from adaudit\out            entries  150 own-FD  120
+ZFS Ni   from adaudit\out            entries  150 own-FD  120
+ZJW Au   from adaudit2\out_100_4_14  entries  140 own-FD  112
+ZJW Ag   from adaudit2\out           entries  140 own-FD  112
+ZJW Ta   from adaudit2\out           entries  140 own-FD  112
+ZJW Al   from adaudit2\out           entries  140 own-FD  112
+ZJW Pd   from adaudit2\out           entries  140 own-FD  112
+ZJW Ni   from adaudit2\out           entries  140 own-FD  112
+ZJW Fe   from adaudit2\out           entries  140 own-FD  112
+
+== nine sets (must match the printed S77 / audit_rows9_au100.json) entries 1440
+implicit equilibrium     n= 288 max 0.0010 (ZFS Cr a0 wrt delta, same-solver FD)  >0.01: 0  >0.02: 0  >0.03: 0
+implicit elastic         n= 432 max 0.0014 (ZFS Cr C12 wrt delta, same-solver FD)  >0.01: 0  >0.02: 0  >0.03: 0
+envelope surface         n= 432 max 0.0292 (ZJW Ag S100 wrt lamda, same-solver FD)  >0.01: 5  >0.02: 3  >0.03: 0
+envelope vacancy         n= 144 max 0.0025 (ZFS Cr VFE wrt delta, stored FD)  >0.01: 0  >0.02: 0  >0.03: 0
+envelope stacking fault  n= 144 max 0.0002 (ZFS Ni SFE wrt delta, stored FD)  >0.01: 0  >0.02: 0  >0.03: 0
+geometry inputs          n= 270 max 0.0083 (ZJW Cu S111 wrt alpha, same-solver FD)
+total 1440  within 0.01: 1435  within 0.02: 1437  within 0.03: 1440  max 0.0292
+  top 12:
+    1 ZJW Ag  S100  lamda      AD +0.52000 FD +0.49080 scaled 0.0292  same-solver FD
+    2 ZJW Au  S110  B          AD +0.26280 FD +0.28749 scaled 0.0247  same-solver FD
+    3 ZJW Au  S110  A          AD +0.54608 FD +0.52377 scaled 0.0223  same-solver FD
+    4 ZJW Cu  S111  B          AD +0.38203 FD +0.39944 scaled 0.0174  same-solver FD
+    5 ZJW Cu  S111  A          AD +0.38069 FD +0.36751 scaled 0.0132  same-solver FD
+    6 ZJW W   S100  rho0_r     AD -31.20331 FD -30.93479 scaled 0.0087  same-solver FD
+    7 ZJW Cu  S111  alpha      AD +0.85770 FD +0.84938 scaled 0.0083  same-solver FD
+    8 ZJW Ta  S110  lamda      AD +0.56121 FD +0.55333 scaled 0.0079  same-solver FD
+    9 ZJW Au  S110  alpha      AD +2.53641 FD +2.51706 scaled 0.0077  same-solver FD
+   10 ZJW W   S110  rhon_r     AD -1.25889 FD -1.24955 scaled 0.0075  same-solver FD
+   11 ZJW W   S110  rho0_r     AD -1.91206 FD -1.89817 scaled 0.0073  same-solver FD
+   12 ZJW Ag  S100  beta       AD -0.10730 FD -0.11435 scaled 0.0070  same-solver FD
+
+== thirteen sets entries 2000
+implicit equilibrium     n= 400 max 0.0010 (ZFS Cr a0 wrt delta, same-solver FD)  >0.01: 0  >0.02: 0  >0.03: 0
+implicit elastic         n= 600 max 0.0014 (ZFS Cr C12 wrt delta, same-solver FD)  >0.01: 0  >0.02: 0  >0.03: 0
+envelope surface         n= 600 max 0.0292 (ZJW Ag S100 wrt lamda, same-solver FD)  >0.01: 11  >0.02: 4  >0.03: 0
+envelope vacancy         n= 200 max 0.0025 (ZFS Cr VFE wrt delta, stored FD)  >0.01: 0  >0.02: 0  >0.03: 0
+envelope stacking fault  n= 200 max 0.0059 (ZJW Al SFE wrt B, stored FD)  >0.01: 0  >0.02: 0  >0.03: 0
+geometry inputs          n= 390 max 0.0115 (ZJW Al S100 wrt beta, same-solver FD)
+total 2000  within 0.01: 1989  within 0.02: 1996  within 0.03: 2000  max 0.0292
+  top 15:
+    1 ZJW Ag  S100  lamda      AD +0.52000 FD +0.49080 scaled 0.0292  same-solver FD
+    2 ZJW Au  S110  B          AD +0.26280 FD +0.28749 scaled 0.0247  same-solver FD
+    3 ZJW Au  S110  A          AD +0.54608 FD +0.52377 scaled 0.0223  same-solver FD
+    4 ZJW Al  S100  lamda      AD +1.04042 FD +1.01917 scaled 0.0209  same-solver FD
+    5 ZJW Cu  S111  B          AD +0.38203 FD +0.39944 scaled 0.0174  same-solver FD
+    6 ZJW Al  S111  B          AD +0.70216 FD +0.71694 scaled 0.0148  same-solver FD
+    7 ZJW Cu  S111  A          AD +0.38069 FD +0.36751 scaled 0.0132  same-solver FD
+    8 ZJW Al  S111  A          AD +0.07826 FD +0.06660 scaled 0.0117  same-solver FD
+    9 ZJW Al  S100  beta       AD -0.88838 FD -0.89986 scaled 0.0115  same-solver FD
+   10 ZJW Al  S100  B          AD +0.68085 FD +0.69115 scaled 0.0103  same-solver FD
+   11 ZJW Al  S111  lamda      AD +1.26574 FD +1.25285 scaled 0.0103  same-solver FD
+   12 ZJW Al  S111  beta       AD -0.91698 FD -0.92691 scaled 0.0099  same-solver FD
+   13 ZJW W   S100  rho0_r     AD -31.20331 FD -30.93479 scaled 0.0087  same-solver FD
+   14 ZJW Cu  S111  alpha      AD +0.85770 FD +0.84938 scaled 0.0083  same-solver FD
+   15 ZJW Ta  S110  lamda      AD +0.56121 FD +0.55333 scaled 0.0079  same-solver FD
+
+== per new set
+
+ZJW Al (Zhou_Al, fcc, source adaudit2\out): inputs 14, comparison entries 140, own-FD rows 112
+  AD s 68.3  own-FD s 63.3  defect-FD s 2273.1
+  implicit equilibrium     n= 28 max 0.0000 (a0 wrt A, same-solver FD)
+  implicit elastic         n= 42 max 0.0000 (C12 wrt lamda, same-solver FD)
+  envelope surface         n= 42 max 0.0209 (S100 wrt lamda, same-solver FD)
+  envelope vacancy         n= 14 max 0.0001 (VFE wrt lattice_x, stored FD)
+  envelope stacking fault  n= 14 max 0.0059 (SFE wrt B, stored FD)
+  geometry inputs          n= 30 max 0.0115 (S100 wrt beta)
+  >0.03: []
+  same-code defect FD: AD vs defect-FD n=28 max 0.0059 (SFE B); FD step check max 0.0181
+  own-FD step check (h=0.001 vs 0.0005) max 0.0000 (C12 lamda)
+  diag: {'gsfe_normal_force_residual': 2.4458710883433675e-10, '_vfe_max_force': 8.416009385947987e-06}
+  ad_base vs stored_base: {'a0': (4.03158, 4.03158), 'E_coh': (-3.43451, -3.43451), 'C11': (111.78505, 111.78505), 'C12': (63.0586, 63.0586), 'C44': (32.31573, 32.31573), 'S100': (1.21166, 1.21166), 'S110': (1.30081, 1.30081), 'S111': (1.1499, 1.1499), 'VFE': (0.69948, 0.69948), 'SFE': (121.41123, 121.41123)}
+
+ZJW Pd (Zhou_Pd, fcc, source adaudit2\out): inputs 14, comparison entries 140, own-FD rows 112
+  AD s 66.2  own-FD s 61.8  defect-FD s 2109.3
+  implicit equilibrium     n= 28 max 0.0000 (E_coh wrt lamda, same-solver FD)
+  implicit elastic         n= 42 max 0.0000 (C44 wrt kappa, same-solver FD)
+  envelope surface         n= 42 max 0.0006 (S100 wrt etha, same-solver FD)
+  envelope vacancy         n= 14 max 0.0000 (VFE wrt lattice_x, stored FD)
+  envelope stacking fault  n= 14 max 0.0000 (SFE wrt B, stored FD)
+  geometry inputs          n= 30 max 0.0002 (S100 wrt beta)
+  >0.03: []
+  same-code defect FD: AD vs defect-FD n=28 max 0.0000 (SFE lamda); FD step check max 0.0001
+  own-FD step check (h=0.001 vs 0.0005) max 0.0000 (C44 kappa)
+  diag: {'gsfe_normal_force_residual': 5.185577016318055e-11, '_vfe_max_force': 1.7931726276606104e-05}
+  ad_base vs stored_base: {'a0': (3.8858, 3.8858), 'E_coh': (-3.91137, -3.91137), 'C11': (231.19997, 231.19997), 'C12': (178.28061, 178.28061), 'C44': (72.08187, 72.08187), 'S100': (2.08663, 2.08663), 'S110': (2.24892, 2.24892), 'S111': (1.92323, 1.92323), 'VFE': (1.65789, 1.65789), 'SFE': (132.63104, 132.63104)}
+
+ZJW Ni (Zhou_Ni, fcc, source adaudit2\out): inputs 14, comparison entries 140, own-FD rows 112
+  AD s 70.9  own-FD s 64.5  defect-FD s 2370.7
+  implicit equilibrium     n= 28 max 0.0000 (E_coh wrt lamda, same-solver FD)
+  implicit elastic         n= 42 max 0.0000 (C44 wrt lamda, same-solver FD)
+  envelope surface         n= 42 max 0.0035 (S100 wrt beta, same-solver FD)
+  envelope vacancy         n= 14 max 0.0000 (VFE wrt lamda, stored FD)
+  envelope stacking fault  n= 14 max 0.0000 (SFE wrt lattice_x, stored FD)
+  geometry inputs          n= 30 max 0.0035 (S100 wrt beta)
+  >0.03: []
+  same-code defect FD: AD vs defect-FD n=28 max 0.0000 (SFE lamda); FD step check max 0.0000
+  own-FD step check (h=0.001 vs 0.0005) max 0.0000 (C44 lamda)
+  diag: {'gsfe_normal_force_residual': 3.8360640165912435e-11, '_vfe_max_force': 1.2322536482768844e-05}
+  ad_base vs stored_base: {'a0': (3.51883, 3.51883), 'E_coh': (-4.42895, -4.42895), 'C11': (260.76359, 260.76359), 'C12': (151.98874, 151.98874), 'C44': (133.37457, 133.37457), 'S100': (2.51659, 2.51659), 'S110': (2.74124, 2.74124), 'S111': (2.30636, 2.30636), 'VFE': (1.76724, 1.76724), 'SFE': (131.56654, 131.56654)}
+
+ZJW Fe (Zhou_Fe, bcc, source adaudit2\out): inputs 14, comparison entries 140, own-FD rows 112
+  AD s 58.1  own-FD s 41.6  defect-FD s 1276.4
+  implicit equilibrium     n= 28 max 0.0000 (E_coh wrt lamda, same-solver FD)
+  implicit elastic         n= 42 max 0.0000 (C44 wrt lamda, same-solver FD)
+  envelope surface         n= 42 max 0.0000 (S100 wrt fe, same-solver FD)
+  envelope vacancy         n= 14 max 0.0000 (VFE wrt fe, stored FD)
+  envelope stacking fault  n= 14 max 0.0000 (SFE wrt lamda, stored FD)
+  geometry inputs          n= 30 max 0.0000 (S110 wrt beta)
+  >0.03: []
+  same-code defect FD: AD vs defect-FD n=28 max 0.0000 (SFE lamda); FD step check max 0.0000
+  own-FD step check (h=0.001 vs 0.0005) max 0.0000 (C44 lamda)
+  diag: {'gsfe_normal_force_residual': 1.4295960986162427e-11, '_vfe_max_force': 1.1732958184851316e-05}
+  ad_base vs stored_base: {'a0': (2.8554, 2.8554), 'E_coh': (-4.28001, -4.28001), 'C11': (243.09703, 243.09703), 'C12': (138.09945, 138.09945), 'C44': (121.89855, 121.89855), 'S100': (2.39058, 2.39058), 'S110': (2.34066, 2.34066), 'S111': (2.56328, 2.56328), 'VFE': (1.80001, 1.80001), 'SFE': (1013.32431, 1013.32431)}

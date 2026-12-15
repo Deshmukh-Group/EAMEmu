@@ -1,0 +1,53 @@
+{
+ "pot": {
+  "family": "JohnsonOh",
+  "metal": "Fe",
+  "structure": "bcc",
+  "fmt": "analytic",
+  "file": null,
+  "csv": "eam_johnson.csv",
+  "id": 19,
+  "name": "JohnsonOh_Fe"
+ },
+ "published": {
+  "rep_a0": 2.86645,
+  "rep_E_coh": -4.29,
+  "rep_C11": 229.542,
+  "rep_C12": 135.43,
+  "rep_C44": 116.7,
+  "rep_VFE": 1.75,
+  "rep_VFE_source": "Johnson-Oh Table I fit input (unrelaxed)",
+  "rep_source": "Table I experimental data (= exact fit inputs)"
+ },
+ "variants": {
+  "family_class": {
+   "a0": 2.8664499999999964,
+   "E_coh": -4.28999999999998,
+   "a0_newton_iters": 0,
+   "r_cut": 3.460111232932179,
+   "r_cut_over_a0": 1.207106781186549,
+   "C11": 229.54461995433718,
+   "C12": 135.4318704190611,
+   "C44": 116.7040861612532,
+   "surf_layers": 14,
+   "S100": 1.5569909931443588,
+   "S110": 1.4073735122207685,
+   "S111": 1.7351951874269933,
+   "surf_s": 15.826607942581177,
+   "VFE": 1.5647894642015672,
+   "VFE_L": 6,
+   "VFE_unrelaxed": 1.76508137659971,
+   "VFE_max_force": 3.655125909241271e-05,
+   "VFE_s": 6.593480110168457,
+   "SFE_L8": 908.1251126274932,
+   "USF_L8": 908.1251126274932,
+   "SFE_L8_force": 4.773463725072976e-11,
+   "SFE_L16": 905.3126824521028,
+   "USF_L16": 905.3126824521028,
+   "SFE_L16_force": 1.4155172176474595e-10,
+   "SFE": 902.5002522767123,
+   "SFE_observable": "gamma_usf",
+   "seconds": 88.30727887153625
+  }
+ }
+}

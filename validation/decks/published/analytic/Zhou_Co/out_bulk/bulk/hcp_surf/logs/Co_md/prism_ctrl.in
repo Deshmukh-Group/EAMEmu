@@ -1,0 +1,14 @@
+units metal
+atom_style atomic
+boundary p p p
+lattice hcp 2.5059671061
+region box block 0 7 0 8 0 4 units lattice
+create_box 1 box
+create_atoms 1 box
+pair_style eam/alloy
+pair_coeff * * ${pot} Co
+neighbor 2.0 bin
+run 0
+variable N equal count(all)
+variable A equal lx*lz
+print "RESULT ctrl_gamma $(16.02176634*(pe - v_N*-4.410014196127e+00)/(2.0*v_A))"

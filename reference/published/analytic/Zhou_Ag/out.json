@@ -1,0 +1,143 @@
+{
+ "family": "Zhou",
+ "metal": "Ag",
+ "structure": "fcc",
+ "params": [
+  14.6041,
+  9.13201,
+  4.870405,
+  0.277758,
+  0.419611,
+  0.750758,
+  0.33971,
+  -0.561432,
+  0.744561,
+  -1.748423,
+  0.783924,
+  0.5,
+  4.089643,
+  1.106232
+ ],
+ "seconds": 125,
+ "lammps_worst_over_tol": 6.316229285080126,
+ "n_measured": 1,
+ "n_terms": 10,
+ "unmeasured": [
+  "a0",
+  "E_coh",
+  "C11",
+  "C12",
+  "C44",
+  "S100",
+  "S110",
+  "S111",
+  "VFE"
+ ],
+ "phase_margin_emu": 0.0009394110687068746,
+ "phase_margin_lammps": null,
+ "lammps_pass": false,
+ "terms": {
+  "a0": {
+   "target": 4.0696,
+   "emulator": 4.089643018799691,
+   "lammps": null,
+   "emu_err_pct": 0.4925058678909708,
+   "lammps_err_pct": null,
+   "fidelity_pct": null,
+   "lammps_over_tol": null
+  },
+  "E_coh": {
+   "target": -2.95,
+   "emulator": -2.849999049988745,
+   "lammps": null,
+   "emu_err_pct": 3.389862712245935,
+   "lammps_err_pct": null,
+   "fidelity_pct": null,
+   "lammps_over_tol": null
+  },
+  "C11": {
+   "target": 131.49,
+   "emulator": 124.4445614948178,
+   "lammps": null,
+   "emu_err_pct": -5.358155376973309,
+   "lammps_err_pct": null,
+   "fidelity_pct": null,
+   "lammps_over_tol": null
+  },
+  "C12": {
+   "target": 97.33,
+   "emulator": 93.77885424254123,
+   "lammps": null,
+   "emu_err_pct": -3.648562372812873,
+   "lammps_err_pct": null,
+   "fidelity_pct": null,
+   "lammps_over_tol": null
+  },
+  "C44": {
+   "target": 51.09,
+   "emulator": 46.15184864216244,
+   "lammps": null,
+   "emu_err_pct": -9.665592792792252,
+   "lammps_err_pct": null,
+   "fidelity_pct": null,
+   "lammps_over_tol": null
+  },
+  "S100": {
+   "target": 1.285358,
+   "emulator": 0.9777835029497007,
+   "lammps": null,
+   "emu_err_pct": -23.929091898933937,
+   "lammps_err_pct": null,
+   "fidelity_pct": null,
+   "lammps_over_tol": null
+  },
+  "S110": {
+   "target": 1.37421,
+   "emulator": 1.0828816900457474,
+   "lammps": null,
+   "emu_err_pct": -21.199693638836315,
+   "lammps_err_pct": null,
+   "fidelity_pct": null,
+   "lammps_over_tol": null
+  },
+  "S111": {
+   "target": 1.225731,
+   "emulator": 0.9060660851253802,
+   "lammps": null,
+   "emu_err_pct": -26.079532529944963,
+   "lammps_err_pct": null,
+   "fidelity_pct": null,
+   "lammps_over_tol": null
+  },
+  "VFE": {
+   "target": 1.11,
+   "emulator": 1.0967634942185214,
+   "lammps": null,
+   "emu_err_pct": -1.1924779983314164,
+   "lammps_err_pct": null,
+   "fidelity_pct": null,
+   "lammps_over_tol": null
+  },
+  "SFE": {
+   "target": 16.0,
+   "emulator": 5.9091200771059444,
+   "lammps": 5.894033143871799,
+   "emu_err_pct": -63.067999518087845,
+   "lammps_err_pct": -63.16229285080126,
+   "fidelity_pct": -0.2553160713825639,
+   "lammps_over_tol": 6.316229285080126
+  }
+ },
+ "fault": {
+  "observable": "isf_relaxed",
+  "z1": 6.25808465324694,
+  "z2": 6.07605889855937,
+  "z_inf": 5.894033143871799,
+  "cell_size_err": 0.18202575468757054,
+  "max_force": 2.42762754343318e-12,
+  "closure": -4.02410334775321e-10,
+  "table_err": 6.549651994092187e-07,
+  "a_used": 4.089643018799691,
+  "c_over_a_used": null
+ }
+}

@@ -1,0 +1,15 @@
+units metal
+atom_style atomic
+lattice custom 2.732925199868144 a1 1 0 0 a2 0 1.7320508075688772 0 a3 0 0 1.633 basis 0 0 0 basis 0.5 0.5 0 basis 0.5 0.8333333333333334 0.5 basis 0 0.3333333333333333 0.5
+region b prism 0 4 0 4 0 4 0 0 0
+create_box 1 b
+create_atoms 1 box
+mass 1 50
+pair_style eam/alloy
+pair_coeff * * ${pot} Mo
+fix r all box/relax aniso 0.0 couple xy
+min_modify line quadratic
+minimize 0 1e-12 20000 100000
+unfix r
+minimize 0 1e-12 20000 100000
+print "PHASE hcp $(pe/atoms:%.12f) $(lx:%.10f) $(lz/lx:%.10f)"

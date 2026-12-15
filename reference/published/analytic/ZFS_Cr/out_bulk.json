@@ -1,0 +1,204 @@
+{
+ "family": "ZFS",
+ "metal": "Cr",
+ "structure": "bcc",
+ "params": [
+  -1.49215,
+  -0.11733,
+  0.55861,
+  -0.81621,
+  -1.49854,
+  0.0,
+  0.61402,
+  -0.25209,
+  -1.49265,
+  0.12677,
+  0.65145,
+  6.08746,
+  74.15341,
+  66.73807,
+  81.56875,
+  0.9,
+  1.1,
+  -0.32404,
+  8.22358,
+  4.77904,
+  2.73942,
+  3.9919,
+  4.77904,
+  4.68103,
+  5.70952,
+  -0.02,
+  82.98875,
+  2.93007
+ ],
+ "seconds": 65,
+ "lammps_worst_over_tol": 33.70986102288458,
+ "n_measured": 9,
+ "n_terms": 10,
+ "unmeasured": [
+  "SFE"
+ ],
+ "phase_margin_emu": 0.003487383501840746,
+ "phase_margin_lammps": null,
+ "lammps_pass": false,
+ "terms": {
+  "a0": {
+   "target": 2.87,
+   "emulator": 2.884604057244148,
+   "lammps": 2.88460405720139,
+   "emu_err_pct": 0.5088521687856421,
+   "lammps_err_pct": 0.5088521672958078,
+   "fidelity_pct": -1.4822915222841133e-09,
+   "lammps_over_tol": 0.5088521672958078
+  },
+  "E_coh": {
+   "target": -4.1,
+   "emulator": -4.093746304683582,
+   "lammps": -4.0937463046834,
+   "emu_err_pct": 0.15252915405897172,
+   "lammps_err_pct": 0.1525291540634126,
+   "fidelity_pct": 4.44767610123312e-12,
+   "lammps_over_tol": 0.05084305135447087
+  },
+  "C11": {
+   "target": 350.0,
+   "emulator": 427.66962247936834,
+   "lammps": 427.71151372624945,
+   "emu_err_pct": 22.191320708390954,
+   "lammps_err_pct": 22.203289636071272,
+   "fidelity_pct": 0.00979523554613191,
+   "lammps_over_tol": 4.440657927214254
+  },
+  "C12": {
+   "target": 67.8,
+   "emulator": 182.07460743675523,
+   "lammps": 182.07642886757873,
+   "emu_err_pct": 168.54661863828207,
+   "lammps_err_pct": 168.5493051144229,
+   "fidelity_pct": 0.0010003760816181245,
+   "lammps_over_tol": 33.70986102288458
+  },
+  "C44": {
+   "target": 100.8,
+   "emulator": 132.93142619367353,
+   "lammps": 132.93062353479615,
+   "emu_err_pct": 31.876414874676126,
+   "lammps_err_pct": 31.8756185861073,
+   "fidelity_pct": -0.0006038142374298558,
+   "lammps_over_tol": 6.37512371722146
+  },
+  "S100": {
+   "target": 2.563979,
+   "emulator": 2.7199857681012585,
+   "lammps": 2.71332035158695,
+   "emu_err_pct": 6.084557170759148,
+   "lammps_err_pct": 5.824593399046965,
+   "fidelity_pct": -0.24505335992846858,
+   "lammps_over_tol": 0.5824593399046966
+  },
+  "S110": {
+   "target": 2.259771,
+   "emulator": 2.6153108386954678,
+   "lammps": 2.61266804923061,
+   "emu_err_pct": 15.733445499365533,
+   "lammps_err_pct": 15.616496062238598,
+   "fidelity_pct": -0.10105068299170056,
+   "lammps_over_tol": 1.5616496062238598
+  },
+  "S111": {
+   "target": 2.425241,
+   "emulator": 3.022957495925569,
+   "lammps": 3.0180378251041504,
+   "emu_err_pct": 24.645653604139493,
+   "lammps_err_pct": 24.44280074038622,
+   "fidelity_pct": -0.1627436319580877,
+   "lammps_over_tol": 2.444280074038622
+  },
+  "VFE": {
+   "target": 2.27,
+   "emulator": 2.3111174607347493,
+   "lammps": 2.31111745984504,
+   "emu_err_pct": 1.8113418825880754,
+   "lammps_err_pct": 1.8113418433938377,
+   "fidelity_pct": -3.8496926717157094e-08,
+   "lammps_over_tol": 0.18113418433938377
+  },
+  "SFE": {
+   "target": 1630.0,
+   "emulator": 673.4664055965876,
+   "lammps": null,
+   "emu_err_pct": -58.68304260143635,
+   "lammps_err_pct": null,
+   "fidelity_pct": null,
+   "lammps_over_tol": null
+  }
+ },
+ "bulk": {
+  "lammps": {
+   "a0": 2.88460405720139,
+   "E_coh": -4.0937463046834,
+   "C11": 427.71151372624945,
+   "C12": 182.07642886757873,
+   "C44": 132.93062353479615,
+   "S100": 2.71332035158695,
+   "S110": 2.61266804923061,
+   "S111": 3.0180378251041504,
+   "VFE": 2.31111745984504
+  },
+  "surfaces_fixed_cut": {
+   "S100": {
+    "S_RELAX": 2.71332035158695,
+    "S_UNREL": 2.73577240017549,
+    "natoms": 1536,
+    "layers": 23.99999999999792,
+    "whole_layers": true
+   },
+   "S110": {
+    "S_RELAX": 2.61266804923061,
+    "S_UNREL": 2.6173290267739397,
+    "natoms": 768,
+    "layers": 12.000000000001181,
+    "whole_layers": true
+   },
+   "S111": {
+    "S_RELAX": 3.0180378251041504,
+    "S_UNREL": 3.02305687700511,
+    "natoms": 2304,
+    "layers": 72.00000000000523,
+    "whole_layers": true
+   }
+  },
+  "elastic_small_strain": {
+   "C11": 427.71151372624945,
+   "C12": 182.07642886757873,
+   "C44": 132.93062353479615
+  },
+  "elastic_pm1pct_harness": {
+   "C11": 423.5315865607663,
+   "C12": 182.13392247614087,
+   "C44": 132.93286615654785
+  },
+  "finite_strain_shift_pct": {
+   "C11": -0.9772772140425595,
+   "C12": 0.031576634559300605,
+   "C44": 0.0016870617861081828
+  },
+  "surfaces_skipped": null,
+  "strain_guard_ok": {
+   "bulk": true,
+   "tetra": true,
+   "shear": true
+  },
+  "setfl": {
+   "a0_emu": 2.884604057244148,
+   "ecoh_emu": -4.093746304683582,
+   "cutoff": 5.709185929648241,
+   "Nr": 10000,
+   "Nrho": 10000
+  }
+ },
+ "fault": {
+  "error": "ValueError(\"'/tmp/eamemu_run/archive_ref' is not in the subpath of '/home/seth/klkumar_parva/PEUQSE_Runs/temp_dir_results/eam_emulator_family'\")"
+ }
+}

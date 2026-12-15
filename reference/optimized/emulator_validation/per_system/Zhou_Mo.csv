@@ -1,0 +1,11 @@
+potential,family,metal,structure,property,unit,in_stop_rule,tol_pct,target,emulator,lammps,iprpy,emulator_err_pct,lammps_err_pct,iprpy_err_pct,emulator_vs_lammps_pct,emulator_vs_iprpy_pct,iprpy_vs_lammps_pct,fidelity_share_of_tol
+Zhou_Mo,Zhou,Mo,bcc,a0,Å,yes,1.0,3.1421,3.15571,3.15571,3.15571,0.433,0.433,0.433,0.0,0.0,-0.0,0.0
+Zhou_Mo,Zhou,Mo,bcc,E_coh,eV/atom,yes,3.0,-6.82,-6.73587,-6.73587,-6.73587,1.234,1.234,1.234,0.0,0.0,-0.0,0.0
+Zhou_Mo,Zhou,Mo,bcc,C11,GPa,yes,5.0,450.02,459.45955,459.46605,459.46575,2.098,2.099,2.099,-0.001,-0.001,-0.0,0.0003
+Zhou_Mo,Zhou,Mo,bcc,C12,GPa,yes,5.0,172.92,175.46019,175.459,175.45889,1.469,1.468,1.468,0.001,0.001,-0.0,0.0001
+Zhou_Mo,Zhou,Mo,bcc,C44,GPa,yes,5.0,125.03,128.11235,128.11011,128.10999,2.465,2.463,2.463,0.002,0.002,-0.0,0.0004
+Zhou_Mo,Zhou,Mo,bcc,S100,J/m²,yes,10.0,3.16296,3.08696,3.08696,3.08695,-2.403,-2.403,-2.403,0.0,0.0,-0.0,0.0
+Zhou_Mo,Zhou,Mo,bcc,S110,J/m²,yes,10.0,2.7808,2.76568,2.76562,2.76562,-0.544,-0.546,-0.546,0.002,0.002,-0.0,0.0002
+Zhou_Mo,Zhou,Mo,bcc,S111,J/m²,yes,10.0,2.94462,3.02844,3.02685,3.02685,2.847,2.793,2.793,0.053,0.053,-0.0,0.0054
+Zhou_Mo,Zhou,Mo,bcc,VFE,eV,yes,10.0,3.0,2.97173,2.97173,2.97284,-0.942,-0.942,-0.905,0.0,-0.038,0.038,0.0
+Zhou_Mo,Zhou,Mo,bcc,SFE,mJ/m²,yes,10.0,1434.195,1400.25711,1400.2263,1400.22772,-2.366,-2.368,-2.368,0.002,0.002,0.0,0.0002

@@ -1,0 +1,44 @@
+# Vacancy formation energy -- 6x6x6 supercell
+# Required -var: pot, elem, lat, a0, ofile
+clear
+units metal
+dimension 3
+boundary p p p
+atom_style atomic
+
+lattice ${lat} ${a0}
+region box block 0 6 0 6 0 6 units lattice
+create_box 1 box
+create_atoms 1 box
+
+pair_style eam/alloy
+pair_coeff * * ${pot} ${elem}
+neighbor 1.0 bin
+neigh_modify delay 0 every 1 check yes
+
+# ---- relax perfect supercell at zero pressure ----
+fix rlx all box/relax iso 0.0 vmax 0.001
+min_style cg
+minimize 1e-14 1e-14 20000 200000
+unfix rlx
+
+variable natoms_perfect equal count(all)
+variable e_perfect equal pe
+variable e_per_atom equal ${e_perfect}/${natoms_perfect}
+
+# ---- create vacancy: delete atom nearest box center ----
+variable xmid equal lx/2
+variable ymid equal ly/2
+variable zmid equal lz/2
+region vacreg sphere ${xmid} ${ymid} ${zmid} 0.5 units box
+delete_atoms region vacreg
+
+# ---- relax with vacancy (fixed box) ----
+min_style cg
+minimize 1e-14 1e-14 20000 200000
+
+variable e_vac equal pe
+variable n_vac equal count(all)
+variable vfe equal "v_e_vac - (v_n_vac * v_e_per_atom)"
+
+print "VFE elem=${elem} e_perfect=${e_perfect} e_vac=${e_vac} n_perfect=${natoms_perfect} n_vac=${n_vac} e_per_atom=${e_per_atom} vfe=${vfe}" append ${ofile} screen yes

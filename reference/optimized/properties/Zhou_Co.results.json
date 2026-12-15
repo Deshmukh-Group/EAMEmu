@@ -1,0 +1,93 @@
+{
+ "metal": "Co",
+ "structure": "hcp",
+ "variant": "Co_fullform",
+ "lammps_worst_over_tol": 0.8778172764196608,
+ "lammps_pass": true,
+ "phase_margin_lammps_eV": 0.0046667179069999065,
+ "terms": {
+  "a0": {
+   "target": 2.498328,
+   "lammps": 2.47639724519437,
+   "emulator": 2.476397238242893,
+   "lammps_err_pct": -0.8778172764196608,
+   "fidelity_pct": 2.807092926900812e-07
+  },
+  "E_coh": {
+   "target": -4.39,
+   "lammps": -4.50560551540512,
+   "emulator": -4.5056054391628795,
+   "lammps_err_pct": -2.63338303884102,
+   "fidelity_pct": -1.6921641718187224e-06
+  },
+  "C11": {
+   "target": 306.0,
+   "lammps": 305.3778368042857,
+   "emulator": 305.3807967955709,
+   "lammps_err_pct": -0.20332130578898008,
+   "fidelity_pct": -0.0009692787877478955
+  },
+  "C12": {
+   "target": 165.0,
+   "lammps": 160.2844838680389,
+   "emulator": 160.28586195806872,
+   "lammps_err_pct": -2.8578885648249064,
+   "fidelity_pct": -0.0008597701712318027
+  },
+  "C44": {
+   "target": 75.0,
+   "lammps": 71.71009078596838,
+   "emulator": 71.70825759120414,
+   "lammps_err_pct": -4.3865456187088325,
+   "fidelity_pct": 0.002556462569041423
+  },
+  "S0001": {
+   "target": 2.27296,
+   "lammps": 2.222404586524584,
+   "emulator": 2.222404525595341,
+   "lammps_err_pct": -2.2242104337698776,
+   "fidelity_pct": 2.741591023711801e-06
+  },
+  "S10m10": {
+   "target": 2.43382,
+   "lammps": 2.4308598238564265,
+   "emulator": 2.431094926326009,
+   "lammps_err_pct": -0.1216267490436169,
+   "fidelity_pct": -0.009670641283344725
+  },
+  "VFE": {
+   "target": 1.93,
+   "lammps": 2.01492641956884,
+   "emulator": 2.0147001524146617,
+   "lammps_err_pct": 4.40033262014716,
+   "fidelity_pct": 0.011230810396634379
+  },
+  "SFE": {
+   "target": 27.0,
+   "lammps": 28.178885572064797,
+   "emulator": 28.178968329712024,
+   "lammps_err_pct": 4.366242859499247,
+   "fidelity_pct": -0.0002936858662078064
+  }
+ },
+ "hcp_extra_not_in_stop_rule": {
+  "C13": {
+   "target": 102.0,
+   "lammps": 100.63873339300355,
+   "lammps_err_pct": -1.3345751048984822,
+   "tol_pct": 5.0
+  },
+  "C33": {
+   "target": 357.0,
+   "lammps": 372.0383990901661,
+   "lammps_err_pct": 4.212436719934477,
+   "tol_pct": 5.0
+  },
+  "c_over_a": {
+   "target": 1.62316,
+   "lammps": 1.6331778854,
+   "lammps_err_pct": 0.6171840976860044,
+   "tol_pct": 5.0
+  }
+ }
+}

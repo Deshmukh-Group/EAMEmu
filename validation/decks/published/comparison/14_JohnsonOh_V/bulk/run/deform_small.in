@@ -1,0 +1,36 @@
+# Apply ONE homogeneous strain to restart.equil, relax internal atoms.
+# Required -var: pot, elem, mname, delta, sx, sy, sz, shr_xy, shr_xz, ofile
+clear
+units metal
+dimension 3
+boundary p p p
+atom_style atomic
+box tilt large
+
+read_restart restart.equil
+pair_style eam/alloy
+pair_coeff * * ${pot} ${elem}
+neighbor 1.0 bin
+neigh_modify delay 0 every 1 check yes
+
+variable natoms equal count(all)
+variable vol0   equal vol
+
+displace_atoms all move 0.0731 0.0917 0.1103 units box
+min_style cg
+min_modify dmax 0.02 line quadratic
+
+# ---- diagonal (normal) strain ----
+change_box all x scale ${sx} y scale ${sy} z scale ${sz} remap units box
+# ---- simple shear on xy ----
+variable tilt_xy equal ${shr_xy}*ly
+change_box all xy delta ${tilt_xy} remap units box
+# ---- simple shear on xz ----
+variable tilt_xz equal ${shr_xz}*lz
+change_box all xz delta ${tilt_xz} remap units box
+
+# ---- relax atoms with the (now fixed) strained box ----
+minimize 1e-14 1e-14 20000 200000
+variable edef equal pe
+
+print "DEF elem=${mname} delta=${delta} sx=${sx} sy=${sy} sz=${sz} shr_xy=${shr_xy} shr_xz=${shr_xz} vol0=${vol0} natoms=${natoms} pe=${edef}" append ${ofile} screen yes

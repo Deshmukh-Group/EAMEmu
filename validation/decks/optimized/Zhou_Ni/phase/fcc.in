@@ -1,0 +1,15 @@
+units metal
+atom_style atomic
+lattice fcc 3.518825857770807
+region b block 0 5 0 5 0 5
+create_box 1 b
+create_atoms 1 box
+mass 1 50
+pair_style eam/alloy
+pair_coeff * * ${pot} Ni
+fix r all box/relax iso 0.0 
+min_modify line quadratic
+minimize 0 1e-12 20000 100000
+unfix r
+minimize 0 1e-12 20000 100000
+print "PHASE fcc $(pe/atoms:%.12f) $(lx:%.10f) $(lz/lx:%.10f)"

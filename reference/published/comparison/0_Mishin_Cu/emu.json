@@ -1,0 +1,53 @@
+{
+ "pot": {
+  "family": "Mishin",
+  "metal": "Cu",
+  "structure": "fcc",
+  "fmt": "setfl",
+  "file": "Cu01.eam.alloy",
+  "csv": "eam_mishin.csv",
+  "id": 0,
+  "name": "Mishin_Cu"
+ },
+ "published": {
+  "rep_a0": 3.615,
+  "rep_E_coh": -3.54,
+  "rep_C11": 169.9,
+  "rep_C12": 122.6,
+  "rep_C44": 76.2,
+  "rep_VFE": 1.272,
+  "rep_VFE_source": "Mishin 2001 Table IV EAM1 (relaxed)",
+  "rep_source": "Mishin2001"
+ },
+ "variants": {
+  "family_class": {
+   "a0": 3.6150000582154864,
+   "E_coh": -3.5399999683806875,
+   "a0_newton_iters": 1,
+   "r_cut": 5.506786,
+   "r_cut_over_a0": 1.5233156047909935,
+   "C11": 169.89337378483054,
+   "C12": 122.61588437043237,
+   "C44": 76.19123645997627,
+   "surf_layers": 14,
+   "S100": 1.345459463614793,
+   "S110": 1.47539729125851,
+   "S111": 1.239523909527747,
+   "surf_s": 6.638268709182739,
+   "VFE": 1.272620516481311,
+   "VFE_L": 6,
+   "VFE_unrelaxed": 1.3091853682949477,
+   "VFE_max_force": 1.5033761063604465e-05,
+   "VFE_s": 2.321233034133911,
+   "SFE_L8": 44.432349280533806,
+   "USF_L8": 163.01146755139914,
+   "SFE_L8_force": 2.2980667252347432e-10,
+   "SFE_L16": 44.410633340528854,
+   "USF_L16": 162.56878557573296,
+   "SFE_L16_force": 1.5140567209711207e-10,
+   "SFE": 44.3889174005239,
+   "SFE_observable": "gamma_isf",
+   "seconds": 56.15004110336304
+  }
+ }
+}

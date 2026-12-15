@@ -1,0 +1,93 @@
+{
+ "metal": "Ti",
+ "structure": "hcp",
+ "variant": "Ti_fullform",
+ "lammps_worst_over_tol": 1.403717904381994,
+ "lammps_pass": false,
+ "phase_margin_lammps_eV": 0.008000215053000304,
+ "terms": {
+  "a0": {
+   "target": 2.941166,
+   "lammps": 2.92894182090456,
+   "emulator": 2.928941833643585,
+   "lammps_err_pct": -0.41562356886486673,
+   "fidelity_pct": -4.349360850973886e-07
+  },
+  "E_coh": {
+   "target": -4.85,
+   "lammps": -5.05424095508758,
+   "emulator": -5.049801101590482,
+   "lammps_err_pct": -4.211153713145982,
+   "fidelity_pct": -0.08792135388657486
+  },
+  "C11": {
+   "target": 176.1,
+   "lammps": 164.59947540128516,
+   "emulator": 164.58547107630667,
+   "lammps_err_pct": -6.530678363835794,
+   "fidelity_pct": 0.008508846429095721
+  },
+  "C12": {
+   "target": 86.9,
+   "lammps": 80.93830704248359,
+   "emulator": 80.93364762189927,
+   "lammps_err_pct": -6.86040616515123,
+   "fidelity_pct": 0.005757087096933249
+  },
+  "C44": {
+   "target": 50.8,
+   "lammps": 47.317136487061816,
+   "emulator": 47.316689191193944,
+   "lammps_err_pct": -6.856030537279884,
+   "fidelity_pct": 0.0009453236807512937
+  },
+  "S0001": {
+   "target": 1.993743,
+   "lammps": 2.1308420618449895,
+   "emulator": 2.130841997569986,
+   "lammps_err_pct": 6.876466116494926,
+   "fidelity_pct": 3.016413399730237e-06
+  },
+  "S10m10": {
+   "target": 2.059817,
+   "lammps": 1.9091635843349382,
+   "emulator": 1.9371575824755158,
+   "lammps_err_pct": -7.313922337035845,
+   "fidelity_pct": -1.4451069130268601
+  },
+  "VFE": {
+   "target": 2.03,
+   "lammps": 2.11744231000102,
+   "emulator": 2.1166222284209653,
+   "lammps_err_pct": 4.3075029557152815,
+   "fidelity_pct": 0.03874482508229864
+  },
+  "SFE": {
+   "target": 309.0,
+   "lammps": 287.67105159941,
+   "emulator": 287.7665639734397,
+   "lammps_err_pct": -6.90257229792556,
+   "fidelity_pct": -0.033190921388107086
+  }
+ },
+ "hcp_extra_not_in_stop_rule": {
+  "C13": {
+   "target": 68.3,
+   "lammps": 67.82467530119668,
+   "lammps_err_pct": -0.6959366014689894,
+   "tol_pct": 5.0
+  },
+  "C33": {
+   "target": 190.5,
+   "lammps": 179.20336829794576,
+   "lammps_err_pct": -5.9299903947791295,
+   "tol_pct": 5.0
+  },
+  "c_over_a": {
+   "target": 1.58847,
+   "lammps": 1.5775472703,
+   "lammps_err_pct": -0.6876258097414542,
+   "tol_pct": 5.0
+  }
+ }
+}

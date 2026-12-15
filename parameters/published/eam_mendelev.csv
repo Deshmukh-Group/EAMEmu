@@ -1,0 +1,2 @@
+element,paper_id,doi,crystal_structure,eam_fs_file,element_index,rep_a0,rep_E_coh,rep_C11,rep_C12,rep_C44,rep_B,rep_mass_amu,notes
+Fe,Mendelev2003,10.1080/14786430310001613264,bcc,Fe_mm.eam.fs,0,2.8553,-4.013,243.0,145.0,116.0,177.667,55.845,"Mendelev-Han-Srolovitz-Ackland-Sun-Asta 2003, Phil. Mag. A 83, 3977. NIST IPR LAMMPS table (Fe_mm.eam.fs from LAMMPS distribution). a0/B/C11 match well; published E_coh = -4.013 eV is from DFT reference, while the LAMMPS table evaluates to ~-4.12 eV (the EAM model's own minimum)."

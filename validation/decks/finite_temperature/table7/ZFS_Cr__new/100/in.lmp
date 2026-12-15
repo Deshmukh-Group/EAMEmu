@@ -1,0 +1,23 @@
+units metal
+atom_style atomic
+boundary p p p
+read_data cell.data
+pair_style eam/alloy
+pair_coeff * * ../../../../../../ZFS/potentials/cdhm_Cr.eam.alloy Cr
+neighbor 1.0 bin
+neigh_modify delay 0 every 1 check yes
+thermo_modify format float %.14g
+timestep 0.002
+velocity all create 300.0 3137 mom yes rot yes dist gaussian
+fix 1 all npt temp 300.0 300.0 0.1 x 1.0 1.0 1.0 y 1.0 1.0 1.0 z 1.0 1.0 1.0
+thermo 1000
+run 10000
+unfix 1
+variable lx0 equal $(lx:%.12g)
+variable eps equal (lx-${lx0})/${lx0}
+variable sxx equal -pxx/10000.0
+fix 1 all npt temp 300.0 300.0 0.1 y 1.0 1.0 1.0 z 1.0 1.0 1.0
+fix 2 all deform 1 x erate 0.001 units box remap x
+fix 3 all ave/time 1 600 600 v_eps v_sxx file ss.txt
+run 150000
+print "TEN 16000 ${lx0}"

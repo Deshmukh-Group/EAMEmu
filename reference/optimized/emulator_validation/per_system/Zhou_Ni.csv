@@ -1,0 +1,11 @@
+potential,family,metal,structure,property,unit,in_stop_rule,tol_pct,target,emulator,lammps,iprpy,emulator_err_pct,lammps_err_pct,iprpy_err_pct,emulator_vs_lammps_pct,emulator_vs_iprpy_pct,iprpy_vs_lammps_pct,fidelity_share_of_tol
+Zhou_Ni,Zhou,Ni,fcc,a0,Å,yes,1.0,3.5099,3.51883,3.51883,3.51883,0.254,0.254,0.254,0.0,0.0,-0.0,0.0
+Zhou_Ni,Zhou,Ni,fcc,E_coh,eV/atom,yes,3.0,-4.44,-4.42895,-4.42895,-4.42895,0.249,0.249,0.249,0.0,0.0,0.0,0.0
+Zhou_Ni,Zhou,Ni,fcc,C11,GPa,yes,5.0,261.2,260.76359,260.76364,260.76347,-0.167,-0.167,-0.167,-0.0,0.0,-0.0,0.0
+Zhou_Ni,Zhou,Ni,fcc,C12,GPa,yes,5.0,150.8,151.98874,151.98888,151.98881,0.788,0.788,0.788,-0.0,-0.0,-0.0,0.0
+Zhou_Ni,Zhou,Ni,fcc,C44,GPa,yes,5.0,131.7,133.37457,133.37384,133.37377,1.272,1.271,1.271,0.001,0.001,-0.0,0.0001
+Zhou_Ni,Zhou,Ni,fcc,S100,J/m²,yes,10.0,2.58226,2.51659,2.51643,2.51643,-2.543,-2.549,-2.55,0.006,0.006,-0.0,0.0006
+Zhou_Ni,Zhou,Ni,fcc,S110,J/m²,yes,10.0,2.67326,2.74124,2.74123,2.74123,2.543,2.542,2.542,0.0,0.001,-0.0,0.0001
+Zhou_Ni,Zhou,Ni,fcc,S111,J/m²,yes,10.0,2.24917,2.30636,2.3063,2.3063,2.543,2.54,2.54,0.003,0.003,-0.0,0.0003
+Zhou_Ni,Zhou,Ni,fcc,VFE,eV,yes,10.0,1.79,1.76724,1.76724,1.76731,-1.272,-1.271,-1.268,-0.0,-0.004,0.004,0.0
+Zhou_Ni,Zhou,Ni,fcc,SFE,mJ/m²,yes,10.0,135.0,131.56654,131.27325,131.1505,-2.543,-2.761,-2.851,0.223,0.317,-0.094,0.0217

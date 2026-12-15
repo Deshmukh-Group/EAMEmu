@@ -1,0 +1,25 @@
+units metal
+atom_style atomic
+boundary p p f
+lattice hcp 3.1999640171
+region box block 0 7 0 4 -2.87052807 10.87052807 units lattice
+create_box 1 box
+region slab block INF INF INF INF 0 8 units lattice
+create_atoms 1 region slab
+pair_style eam/alloy
+pair_coeff * * ${pot} Zr
+neighbor 2.0 bin
+neigh_modify delay 0 every 1 check yes
+compute cc all coord/atom cutoff 3.839957
+compute mc all reduce min c_cc
+thermo_style custom step pe c_mc
+run 0
+variable N equal count(all)
+variable A equal lx*ly
+print "RESULT N $(v_N)"
+print "RESULT area_A2 $(v_A)"
+print "RESULT unrel_gamma $(16.02176634*(pe - v_N*-6.360019102685e+00)/(2.0*v_A))"
+print "RESULT unrel_coordmin $(c_mc)"
+min_style cg
+minimize 1e-10 1e-10 20000 200000
+print "RESULT rel_gamma $(16.02176634*(pe - v_N*-6.360019102685e+00)/(2.0*v_A))"

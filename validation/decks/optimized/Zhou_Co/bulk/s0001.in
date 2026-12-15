@@ -1,0 +1,38 @@
+# S0001 (basal) hcp surface -- rigid single-point AND atoms-relaxed.
+# In LAMMPS' orthogonal hcp cell the z-face is the basal (0001) plane, so vacuum
+# goes along z (c-axis). Ideal c/a=sqrt(8/3) matches the emulator's surface builder.
+# Required -var: a0, ecoh   (pot hard-coded POT.eam.alloy, element Co)
+clear
+units metal
+dimension 3
+boundary p p p
+atom_style atomic
+variable Lat  equal ${a0}
+variable emin equal ${ecoh}
+variable nx   equal 6
+variable ny   equal 4
+variable nzf  equal 8       # filled cells along c (slab thickness)
+variable nz   equal 13      # total cells -> vacuum = (13-8) cells along c
+lattice hcp ${Lat}
+region whole block 0 ${nx} 0 ${ny} 0 ${nz} units lattice
+create_box 1 whole
+region fill block 0 ${nx} 0 ${ny} -0.001 ${nzf} units lattice
+create_atoms 1 region fill
+pair_style eam/alloy
+pair_coeff * * POT.eam.alloy Co
+neighbor 2.0 bin
+neigh_modify delay 10 check yes
+compute eng all pe/atom
+compute eatoms all reduce sum c_eng
+thermo 50
+thermo_style custom step pe lx ly lz c_eatoms
+# ---- rigid single-point (compare to emulator UNRELAXED) ----
+run 0
+variable area equal "lx*ly"
+variable Sun equal "(c_eatoms - v_emin*count(all))/(2.0*v_area)*16021.7733"
+print "S_UNREL = ${Sun}" file S0001.dat
+# ---- atoms relaxed, in-plane box fixed at bulk ----
+min_style cg
+minimize 1e-25 1e-25 20000 200000
+variable Sre equal "(c_eatoms - v_emin*count(all))/(2.0*v_area)*16021.7733"
+print "S_RELAX = ${Sre}" append S0001.dat

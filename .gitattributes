@@ -1,0 +1,4 @@
+# Keep release tables byte-for-byte identical across platform checkouts.
+*.eam.alloy -text
+*.eam.fs -text
+*.eam -text

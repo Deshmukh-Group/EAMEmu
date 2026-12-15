@@ -1,0 +1,952 @@
+{
+ "potential": "Zhou_Ti",
+ "lmp_kk": "/localscratch-nvme/8957536/lmp_kk_8957536.sh",
+ "lmp_kk_text": "#!/bin/bash\ntype module >/dev/null 2>&1 || source /etc/profile >/dev/null 2>&1\nmodule reset >/dev/null 2>&1; module load LAMMPS/22Jul2025_update4-foss-2025b-kokkos-CUDA-12.9.1 >/dev/null 2>&1\nexport OMP_NUM_THREADS=1 OMP_PROC_BIND=spread OMP_PLACES=threads\nexec /apps/arch/software/LAMMPS/22Jul2025_update4-foss-2025b-kokkos-CUDA-12.9.1/bin/lmp \"$@\"\n",
+ "phase_minimize": "minimize 0 1e-8 20000 100000",
+ "cap_s": 2400.0,
+ "repeats_small": 3,
+ "variants_requested": [
+  "gpu1x1",
+  "gpu4x1",
+  "gpu16x1",
+  "gpu64x1"
+ ],
+ "reference": "/projects/klkumar_storage/parva/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/perf1core/replay_a100/Zhou_Ti/kk64_gpu64x1/w00/md",
+ "env": {
+  "host": "tc-gpu003",
+  "gpu": "NVIDIA A100-SXM4-80GB, 81920 MiB",
+  "affinity_n": 16,
+  "slurm_cpus": "16",
+  "slurm_job_id": "8957536"
+ },
+ "variants": {
+  "gpu1x1": {
+   "nproc": 1,
+   "B": 1,
+   "candidates": 1,
+   "n_repeats": 3,
+   "repeats": [
+    {
+     "wall_s": 15.874090768396854,
+     "per_cand_s": 15.874090768396854,
+     "rcs": [
+      0
+     ],
+     "ok": true,
+     "tail": null
+    },
+    {
+     "wall_s": 16.87859482318163,
+     "per_cand_s": 16.87859482318163,
+     "rcs": [
+      0
+     ],
+     "ok": true,
+     "tail": null
+    },
+    {
+     "wall_s": 15.46839482523501,
+     "per_cand_s": 15.46839482523501,
+     "rcs": [
+      0
+     ],
+     "ok": true,
+     "tail": null
+    }
+   ],
+   "ok": true,
+   "wall_s": 15.874090768396854,
+   "per_cand_s": 15.874090768396854,
+   "check": {
+    "workers_checked": 1,
+    "dat_files": 37,
+    "dat_max_rel": 0.0,
+    "result_lines": 59,
+    "lines_max_rel": 6.355779618483095e-12,
+    "lines_worst": {
+     "file": "fault/work/Zhou_Ti/z1/lammps_frac_0p0625.log",
+     "kept_line": 0,
+     "key": "gamma_relaxed",
+     "ref": 70.721353102724,
+     "new": 70.7213531022745
+    },
+    "lines_max_abs_small": 0.0,
+    "small_worst": {
+     "file": "bulk/hcp_surf_cell/basal_ctrl.log",
+     "kept_line": 0,
+     "key": 0,
+     "ref": 5.18010534887607e-11,
+     "new": 5.18010534887607e-11
+    },
+    "force_residual_max": 3.20913032206305e-12,
+    "missing": 0,
+    "missing_examples": [],
+    "extra_lines": 0,
+    "kept_lines_w00": {
+     "bulk/hcp_surf_cell/basal.log": [
+      "RESULT N 952",
+      "RESULT area_A2 416.04484858598601704",
+      "RESULT unrel_gamma 2.4610030566259077922",
+      "RESULT unrel_coordmin 9",
+      "RESULT rel_gamma 2.1308420618888050946"
+     ],
+     "bulk/hcp_surf_cell/basal_ctrl.log": [
+      "RESULT ctrl_gamma 5.1801053488760698462e-11"
+     ],
+     "bulk/hcp_surf_cell/bulk.log": [
+      "RESULT ebpa -5.0542409550879972002",
+      "RESULT bulk_N 384"
+     ],
+     "bulk/hcp_surf_cell/cell_relax.log": [
+      "RESULT a 2.928941820905",
+      "RESULT c 4.620544174470",
+      "RESULT ebpa -5.054240955088",
+      "RESULT pxx -0.000000",
+      "RESULT pzz -0.000000"
+     ],
+     "bulk/hcp_surf_cell/prism.log": [
+      "RESULT N 896",
+      "RESULT area_A2 378.93254190125202285",
+      "RESULT unrel_gamma 2.4542475165520367675",
+      "RESULT unrel_coordmin 8",
+      "RESULT rel_gamma 1.9091635843148071494"
+     ],
+     "bulk/hcp_surf_cell/prism_ctrl.log": [
+      "RESULT ctrl_gamma 5.6874401304235937813e-11"
+     ],
+     "fault/work/Zhou_Ti/hcp_relax.log": [
+      "HCPRELAX 2.928941820905 1.577547270312 -5.054240955088"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0.log": [
+      "GSFE frac=0.0 period=5.073076046220763 shift=0 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5822.48558026137 Erelaxed=-5822.48558026137 gamma_rigid=0 gamma_relaxed=0 force_residual=3.4565091451356e-14"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p020833333333.log": [
+      "GSFE frac=0.020833333333333332 period=5.073076046220763 shift=0.105689084296266 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5822.29034694701 Erelaxed=-5822.29148797718 gamma_rigid=8.77144130236353 gamma_relaxed=8.7201771050172 force_residual=4.866367996504e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p041666666667.log": [
+      "GSFE frac=0.041666666666666664 period=5.073076046220763 shift=0.211378168592532 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5821.72410440578 Erelaxed=-5821.73876494822 gamma_rigid=34.2115831633201 gamma_relaxed=33.5529143910739 force_residual=1.20344085589616e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p0625.log": [
+      "GSFE frac=0.0625 period=5.073076046220763 shift=0.317067252888798 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5820.86125080932 Erelaxed=-5820.9114758826 gamma_rigid=72.9778649257031 gamma_relaxed=70.7213531022745 force_residual=1.43427658199965e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p083333333333.log": [
+      "GSFE frac=0.08333333333333333 period=5.073076046220763 shift=0.422756337185064 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5819.83892491941 Erelaxed=-5819.92989843847 gamma_rigid=118.908917034483 gamma_relaxed=114.821659257157 force_residual=2.22165520572318e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p104166666667.log": [
+      "GSFE frac=0.10416666666666666 period=5.073076046220763 shift=0.528445421481329 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5818.80422372862 Erelaxed=-5818.91837611407 gamma_rigid=165.395966594915 gamma_relaxed=160.267328832529 force_residual=1.28502839201764e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p125.log": [
+      "GSFE frac=0.125 period=5.073076046220763 shift=0.634134505777595 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5817.84184828375 Erelaxed=-5817.95676893136 gamma_rigid=208.633565429881 gamma_relaxed=203.470411189287 force_residual=1.65439186048781e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p145833333333.log": [
+      "GSFE frac=0.14583333333333331 period=5.073076046220763 shift=0.739823590073861 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5816.97297247065 Erelaxed=-5817.06513280645 gamma_rigid=247.670413309198 gamma_relaxed=243.529834235799 force_residual=2.89913823877568e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p166666666667.log": [
+      "GSFE frac=0.16666666666666666 period=5.073076046220763 shift=0.845512674370127 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5816.20604423959 Erelaxed=-5816.25838892144 gamma_rigid=282.126960768475 gamma_relaxed=279.775219182522 force_residual=2.91677777444115e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p1875.log": [
+      "GSFE frac=0.1875 period=5.073076046220763 shift=0.951201758666393 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.56989190925 Erelaxed=-5815.59067936414 gamma_rigid=310.708009260264 gamma_relaxed=309.774070598271 force_residual=9.72785748980763e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p208333333333.log": [
+      "GSFE frac=0.20833333333333331 period=5.073076046220763 shift=1.05689084296266 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.1157208999 Erelaxed=-5815.13137178274 gamma_rigid=331.11300193689 gamma_relaxed=330.409839156465 force_residual=2.71832903409042e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p229166666667.log": [
+      "GSFE frac=0.22916666666666666 period=5.073076046220763 shift=1.16257992725892 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5814.90298844369 Erelaxed=-5814.91593581196 gamma_rigid=340.6706445906 gamma_relaxed=340.08894529832 force_residual=6.46094722861479e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p25.log": [
+      "GSFE frac=0.25 period=5.073076046220763 shift=1.26826901155519 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5814.95636472461 Erelaxed=-5814.96796007559 gamma_rigid=338.272555327221 gamma_relaxed=337.751599460454 force_residual=2.9764112817889e-14"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p270833333333.log": [
+      "GSFE frac=0.2708333333333333 period=5.073076046220763 shift=1.37395809585146 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.21180548692 Erelaxed=-5815.26467513727 gamma_rigid=326.796114125676 gamma_relaxed=324.420786757764 force_residual=2.07041888245375e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p291666666667.log": [
+      "GSFE frac=0.29166666666666663 period=5.073076046220763 shift=1.47964718014772 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.52722397324 Erelaxed=-5815.64896205532 gamma_rigid=312.624994060886 gamma_relaxed=307.155546160937 force_residual=1.46643221213781e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p3125.log": [
+      "GSFE frac=0.3125 period=5.073076046220763 shift=1.58533626444399 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.76570475905 Erelaxed=-5815.94289519114 gamma_rigid=301.910530592754 gamma_relaxed=293.949719808404 force_residual=5.17652514159213e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p333333333333.log": [
+      "GSFE frac=0.3333333333333333 period=5.073076046220763 shift=1.69102534874025 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.85230583858 Erelaxed=-5816.04978933589 gamma_rigid=298.019717755265 gamma_relaxed=289.147180245376 force_residual=1.75913594807489e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_1.log": [
+      "GSFE frac=1.0 period=5.073076046220763 shift=5.07307604622076 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5822.48558026137 Erelaxed=-5822.48558026137 gamma_rigid=0 gamma_relaxed=0 force_residual=3.35287353436797e-14"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0.log": [
+      "GSFE frac=0.0 period=5.073076046220763 shift=0 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.9711605227 Erelaxed=-11644.9711605227 gamma_rigid=0 gamma_relaxed=0 force_residual=1.56148531604838e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p020833333333.log": [
+      "GSFE frac=0.020833333333333332 period=5.073076046220763 shift=0.105689084296266 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.7759272084 Erelaxed=-11644.7771163285 gamma_rigid=8.77144129966666 gamma_relaxed=8.71801651821148 force_residual=3.20913032206305e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p041666666667.log": [
+      "GSFE frac=0.041666666666666664 period=5.073076046220763 shift=0.211378168592532 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.2096846671 Erelaxed=-11644.2249853439 gamma_rigid=34.2115831638104 gamma_relaxed=33.52415443839 force_residual=1.73201072986388e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p0625.log": [
+      "GSFE frac=0.0625 period=5.073076046220763 shift=0.317067252888798 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11643.3468310707 Erelaxed=-11643.3993166944 gamma_rigid=72.9778649234965 gamma_relaxed=70.619791102858 force_residual=2.58700343319738e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p083333333333.log": [
+      "GSFE frac=0.08333333333333333 period=5.073076046220763 shift=0.422756337185064 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11642.3245051808 Erelaxed=-11642.4196121349 gamma_rigid=118.908917031745 gamma_relaxed=114.635952307158 force_residual=2.72548477972159e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p104166666667.log": [
+      "GSFE frac=0.10416666666666666 period=5.073076046220763 shift=0.528445421481329 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11641.28980399 Erelaxed=-11641.4089745776 gamma_rigid=165.395966592709 gamma_relaxed=160.04187107097 force_residual=6.03140584351514e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p125.log": [
+      "GSFE frac=0.125 period=5.073076046220763 shift=0.634134505777595 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11640.3274285451 Erelaxed=-11640.4469905177 gamma_rigid=208.633565428941 gamma_relaxed=203.261885764118 force_residual=1.25148074920452e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p145833333333.log": [
+      "GSFE frac=0.14583333333333331 period=5.073076046220763 shift=0.739823590073861 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11639.458552732 Erelaxed=-11639.5538094956 gamma_rigid=247.67041330834 gamma_relaxed=243.390717943306 force_residual=2.12013739897543e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p166666666667.log": [
+      "GSFE frac=0.16666666666666666 period=5.073076046220763 shift=0.845512674370127 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.691624501 Erelaxed=-11638.7450260207 gamma_rigid=282.126960764879 gamma_relaxed=279.727737573649 force_residual=1.1985150691991e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p1875.log": [
+      "GSFE frac=0.1875 period=5.073076046220763 shift=0.951201758666393 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.0554721706 Erelaxed=-11638.0762605307 gamma_rigid=310.708009259406 gamma_relaxed=309.774029928058 force_residual=5.10071151982316e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p208333333333.log": [
+      "GSFE frac=0.20833333333333331 period=5.073076046220763 shift=1.05689084296266 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.6013011613 Erelaxed=-11637.6176581254 gamma_rigid=331.113001933785 gamma_relaxed=330.37811633823 force_residual=9.0948082398512e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p229166666667.log": [
+      "GSFE frac=0.22916666666666666 period=5.073076046220763 shift=1.16257992725892 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.3885687051 Erelaxed=-11637.4023074727 gamma_rigid=340.670644587004 gamma_relaxed=340.053389309885 force_residual=5.7951884842639e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p25.log": [
+      "GSFE frac=0.25 period=5.073076046220763 shift=1.26826901155519 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.441944986 Erelaxed=-11637.4536030677 gamma_rigid=338.272555324524 gamma_relaxed=337.748781092267 force_residual=2.13677046807012e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p270833333333.log": [
+      "GSFE frac=0.2708333333333333 period=5.073076046220763 shift=1.37395809585146 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.6973857483 Erelaxed=-11637.7538231613 gamma_rigid=326.796114123387 gamma_relaxed=324.260494334311 force_residual=2.66657095709943e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p291666666667.log": [
+      "GSFE frac=0.29166666666666663 period=5.073076046220763 shift=1.47964718014772 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.0128042346 Erelaxed=-11638.144327824 gamma_rigid=312.624994059538 gamma_relaxed=306.715902939104 force_residual=1.6936182896885e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p3125.log": [
+      "GSFE frac=0.3125 period=5.073076046220763 shift=1.58533626444399 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.2512850204 Erelaxed=-11638.4431216361 gamma_rigid=301.910530591855 gamma_relaxed=293.291696148674 force_residual=1.38281081170129e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p333333333333.log": [
+      "GSFE frac=0.3333333333333333 period=5.073076046220763 shift=1.69102534874025 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.3378860999 Erelaxed=-11638.5517972952 gamma_rigid=298.019717755714 gamma_relaxed=288.409116718462 force_residual=2.01963892061092e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_1.log": [
+      "GSFE frac=1.0 period=5.073076046220763 shift=5.07307604622076 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.9711605227 Erelaxed=-11644.9711605227 gamma_rigid=0 gamma_relaxed=0 force_residual=1.58539847916472e-13"
+     ],
+     "phase/bcc.log": [
+      "PHASE bcc -5.046240740036 19.4031716015 1.0000000000"
+     ],
+     "phase/fcc.log": [
+      "PHASE fcc -4.989688727387 20.5443571978 1.0000000000"
+     ],
+     "phase/hcp.log": [
+      "PHASE hcp -5.054240955088 11.7157672836 1.5775472703"
+     ]
+    }
+   }
+  },
+  "gpu4x1": {
+   "nproc": 4,
+   "B": 1,
+   "candidates": 4,
+   "n_repeats": 3,
+   "repeats": [
+    {
+     "wall_s": 63.86762197688222,
+     "per_cand_s": 15.966905494220555,
+     "rcs": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ok": true,
+     "tail": null
+    },
+    {
+     "wall_s": 66.02388093806803,
+     "per_cand_s": 16.505970234517008,
+     "rcs": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ok": true,
+     "tail": null
+    },
+    {
+     "wall_s": 66.08021910302341,
+     "per_cand_s": 16.520054775755852,
+     "rcs": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ok": true,
+     "tail": null
+    }
+   ],
+   "ok": true,
+   "wall_s": 66.02388093806803,
+   "per_cand_s": 16.505970234517008,
+   "check": {
+    "workers_checked": 4,
+    "dat_files": 37,
+    "dat_max_rel": 0.0,
+    "result_lines": 59,
+    "lines_max_rel": 6.355779618483095e-12,
+    "lines_worst": {
+     "file": "fault/work/Zhou_Ti/z1/lammps_frac_0p0625.log",
+     "kept_line": 0,
+     "key": "gamma_relaxed",
+     "ref": 70.721353102724,
+     "new": 70.7213531022745
+    },
+    "lines_max_abs_small": 0.0,
+    "small_worst": {
+     "file": "bulk/hcp_surf_cell/basal_ctrl.log",
+     "kept_line": 0,
+     "key": 0,
+     "ref": 5.18010534887607e-11,
+     "new": 5.18010534887607e-11
+    },
+    "force_residual_max": 3.21165009556474e-12,
+    "missing": 0,
+    "missing_examples": [],
+    "extra_lines": 0,
+    "kept_lines_w00": {
+     "bulk/hcp_surf_cell/basal.log": [
+      "RESULT N 952",
+      "RESULT area_A2 416.04484858598601704",
+      "RESULT unrel_gamma 2.4610030566259077922",
+      "RESULT unrel_coordmin 9",
+      "RESULT rel_gamma 2.130842061888787331"
+     ],
+     "bulk/hcp_surf_cell/basal_ctrl.log": [
+      "RESULT ctrl_gamma 5.1801053488760698462e-11"
+     ],
+     "bulk/hcp_surf_cell/bulk.log": [
+      "RESULT ebpa -5.0542409550879972002",
+      "RESULT bulk_N 384"
+     ],
+     "bulk/hcp_surf_cell/cell_relax.log": [
+      "RESULT a 2.928941820905",
+      "RESULT c 4.620544174470",
+      "RESULT ebpa -5.054240955088",
+      "RESULT pxx -0.000000",
+      "RESULT pzz -0.000000"
+     ],
+     "bulk/hcp_surf_cell/prism.log": [
+      "RESULT N 896",
+      "RESULT area_A2 378.93254190125202285",
+      "RESULT unrel_gamma 2.4542475165520367675",
+      "RESULT unrel_coordmin 8",
+      "RESULT rel_gamma 1.9091635843148455631"
+     ],
+     "bulk/hcp_surf_cell/prism_ctrl.log": [
+      "RESULT ctrl_gamma 5.6874401304235937813e-11"
+     ],
+     "fault/work/Zhou_Ti/hcp_relax.log": [
+      "HCPRELAX 2.928941820905 1.577547270312 -5.054240955088"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0.log": [
+      "GSFE frac=0.0 period=5.073076046220763 shift=0 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5822.48558026137 Erelaxed=-5822.48558026137 gamma_rigid=0 gamma_relaxed=0 force_residual=3.44419260845617e-14"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p020833333333.log": [
+      "GSFE frac=0.020833333333333332 period=5.073076046220763 shift=0.105689084296266 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5822.29034694701 Erelaxed=-5822.29148797718 gamma_rigid=8.77144130236353 gamma_relaxed=8.7201771050172 force_residual=4.78836463498256e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p041666666667.log": [
+      "GSFE frac=0.041666666666666664 period=5.073076046220763 shift=0.211378168592532 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5821.72410440578 Erelaxed=-5821.73876494822 gamma_rigid=34.2115831633201 gamma_relaxed=33.5529143910739 force_residual=1.20218765498059e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p0625.log": [
+      "GSFE frac=0.0625 period=5.073076046220763 shift=0.317067252888798 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5820.86125080932 Erelaxed=-5820.9114758826 gamma_rigid=72.9778649257031 gamma_relaxed=70.7213531022745 force_residual=1.46534453585969e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p083333333333.log": [
+      "GSFE frac=0.08333333333333333 period=5.073076046220763 shift=0.422756337185064 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5819.83892491941 Erelaxed=-5819.92989843847 gamma_rigid=118.908917034483 gamma_relaxed=114.821659257157 force_residual=2.24091253366032e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p104166666667.log": [
+      "GSFE frac=0.10416666666666666 period=5.073076046220763 shift=0.528445421481329 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5818.80422372862 Erelaxed=-5818.91837611407 gamma_rigid=165.395966594915 gamma_relaxed=160.267328832529 force_residual=1.28495876590938e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p125.log": [
+      "GSFE frac=0.125 period=5.073076046220763 shift=0.634134505777595 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5817.84184828375 Erelaxed=-5817.95676893136 gamma_rigid=208.633565429881 gamma_relaxed=203.470411189287 force_residual=1.66937977655844e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p145833333333.log": [
+      "GSFE frac=0.14583333333333331 period=5.073076046220763 shift=0.739823590073861 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5816.97297247064 Erelaxed=-5817.06513280645 gamma_rigid=247.670413309648 gamma_relaxed=243.529834235799 force_residual=2.91541985865396e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p166666666667.log": [
+      "GSFE frac=0.16666666666666666 period=5.073076046220763 shift=0.845512674370127 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5816.20604423959 Erelaxed=-5816.25838892144 gamma_rigid=282.126960768475 gamma_relaxed=279.775219182522 force_residual=2.892900762691e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p1875.log": [
+      "GSFE frac=0.1875 period=5.073076046220763 shift=0.951201758666393 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.56989190925 Erelaxed=-5815.59067936414 gamma_rigid=310.708009260264 gamma_relaxed=309.774070598271 force_residual=9.76143732749605e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p208333333333.log": [
+      "GSFE frac=0.20833333333333331 period=5.073076046220763 shift=1.05689084296266 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.1157208999 Erelaxed=-5815.13137178274 gamma_rigid=331.11300193689 gamma_relaxed=330.409839156465 force_residual=2.75112018669615e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p229166666667.log": [
+      "GSFE frac=0.22916666666666666 period=5.073076046220763 shift=1.16257992725892 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5814.90298844369 Erelaxed=-5814.91593581196 gamma_rigid=340.6706445906 gamma_relaxed=340.08894529832 force_residual=6.4486374004363e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p25.log": [
+      "GSFE frac=0.25 period=5.073076046220763 shift=1.26826901155519 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5814.9563647246 Erelaxed=-5814.96796007559 gamma_rigid=338.27255532767 gamma_relaxed=337.751599460454 force_residual=3.44568124033273e-14"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p270833333333.log": [
+      "GSFE frac=0.2708333333333333 period=5.073076046220763 shift=1.37395809585146 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.21180548692 Erelaxed=-5815.26467513727 gamma_rigid=326.796114125676 gamma_relaxed=324.420786757764 force_residual=2.0672869171449e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p291666666667.log": [
+      "GSFE frac=0.29166666666666663 period=5.073076046220763 shift=1.47964718014772 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.52722397324 Erelaxed=-5815.64896205532 gamma_rigid=312.624994060886 gamma_relaxed=307.155546160937 force_residual=1.45430994754703e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p3125.log": [
+      "GSFE frac=0.3125 period=5.073076046220763 shift=1.58533626444399 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.76570475905 Erelaxed=-5815.94289519114 gamma_rigid=301.910530592754 gamma_relaxed=293.949719808404 force_residual=5.54179762941588e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p333333333333.log": [
+      "GSFE frac=0.3333333333333333 period=5.073076046220763 shift=1.69102534874025 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.85230583858 Erelaxed=-5816.04978933589 gamma_rigid=298.019717755265 gamma_relaxed=289.147180245376 force_residual=1.75379556797278e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_1.log": [
+      "GSFE frac=1.0 period=5.073076046220763 shift=5.07307604622076 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5822.48558026137 Erelaxed=-5822.48558026137 gamma_rigid=0 gamma_relaxed=0 force_residual=3.37230243729891e-14"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0.log": [
+      "GSFE frac=0.0 period=5.073076046220763 shift=0 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.9711605227 Erelaxed=-11644.9711605227 gamma_rigid=0 gamma_relaxed=0 force_residual=1.55875312657372e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p020833333333.log": [
+      "GSFE frac=0.020833333333333332 period=5.073076046220763 shift=0.105689084296266 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.7759272084 Erelaxed=-11644.7771163285 gamma_rigid=8.77144129966666 gamma_relaxed=8.71801651821148 force_residual=3.54868900175162e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p041666666667.log": [
+      "GSFE frac=0.041666666666666664 period=5.073076046220763 shift=0.211378168592532 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.2096846671 Erelaxed=-11644.2249853439 gamma_rigid=34.2115831638104 gamma_relaxed=33.52415443839 force_residual=1.67665881178891e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p0625.log": [
+      "GSFE frac=0.0625 period=5.073076046220763 shift=0.317067252888798 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11643.3468310707 Erelaxed=-11643.3993166944 gamma_rigid=72.9778649234965 gamma_relaxed=70.619791102858 force_residual=2.74469775249717e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p083333333333.log": [
+      "GSFE frac=0.08333333333333333 period=5.073076046220763 shift=0.422756337185064 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11642.3245051808 Erelaxed=-11642.4196121349 gamma_rigid=118.908917031745 gamma_relaxed=114.635952307158 force_residual=2.7407794729508e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p104166666667.log": [
+      "GSFE frac=0.10416666666666666 period=5.073076046220763 shift=0.528445421481329 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11641.28980399 Erelaxed=-11641.4089745776 gamma_rigid=165.395966592709 gamma_relaxed=160.04187107097 force_residual=6.15438703146544e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p125.log": [
+      "GSFE frac=0.125 period=5.073076046220763 shift=0.634134505777595 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11640.3274285451 Erelaxed=-11640.4469905177 gamma_rigid=208.633565428941 gamma_relaxed=203.261885764118 force_residual=1.31173118148929e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p145833333333.log": [
+      "GSFE frac=0.14583333333333331 period=5.073076046220763 shift=0.739823590073861 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11639.458552732 Erelaxed=-11639.5538094956 gamma_rigid=247.67041330834 gamma_relaxed=243.390717943306 force_residual=2.21776538309577e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p166666666667.log": [
+      "GSFE frac=0.16666666666666666 period=5.073076046220763 shift=0.845512674370127 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.691624501 Erelaxed=-11638.7450260207 gamma_rigid=282.126960764879 gamma_relaxed=279.727737573649 force_residual=1.17561517884656e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p1875.log": [
+      "GSFE frac=0.1875 period=5.073076046220763 shift=0.951201758666393 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.0554721706 Erelaxed=-11638.0762605307 gamma_rigid=310.708009259406 gamma_relaxed=309.774029928058 force_residual=4.59521309892352e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p208333333333.log": [
+      "GSFE frac=0.20833333333333331 period=5.073076046220763 shift=1.05689084296266 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.6013011613 Erelaxed=-11637.6176581254 gamma_rigid=331.113001933785 gamma_relaxed=330.37811633823 force_residual=9.0795470100713e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p229166666667.log": [
+      "GSFE frac=0.22916666666666666 period=5.073076046220763 shift=1.16257992725892 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.3885687051 Erelaxed=-11637.4023074727 gamma_rigid=340.670644587004 gamma_relaxed=340.053389309885 force_residual=6.64083459717916e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p25.log": [
+      "GSFE frac=0.25 period=5.073076046220763 shift=1.26826901155519 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.441944986 Erelaxed=-11637.4536030677 gamma_rigid=338.272555324524 gamma_relaxed=337.748781092267 force_residual=2.10325029961766e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p270833333333.log": [
+      "GSFE frac=0.2708333333333333 period=5.073076046220763 shift=1.37395809585146 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.6973857483 Erelaxed=-11637.7538231613 gamma_rigid=326.796114123387 gamma_relaxed=324.260494334311 force_residual=2.64478035690496e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p291666666667.log": [
+      "GSFE frac=0.29166666666666663 period=5.073076046220763 shift=1.47964718014772 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.0128042346 Erelaxed=-11638.144327824 gamma_rigid=312.624994059538 gamma_relaxed=306.715902939104 force_residual=1.68172973376984e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p3125.log": [
+      "GSFE frac=0.3125 period=5.073076046220763 shift=1.58533626444399 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.2512850204 Erelaxed=-11638.4431216361 gamma_rigid=301.910530591855 gamma_relaxed=293.291696148674 force_residual=1.38461291495415e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p333333333333.log": [
+      "GSFE frac=0.3333333333333333 period=5.073076046220763 shift=1.69102534874025 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.3378860999 Erelaxed=-11638.5517972952 gamma_rigid=298.019717755714 gamma_relaxed=288.409116718462 force_residual=2.59877697432378e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_1.log": [
+      "GSFE frac=1.0 period=5.073076046220763 shift=5.07307604622076 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.9711605227 Erelaxed=-11644.9711605227 gamma_rigid=0 gamma_relaxed=0 force_residual=1.58983937126322e-13"
+     ],
+     "phase/bcc.log": [
+      "PHASE bcc -5.046240740036 19.4031716015 1.0000000000"
+     ],
+     "phase/fcc.log": [
+      "PHASE fcc -4.989688727387 20.5443571978 1.0000000000"
+     ],
+     "phase/hcp.log": [
+      "PHASE hcp -5.054240955088 11.7157672836 1.5775472703"
+     ]
+    }
+   }
+  },
+  "gpu16x1": {
+   "nproc": 16,
+   "B": 1,
+   "candidates": 16,
+   "n_repeats": 1,
+   "repeats": [
+    {
+     "wall_s": 264.82424932159483,
+     "per_cand_s": 16.551515582599677,
+     "rcs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ok": true,
+     "tail": null
+    }
+   ],
+   "ok": true,
+   "wall_s": 264.82424932159483,
+   "per_cand_s": 16.551515582599677,
+   "check": {
+    "workers_checked": 16,
+    "dat_files": 37,
+    "dat_max_rel": 0.0,
+    "result_lines": 59,
+    "lines_max_rel": 6.355779618483095e-12,
+    "lines_worst": {
+     "file": "fault/work/Zhou_Ti/z1/lammps_frac_0p0625.log",
+     "kept_line": 0,
+     "key": "gamma_relaxed",
+     "ref": 70.721353102724,
+     "new": 70.7213531022745
+    },
+    "lines_max_abs_small": 0.0,
+    "small_worst": {
+     "file": "bulk/hcp_surf_cell/basal_ctrl.log",
+     "kept_line": 0,
+     "key": 0,
+     "ref": 5.18010534887607e-11,
+     "new": 5.18010534887607e-11
+    },
+    "force_residual_max": 1.2832010260016e-10,
+    "missing": 0,
+    "missing_examples": [],
+    "extra_lines": 0,
+    "kept_lines_w00": {
+     "bulk/hcp_surf_cell/basal.log": [
+      "RESULT N 952",
+      "RESULT area_A2 416.04484858598601704",
+      "RESULT unrel_gamma 2.4610030566259077922",
+      "RESULT unrel_coordmin 9",
+      "RESULT rel_gamma 2.130842061888787331"
+     ],
+     "bulk/hcp_surf_cell/basal_ctrl.log": [
+      "RESULT ctrl_gamma 5.1801053488760698462e-11"
+     ],
+     "bulk/hcp_surf_cell/bulk.log": [
+      "RESULT ebpa -5.054240955087996312",
+      "RESULT bulk_N 384"
+     ],
+     "bulk/hcp_surf_cell/cell_relax.log": [
+      "RESULT a 2.928941820905",
+      "RESULT c 4.620544174470",
+      "RESULT ebpa -5.054240955088",
+      "RESULT pxx -0.000000",
+      "RESULT pzz -0.000000"
+     ],
+     "bulk/hcp_surf_cell/prism.log": [
+      "RESULT N 896",
+      "RESULT area_A2 378.93254190125202285",
+      "RESULT unrel_gamma 2.4542475165520558633",
+      "RESULT unrel_coordmin 8",
+      "RESULT rel_gamma 1.9091635843148455631"
+     ],
+     "bulk/hcp_surf_cell/prism_ctrl.log": [
+      "RESULT ctrl_gamma 5.6874401304235937813e-11"
+     ],
+     "fault/work/Zhou_Ti/hcp_relax.log": [
+      "HCPRELAX 2.928941820905 1.577547270312 -5.054240955088"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0.log": [
+      "GSFE frac=0.0 period=5.073076046220763 shift=0 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5822.48558026137 Erelaxed=-5822.48558026137 gamma_rigid=0 gamma_relaxed=0 force_residual=3.32328091369634e-14"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p020833333333.log": [
+      "GSFE frac=0.020833333333333332 period=5.073076046220763 shift=0.105689084296266 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5822.29034694701 Erelaxed=-5822.29148797718 gamma_rigid=8.77144130236353 gamma_relaxed=8.7201771050172 force_residual=4.79134564462065e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p041666666667.log": [
+      "GSFE frac=0.041666666666666664 period=5.073076046220763 shift=0.211378168592532 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5821.72410440578 Erelaxed=-5821.73876494822 gamma_rigid=34.2115831633201 gamma_relaxed=33.5529143910739 force_residual=1.20456692309558e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p0625.log": [
+      "GSFE frac=0.0625 period=5.073076046220763 shift=0.317067252888798 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5820.86125080932 Erelaxed=-5820.91147588259 gamma_rigid=72.9778649257031 gamma_relaxed=70.721353102724 force_residual=1.44102611787655e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p083333333333.log": [
+      "GSFE frac=0.08333333333333333 period=5.073076046220763 shift=0.422756337185064 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5819.83892491941 Erelaxed=-5819.92989843847 gamma_rigid=118.908917034483 gamma_relaxed=114.821659257157 force_residual=2.24373049707936e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p104166666667.log": [
+      "GSFE frac=0.10416666666666666 period=5.073076046220763 shift=0.528445421481329 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5818.80422372862 Erelaxed=-5818.91837611407 gamma_rigid=165.395966594915 gamma_relaxed=160.267328832529 force_residual=1.28318094878518e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p125.log": [
+      "GSFE frac=0.125 period=5.073076046220763 shift=0.634134505777595 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5817.84184828375 Erelaxed=-5817.95676893136 gamma_rigid=208.633565429881 gamma_relaxed=203.470411189287 force_residual=1.65880547823129e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p145833333333.log": [
+      "GSFE frac=0.14583333333333331 period=5.073076046220763 shift=0.739823590073861 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5816.97297247065 Erelaxed=-5817.06513280645 gamma_rigid=247.670413309198 gamma_relaxed=243.529834235799 force_residual=2.9329121596644e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p166666666667.log": [
+      "GSFE frac=0.16666666666666666 period=5.073076046220763 shift=0.845512674370127 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5816.20604423959 Erelaxed=-5816.25838892144 gamma_rigid=282.126960768475 gamma_relaxed=279.775219182522 force_residual=2.93876034618279e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p1875.log": [
+      "GSFE frac=0.1875 period=5.073076046220763 shift=0.951201758666393 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.56989190925 Erelaxed=-5815.59067936414 gamma_rigid=310.708009260264 gamma_relaxed=309.774070598271 force_residual=9.75327349266031e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p208333333333.log": [
+      "GSFE frac=0.20833333333333331 period=5.073076046220763 shift=1.05689084296266 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.1157208999 Erelaxed=-5815.13137178274 gamma_rigid=331.11300193689 gamma_relaxed=330.409839156465 force_residual=2.66592737468985e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p229166666667.log": [
+      "GSFE frac=0.22916666666666666 period=5.073076046220763 shift=1.16257992725892 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5814.90298844369 Erelaxed=-5814.91593581196 gamma_rigid=340.6706445906 gamma_relaxed=340.08894529832 force_residual=6.69999917091851e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p25.log": [
+      "GSFE frac=0.25 period=5.073076046220763 shift=1.26826901155519 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5814.95636472461 Erelaxed=-5814.96796007559 gamma_rigid=338.272555327221 gamma_relaxed=337.751599460454 force_residual=1.32770762429051e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p270833333333.log": [
+      "GSFE frac=0.2708333333333333 period=5.073076046220763 shift=1.37395809585146 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.21180548692 Erelaxed=-5815.26467513727 gamma_rigid=326.796114125676 gamma_relaxed=324.420786757764 force_residual=2.05397644376852e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p291666666667.log": [
+      "GSFE frac=0.29166666666666663 period=5.073076046220763 shift=1.47964718014772 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.52722397324 Erelaxed=-5815.64896205532 gamma_rigid=312.624994060886 gamma_relaxed=307.155546160937 force_residual=1.48199455704827e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p3125.log": [
+      "GSFE frac=0.3125 period=5.073076046220763 shift=1.58533626444399 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.76570475905 Erelaxed=-5815.94289519114 gamma_rigid=301.910530592754 gamma_relaxed=293.949719808404 force_residual=5.25201181864407e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p333333333333.log": [
+      "GSFE frac=0.3333333333333333 period=5.073076046220763 shift=1.69102534874025 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.85230583858 Erelaxed=-5816.04978933589 gamma_rigid=298.019717755265 gamma_relaxed=289.147180245376 force_residual=1.76799468619947e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_1.log": [
+      "GSFE frac=1.0 period=5.073076046220763 shift=5.07307604622076 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5822.48558026137 Erelaxed=-5822.48558026137 gamma_rigid=0 gamma_relaxed=0 force_residual=3.37507799486048e-14"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0.log": [
+      "GSFE frac=0.0 period=5.073076046220763 shift=0 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.9711605227 Erelaxed=-11644.9711605227 gamma_rigid=0 gamma_relaxed=0 force_residual=1.56146796881362e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p020833333333.log": [
+      "GSFE frac=0.020833333333333332 period=5.073076046220763 shift=0.105689084296266 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.7759272084 Erelaxed=-11644.7771163285 gamma_rigid=8.77144129966666 gamma_relaxed=8.71801651821148 force_residual=2.8967721030595e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p041666666667.log": [
+      "GSFE frac=0.041666666666666664 period=5.073076046220763 shift=0.211378168592532 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.2096846671 Erelaxed=-11644.2249853439 gamma_rigid=34.2115831638104 gamma_relaxed=33.52415443839 force_residual=1.71473946153355e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p0625.log": [
+      "GSFE frac=0.0625 period=5.073076046220763 shift=0.317067252888798 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11643.3468310707 Erelaxed=-11643.3993166944 gamma_rigid=72.9778649234965 gamma_relaxed=70.619791102858 force_residual=2.52869344412752e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p083333333333.log": [
+      "GSFE frac=0.08333333333333333 period=5.073076046220763 shift=0.422756337185064 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11642.3245051808 Erelaxed=-11642.4196121349 gamma_rigid=118.908917031745 gamma_relaxed=114.635952307158 force_residual=2.69329922278103e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p104166666667.log": [
+      "GSFE frac=0.10416666666666666 period=5.073076046220763 shift=0.528445421481329 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11641.28980399 Erelaxed=-11641.4089745776 gamma_rigid=165.395966592709 gamma_relaxed=160.04187107097 force_residual=6.34068434303398e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p125.log": [
+      "GSFE frac=0.125 period=5.073076046220763 shift=0.634134505777595 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11640.3274285451 Erelaxed=-11640.4469905177 gamma_rigid=208.633565428941 gamma_relaxed=203.261885764118 force_residual=1.2749078945566e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p145833333333.log": [
+      "GSFE frac=0.14583333333333331 period=5.073076046220763 shift=0.739823590073861 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11639.458552732 Erelaxed=-11639.5538094956 gamma_rigid=247.67041330834 gamma_relaxed=243.390717943306 force_residual=2.06523479136535e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p166666666667.log": [
+      "GSFE frac=0.16666666666666666 period=5.073076046220763 shift=0.845512674370127 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.691624501 Erelaxed=-11638.7450260207 gamma_rigid=282.126960764879 gamma_relaxed=279.727737573649 force_residual=1.19586839828837e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p1875.log": [
+      "GSFE frac=0.1875 period=5.073076046220763 shift=0.951201758666393 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.0554721706 Erelaxed=-11638.0762605307 gamma_rigid=310.708009259406 gamma_relaxed=309.774029928058 force_residual=1.70783063814631e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p208333333333.log": [
+      "GSFE frac=0.20833333333333331 period=5.073076046220763 shift=1.05689084296266 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.6013011613 Erelaxed=-11637.6176581254 gamma_rigid=331.113001933785 gamma_relaxed=330.37811633823 force_residual=8.8905795753673e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p229166666667.log": [
+      "GSFE frac=0.22916666666666666 period=5.073076046220763 shift=1.16257992725892 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.3885687051 Erelaxed=-11637.4023074727 gamma_rigid=340.670644587004 gamma_relaxed=340.053389309885 force_residual=5.92220232407828e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p25.log": [
+      "GSFE frac=0.25 period=5.073076046220763 shift=1.26826901155519 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.441944986 Erelaxed=-11637.4536030677 gamma_rigid=338.272555324524 gamma_relaxed=337.748781092267 force_residual=1.98410036034572e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p270833333333.log": [
+      "GSFE frac=0.2708333333333333 period=5.073076046220763 shift=1.37395809585146 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.6973857483 Erelaxed=-11637.7538231613 gamma_rigid=326.796114123387 gamma_relaxed=324.260494334311 force_residual=2.57430151685573e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p291666666667.log": [
+      "GSFE frac=0.29166666666666663 period=5.073076046220763 shift=1.47964718014772 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.0128042346 Erelaxed=-11638.144327824 gamma_rigid=312.624994059538 gamma_relaxed=306.715902939104 force_residual=1.66609526739206e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p3125.log": [
+      "GSFE frac=0.3125 period=5.073076046220763 shift=1.58533626444399 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.2512850204 Erelaxed=-11638.4431216361 gamma_rigid=301.910530591855 gamma_relaxed=293.291696148674 force_residual=1.38486184325659e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p333333333333.log": [
+      "GSFE frac=0.3333333333333333 period=5.073076046220763 shift=1.69102534874025 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.3378860999 Erelaxed=-11638.5517972952 gamma_rigid=298.019717755714 gamma_relaxed=288.409116718462 force_residual=2.64800846045332e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_1.log": [
+      "GSFE frac=1.0 period=5.073076046220763 shift=5.07307604622076 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.9711605227 Erelaxed=-11644.9711605227 gamma_rigid=0 gamma_relaxed=0 force_residual=1.58946640571589e-13"
+     ],
+     "phase/bcc.log": [
+      "PHASE bcc -5.046240740036 19.4031716015 1.0000000000"
+     ],
+     "phase/fcc.log": [
+      "PHASE fcc -4.989688727387 20.5443571978 1.0000000000"
+     ],
+     "phase/hcp.log": [
+      "PHASE hcp -5.054240955088 11.7157672836 1.5775472703"
+     ]
+    }
+   }
+  },
+  "gpu64x1": {
+   "nproc": 64,
+   "B": 1,
+   "candidates": 64,
+   "n_repeats": 1,
+   "repeats": [
+    {
+     "wall_s": 1108.6363466233015,
+     "per_cand_s": 17.322442915989086,
+     "rcs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ok": true,
+     "tail": null
+    }
+   ],
+   "ok": true,
+   "wall_s": 1108.6363466233015,
+   "per_cand_s": 17.322442915989086,
+   "check": {
+    "workers_checked": 64,
+    "dat_files": 37,
+    "dat_max_rel": 0.0,
+    "result_lines": 59,
+    "lines_max_rel": 1.507948496012042e-11,
+    "lines_worst": {
+     "file": "fault/work/Zhou_Ti/z2/lammps_frac_0p333333333333.log",
+     "kept_line": 0,
+     "key": "gamma_rigid",
+     "ref": 298.019717755714,
+     "new": 298.01971775122
+    },
+    "lines_max_abs_small": 0.0,
+    "small_worst": {
+     "file": "bulk/hcp_surf_cell/basal_ctrl.log",
+     "kept_line": 0,
+     "key": 0,
+     "ref": 5.18010534887607e-11,
+     "new": 5.18010534887607e-11
+    },
+    "force_residual_max": 1.28480124139647e-10,
+    "missing": 0,
+    "missing_examples": [],
+    "extra_lines": 0,
+    "kept_lines_w00": {
+     "bulk/hcp_surf_cell/basal.log": [
+      "RESULT N 952",
+      "RESULT area_A2 416.04484858598601704",
+      "RESULT unrel_gamma 2.4610030566259077922",
+      "RESULT unrel_coordmin 9",
+      "RESULT rel_gamma 2.130842061888787331"
+     ],
+     "bulk/hcp_surf_cell/basal_ctrl.log": [
+      "RESULT ctrl_gamma 5.1801053488760698462e-11"
+     ],
+     "bulk/hcp_surf_cell/bulk.log": [
+      "RESULT ebpa -5.0542409550879972002",
+      "RESULT bulk_N 384"
+     ],
+     "bulk/hcp_surf_cell/cell_relax.log": [
+      "RESULT a 2.928941820905",
+      "RESULT c 4.620544174470",
+      "RESULT ebpa -5.054240955088",
+      "RESULT pxx -0.000000",
+      "RESULT pzz -0.000000"
+     ],
+     "bulk/hcp_surf_cell/prism.log": [
+      "RESULT N 896",
+      "RESULT area_A2 378.93254190125202285",
+      "RESULT unrel_gamma 2.4542475165520367675",
+      "RESULT unrel_coordmin 8",
+      "RESULT rel_gamma 1.9091635843148071494"
+     ],
+     "bulk/hcp_surf_cell/prism_ctrl.log": [
+      "RESULT ctrl_gamma 5.6874401304235937813e-11"
+     ],
+     "fault/work/Zhou_Ti/hcp_relax.log": [
+      "HCPRELAX 2.928941820905 1.577547270312 -5.054240955088"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0.log": [
+      "GSFE frac=0.0 period=5.073076046220763 shift=0 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5822.48558026137 Erelaxed=-5822.48558026137 gamma_rigid=0 gamma_relaxed=0 force_residual=3.43317711438371e-14"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p020833333333.log": [
+      "GSFE frac=0.020833333333333332 period=5.073076046220763 shift=0.105689084296266 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5822.29034694701 Erelaxed=-5822.29148797718 gamma_rigid=8.77144130236353 gamma_relaxed=8.7201771050172 force_residual=4.78413521736484e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p041666666667.log": [
+      "GSFE frac=0.041666666666666664 period=5.073076046220763 shift=0.211378168592532 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5821.72410440578 Erelaxed=-5821.73876494822 gamma_rigid=34.2115831633201 gamma_relaxed=33.5529143910739 force_residual=1.20096424124916e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p0625.log": [
+      "GSFE frac=0.0625 period=5.073076046220763 shift=0.317067252888798 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5820.86125080932 Erelaxed=-5820.9114758826 gamma_rigid=72.9778649257031 gamma_relaxed=70.7213531022745 force_residual=1.43768330573835e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p083333333333.log": [
+      "GSFE frac=0.08333333333333333 period=5.073076046220763 shift=0.422756337185064 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5819.83892491941 Erelaxed=-5819.92989843847 gamma_rigid=118.908917034483 gamma_relaxed=114.821659257157 force_residual=2.22344042591534e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p104166666667.log": [
+      "GSFE frac=0.10416666666666666 period=5.073076046220763 shift=0.528445421481329 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5818.80422372862 Erelaxed=-5818.91837611407 gamma_rigid=165.395966594915 gamma_relaxed=160.267328832529 force_residual=1.28311258306194e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p125.log": [
+      "GSFE frac=0.125 period=5.073076046220763 shift=0.634134505777595 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5817.84184828375 Erelaxed=-5817.95676893136 gamma_rigid=208.633565429881 gamma_relaxed=203.470411189287 force_residual=1.66950478506893e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p145833333333.log": [
+      "GSFE frac=0.14583333333333331 period=5.073076046220763 shift=0.739823590073861 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5816.97297247064 Erelaxed=-5817.06513280645 gamma_rigid=247.670413309648 gamma_relaxed=243.529834235799 force_residual=2.90844884780179e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p166666666667.log": [
+      "GSFE frac=0.16666666666666666 period=5.073076046220763 shift=0.845512674370127 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5816.20604423959 Erelaxed=-5816.25838892144 gamma_rigid=282.126960768475 gamma_relaxed=279.775219182522 force_residual=2.99917839315881e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p1875.log": [
+      "GSFE frac=0.1875 period=5.073076046220763 shift=0.951201758666393 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.56989190925 Erelaxed=-5815.59067936414 gamma_rigid=310.708009260264 gamma_relaxed=309.774070598271 force_residual=9.75137017151135e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p208333333333.log": [
+      "GSFE frac=0.20833333333333331 period=5.073076046220763 shift=1.05689084296266 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.1157208999 Erelaxed=-5815.13137178274 gamma_rigid=331.11300193689 gamma_relaxed=330.409839156465 force_residual=2.72003394200665e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p229166666667.log": [
+      "GSFE frac=0.22916666666666666 period=5.073076046220763 shift=1.16257992725892 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5814.90298844369 Erelaxed=-5814.91593581196 gamma_rigid=340.6706445906 gamma_relaxed=340.08894529832 force_residual=6.42876377132673e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p25.log": [
+      "GSFE frac=0.25 period=5.073076046220763 shift=1.26826901155519 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5814.9563647246 Erelaxed=-5814.96796007559 gamma_rigid=338.27255532767 gamma_relaxed=337.751599460454 force_residual=1.32741727494872e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p270833333333.log": [
+      "GSFE frac=0.2708333333333333 period=5.073076046220763 shift=1.37395809585146 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.21180548692 Erelaxed=-5815.26467513727 gamma_rigid=326.796114125676 gamma_relaxed=324.420786757764 force_residual=2.05665292332376e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p291666666667.log": [
+      "GSFE frac=0.29166666666666663 period=5.073076046220763 shift=1.47964718014772 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.52722397324 Erelaxed=-5815.64896205532 gamma_rigid=312.624994060886 gamma_relaxed=307.155546160937 force_residual=1.45748776190228e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p3125.log": [
+      "GSFE frac=0.3125 period=5.073076046220763 shift=1.58533626444399 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.76570475905 Erelaxed=-5815.94289519114 gamma_rigid=301.910530592754 gamma_relaxed=293.949719808404 force_residual=5.23920940269026e-13"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_0p333333333333.log": [
+      "GSFE frac=0.3333333333333333 period=5.073076046220763 shift=1.69102534874025 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5815.85230583858 Erelaxed=-5816.04978933589 gamma_rigid=298.019717755265 gamma_relaxed=289.147180245376 force_residual=1.76861273564789e-12"
+     ],
+     "fault/work/Zhou_Ti/z1/lammps_frac_1.log": [
+      "GSFE frac=1.0 period=5.073076046220763 shift=5.07307604622076 nat=1152 nup=576 area=356.609870217777 E0=-5822.48558026137 Erigid=-5822.48558026137 Erelaxed=-5822.48558026137 gamma_rigid=0 gamma_relaxed=0 force_residual=3.37507799486048e-14"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0.log": [
+      "GSFE frac=0.0 period=5.073076046220763 shift=0 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.9711605227 Erelaxed=-11644.9711605227 gamma_rigid=0 gamma_relaxed=0 force_residual=1.56370576209763e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p020833333333.log": [
+      "GSFE frac=0.020833333333333332 period=5.073076046220763 shift=0.105689084296266 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.7759272084 Erelaxed=-11644.7771163285 gamma_rigid=8.77144129966666 gamma_relaxed=8.71801651821148 force_residual=3.17885688043377e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p041666666667.log": [
+      "GSFE frac=0.041666666666666664 period=5.073076046220763 shift=0.211378168592532 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.2096846671 Erelaxed=-11644.2249853439 gamma_rigid=34.2115831638104 gamma_relaxed=33.52415443839 force_residual=1.64650466135467e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p0625.log": [
+      "GSFE frac=0.0625 period=5.073076046220763 shift=0.317067252888798 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11643.3468310707 Erelaxed=-11643.3993166944 gamma_rigid=72.9778649234965 gamma_relaxed=70.619791102858 force_residual=2.5336338929649e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p083333333333.log": [
+      "GSFE frac=0.08333333333333333 period=5.073076046220763 shift=0.422756337185064 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11642.3245051808 Erelaxed=-11642.4196121349 gamma_rigid=118.908917031745 gamma_relaxed=114.635952307158 force_residual=2.74275672906463e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p104166666667.log": [
+      "GSFE frac=0.10416666666666666 period=5.073076046220763 shift=0.528445421481329 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11641.28980399 Erelaxed=-11641.4089745776 gamma_rigid=165.395966592709 gamma_relaxed=160.04187107097 force_residual=6.79831191341407e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p125.log": [
+      "GSFE frac=0.125 period=5.073076046220763 shift=0.634134505777595 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11640.3274285451 Erelaxed=-11640.4469905177 gamma_rigid=208.633565428941 gamma_relaxed=203.261885764118 force_residual=1.28187279025441e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p145833333333.log": [
+      "GSFE frac=0.14583333333333331 period=5.073076046220763 shift=0.739823590073861 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11639.458552732 Erelaxed=-11639.5538094956 gamma_rigid=247.67041330834 gamma_relaxed=243.390717943306 force_residual=2.19468662197137e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p166666666667.log": [
+      "GSFE frac=0.16666666666666666 period=5.073076046220763 shift=0.845512674370127 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.691624501 Erelaxed=-11638.7450260207 gamma_rigid=282.126960764879 gamma_relaxed=279.727737573649 force_residual=1.19449262945034e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p1875.log": [
+      "GSFE frac=0.1875 period=5.073076046220763 shift=0.951201758666393 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.0554721706 Erelaxed=-11638.0762605307 gamma_rigid=310.708009259406 gamma_relaxed=309.774029928058 force_residual=1.78826094557327e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p208333333333.log": [
+      "GSFE frac=0.20833333333333331 period=5.073076046220763 shift=1.05689084296266 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.6013011613 Erelaxed=-11637.6176581254 gamma_rigid=331.113001933785 gamma_relaxed=330.37811633823 force_residual=8.83560233441369e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p229166666667.log": [
+      "GSFE frac=0.22916666666666666 period=5.073076046220763 shift=1.16257992725892 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.3885687051 Erelaxed=-11637.4023074727 gamma_rigid=340.670644587004 gamma_relaxed=340.053389309885 force_residual=6.13570287378304e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p25.log": [
+      "GSFE frac=0.25 period=5.073076046220763 shift=1.26826901155519 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.441944986 Erelaxed=-11637.4536030677 gamma_rigid=338.272555324524 gamma_relaxed=337.748781092267 force_residual=1.96441406096945e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p270833333333.log": [
+      "GSFE frac=0.2708333333333333 period=5.073076046220763 shift=1.37395809585146 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11637.6973857483 Erelaxed=-11637.7538231613 gamma_rigid=326.796114123387 gamma_relaxed=324.260494334311 force_residual=2.75845232072802e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p291666666667.log": [
+      "GSFE frac=0.29166666666666663 period=5.073076046220763 shift=1.47964718014772 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.0128042346 Erelaxed=-11638.144327824 gamma_rigid=312.624994059538 gamma_relaxed=306.715902939104 force_residual=1.6982654115745e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p3125.log": [
+      "GSFE frac=0.3125 period=5.073076046220763 shift=1.58533626444399 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.2512850204 Erelaxed=-11638.4431216361 gamma_rigid=301.910530591855 gamma_relaxed=293.291696148674 force_residual=1.31871042408883e-12"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_0p333333333333.log": [
+      "GSFE frac=0.3333333333333333 period=5.073076046220763 shift=1.69102534874025 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11638.3378860999 Erelaxed=-11638.5517972952 gamma_rigid=298.019717755714 gamma_relaxed=288.409116718462 force_residual=2.55200334063795e-13"
+     ],
+     "fault/work/Zhou_Ti/z2/lammps_frac_1.log": [
+      "GSFE frac=1.0 period=5.073076046220763 shift=5.07307604622076 nat=2304 nup=1152 area=356.609870217777 E0=-11644.9711605227 Erigid=-11644.9711605227 Erelaxed=-11644.9711605227 gamma_rigid=0 gamma_relaxed=0 force_residual=1.58539847916472e-13"
+     ],
+     "phase/bcc.log": [
+      "PHASE bcc -5.046240740036 19.4031716015 1.0000000000"
+     ],
+     "phase/fcc.log": [
+      "PHASE fcc -4.989688727387 20.5443571978 1.0000000000"
+     ],
+     "phase/hcp.log": [
+      "PHASE hcp -5.054240955088 11.7157672836 1.5775472703"
+     ]
+    }
+   }
+  }
+ },
+ "lmp_real": "/apps/arch/software/LAMMPS/22Jul2025_update4-foss-2025b-kokkos-CUDA-12.9.1/bin/lmp",
+ "loaded_modules": "shared:slurm/slurm/25.11:apps:useful_scripts:DefaultModules:GCCcore/14.3.0:zlib/1.3.1-GCCcore-14.3.0:binutils/2.44-GCCcore-14.3.0:GCC/14.3.0:numactl/2.0.19-GCCcore-14.3.0:XZ/5.8.1-GCCcore-14.3.0:libxml2/2.14.3-GCCcore-14.3.0:libpciaccess/0.18.1-GCCcore-14.3.0:hwloc/2.12.1-GCCcore-14.3.0:OpenSSL/3:libevent/2.1.12-GCCcore-14.3.0:UCX/1.19.0-GCCcore-14.3.0:libfabric/2.1.0-GCCcore-14.3.0:PMIx/5.0.8-GCCcore-14.3.0:PRRTE/3.0.11-GCCcore-14.3.0:UCC/1.4.4-GCCcore-14.3.0:OpenMPI/5.0.8-GCC-14.3.0:OpenBLAS/0.3.30-GCC-14.3.0:FlexiBLAS/3.4.5-GCC-14.3.0:FFTW/3.3.10-GCC-14.3.0:gompi/2025b:FFTW.MPI/3.3.10-gompi-2025b:ScaLAPACK/2.2.2-gompi-2025b-fb:foss/2025b:CUDA/12.9.1:GDRCopy/2.5-GCCcore-14.3.0:UCX-CUDA/1.19.0-GCCcore-14.3.0-CUDA-12.9.1:NCCL/2.27.7-GCCcore-14.3.0-CUDA-12.9.1:bzip2/1.0.8-GCCcore-14.3.0:ncurses/6.5-GCCcore-14.3.0:libreadline/8.2-GCCcore-14.3.0:libtommath/1.3.0-GCCcore-14.3.0:Tcl/9.0.1-GCCcore-14.3.0:SQLite/3.50.1-GCCcore-14.3.0:libffi/3.5.1-GCCcore-14.3.0:Python/3.13.5-GCCcore-14.3.0:libpng/1.6.50-GCCcore-14.3.0:libjpeg-turbo/3.1.1-GCCcore-14.3.0:libaec/1.1.4-GCCcore-14.3.0:Perl/5.40.2-GCCcore-14.3.0:HDF5/1.14.6-gompi-2025b:libidn2/2.3.8-GCCcore-14.3.0:libiconv/1.18-GCCcore-14.3.0:libunistring/1.3-GCCcore-14.3.0:libpsl/0.21.5-GCCcore-14.3.0:cURL/8.14.1-GCCcore-14.3.0:Szip/2.1.1-GCCcore-14.3.0:netCDF/4.9.3-gompi-2025b:GSL/2.8-GCC-14.3.0:gzip/1.14-GCCcore-14.3.0:PCRE/8.45-GCCcore-14.3.0:x264/20250831-GCCcore-14.3.0:LAME/3.100-GCCcore-14.3.0:x265/4.1-GCCcore-14.3.0:dav1d/1.5.2-GCCcore-14.3.0:SVT-AV1/3.1.2-GCCcore-14.3.0:libaom/3.10.0-GCCcore-14.3.0:libvpx/1.15.2-GCCcore-14.3.0:jbigkit/2.1-GCCcore-14.3.0:lz4/1.10.0-GCCcore-14.3.0:zstd/1.5.7-GCCcore-14.3.0:libdeflate/1.24-GCCcore-14.3.0:LibTIFF/4.7.0-GCCcore-14.3.0:giflib/5.2.2-GCCcore-14.3.0:libwebp/1.5.0-GCCcore-14.3.0:libogg/1.3.6-GCCcore-14.3.0:libvorbis/1.3.7-GCCcore-14.3.0:libopus/1.5.2-GCCcore-14.3.0:expat/2.7.1-GCCcore-14.3.0:Brotli/1.1.0-GCCcore-14.3.0:freetype/2.13.3-GCCcore-14.3.0:util-linux/2.41-GCCcore-14.3.0:fontconfig/2.17.0-GCCcore-14.3.0:xorg-macros/1.20.2-GCCcore-14.3.0:X11/20250608-GCCcore-14.3.0:FriBidi/1.0.16-GCCcore-14.3.0:SDL2/2.32.10-GCCcore-14.3.0:FFmpeg/7.1.2-GCCcore-14.3.0:Voro++/0.4.6-GCCcore-14.3.0:libarchive/3.8.1-GCCcore-14.3.0:CMake/4.0.3-GCCcore-14.3.0:kim-api/2.4.1-GCC-14.3.0:Eigen/3.4.0-GCCcore-14.3.0:gfbf/2025b:cffi/1.17.1-GCCcore-14.3.0:cryptography/45.0.5-GCCcore-14.3.0:virtualenv/20.32.0-GCCcore-14.3.0:Python-bundle-PyPI/2025.07-GCCcore-14.3.0:SciPy-bundle/2025.07-gfbf-2025b:ICU/77.1-GCCcore-14.3.0:Boost/1.88.0-GCC-14.3.0:PLUMED/2.9.4-foss-2025b:double-conversion/3.3.1-GCCcore-14.3.0:gettext/0.25-GCCcore-14.3.0:PCRE2/10.45-GCCcore-14.3.0:GLib/2.85.3-GCCcore-14.3.0:GMP/6.3.0-GCCcore-14.3.0:Z3/4.15.1-GCCcore-14.3.0:LLVM/20.1.8-GCCcore-14.3.0:Wayland/1.24.0-GCCcore-14.3.0:elfutils/0.193-GCCcore-14.3.0:libdrm/2.4.125-GCCcore-14.3.0:libunwind/1.8.2-GCCcore-14.3.0:nettle/3.10.2-GCCcore-14.3.0:OpenGL/2025.09-GCCcore-14.3.0:freeglut/3.6.0-GCCcore-14.3.0:libde265/1.0.16-GCCcore-14.3.0:Gdk-Pixbuf/2.42.12-GCCcore-14.3.0:libheif/1.20.2-GCCcore-14.3.0:JasPer/4.2.8-GCCcore-14.3.0:pixman/0.46.4-GCCcore-14.3.0:cairo/1.18.4-GCCcore-14.3.0:HarfBuzz/11.4.1-GCCcore-14.3.0:graphite2/1.3.14-GCCcore-14.3.0:assimp/6.0.2-GCCcore-14.3.0:DBus/1.16.2-GCCcore-14.3.0:NSPR/4.37-GCCcore-14.3.0:NSS/3.114-GCCcore-14.3.0:snappy/1.2.2-GCCcore-14.3.0:nodejs/22.17.1-GCCcore-14.3.0:Qt6/6.9.3-GCCcore-14.3.0:VTK/9.5.2-foss-2025b:MDI/1.4.35-gompi-2025b:mpi4py/4.1.0-gompi-2025b:tbb/2022.2.0-GCCcore-14.3.0:ScaFaCoS/1.0.4-foss-2025b:LAMMPS/22Jul2025_update4-foss-2025b-kokkos-CUDA-12.9.1",
+ "lmp_version": [
+  "Large-scale Atomic/Molecular Massively Parallel Simulator - 22 Jul 2025 - Update 4"
+ ],
+ "kokkos_api": "KOKKOS package API: CUDA OpenMP Serial",
+ "workdir": "/localscratch-nvme/8957536/lmpgpu_Zhou_Ti_au7al2tx",
+ "workdir_fs": "xfs",
+ "stored_src_unchanged": true
+}

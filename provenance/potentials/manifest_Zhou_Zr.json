@@ -1,0 +1,4239 @@
+{
+  "set": "Zhou_Zr",
+  "family": "Zhou",
+  "metal": "Zr",
+  "structure": "hcp",
+  "n_inputs": 20,
+  "variant": "Zr_fullform",
+  "generated": "2026-11-17",
+  "data_root": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family",
+  "fields": {
+    "shipped_setfl": {
+      "status": "verified",
+      "value": {
+        "path": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/final_potentials_20260927/potentials/Zhou_Zr.eam.alloy",
+        "md5_recomputed": "74e3dd80756f96c078926fc19152df0c",
+        "md5_in_params_json": "74e3dd80756f96c078926fc19152df0c",
+        "match": true,
+        "lammps_worst_over_tol_in_params_json": 2.0069644299541856
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/final_potentials_20260927/parameters/Zhou_Zr.params.json"
+    },
+    "parameter_vector": {
+      "status": "verified",
+      "value": {
+        "order": [
+          "rhoe",
+          "alpha",
+          "beta",
+          "A",
+          "B",
+          "lamda",
+          "kappa",
+          "Fn3",
+          "F2",
+          "Fe",
+          "etha",
+          "rhom",
+          "lattice_x",
+          "fe",
+          "lamda_rho",
+          "beta_rho",
+          "rhos_r",
+          "rhon_r",
+          "rho0_r",
+          "q3"
+        ],
+        "values": {
+          "rhoe": 17.86510207206084,
+          "alpha": 5.191568467843393,
+          "beta": 2.265424256577984,
+          "A": 0.6223644571482432,
+          "B": 0.14246481637505815,
+          "lamda": 0.9326860087810833,
+          "kappa": 0.3486162639664248,
+          "Fn3": 15.047115605343178,
+          "F2": 12.51236419046,
+          "Fe": -9.796954313781896,
+          "etha": 1.4931186594869938,
+          "rhom": 0.47104973539605943,
+          "lattice_x": 3.1627843799999997,
+          "fe": 0.5931533195392964,
+          "lamda_rho": 1.096695782808625,
+          "beta_rho": 2.114128686396732,
+          "rhos_r": 1.005900754295211,
+          "rhon_r": 0.9002037586527345,
+          "rho0_r": 1.1276582487613818,
+          "q3": 1.0733866451911733
+        }
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/final_potentials_20260927/parameters/Zhou_Zr.params.json keys parameters, param_order"
+    },
+    "best_of_trails_comparison": {
+      "status": "verified",
+      "value": {
+        "best_of_trails_file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/Best_of_Trails/potentials/Zhou_Zr.eam.alloy",
+        "best_of_trails_md5": "74e3dd80756f96c078926fc19152df0c",
+        "best_of_trails_variant": "Zr_fullform",
+        "shipped_md5": "74e3dd80756f96c078926fc19152df0c",
+        "same_file": true,
+        "best_of_trails_pick_row": {
+          "potential": "Zhou_Zr",
+          "worst_over_tol": "2.0069588168565033",
+          "worst_term": "C44",
+          "ground_state": "hcp",
+          "born_stable": "True",
+          "native_retained_300K": "True"
+        },
+        "source_trail": "Trail5/validation_hcp/runs/Zhou_Zr"
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/Best_of_Trails/README.md; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/Best_of_Trails/potentials"
+    },
+    "first_stage_box": {
+      "status": "verified",
+      "value": {
+        "stage": "franken_v3 round 1 (the search of SI Table S81)",
+        "box_file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_Zhou_Zr.json",
+        "bounds": {
+          "rhoe": [
+            11.46832829183018,
+            49.4079856
+          ],
+          "alpha": [
+            3.053283951808883,
+            13.694703999999998
+          ],
+          "beta": [
+            1.6054502659062897,
+            7.303843199999999
+          ],
+          "A": [
+            0.12864387500000002,
+            0.8880693749999999
+          ],
+          "B": [
+            0.2560216,
+            1.1538800111731327
+          ],
+          "lamda": [
+            0.3989433335496959,
+            1.5
+          ],
+          "kappa": [
+            0.13741957688012907,
+            0.75
+          ],
+          "Fn3": [
+            -9.607556250000002,
+            1.9107470167487302
+          ],
+          "F2": [
+            -0.523216496376844,
+            2.61608248188422
+          ],
+          "Fe": [
+            -10.463286237066022,
+            2.0926572474132046
+          ],
+          "etha": [
+            0.23885320000000002,
+            1.101533920256853
+          ],
+          "rhom": [
+            0.3,
+            0.85
+          ],
+          "lattice_x": [
+            3.224103669,
+            3.2305583309999997
+          ],
+          "fe": [
+            0.7444230946547579,
+            3.5694544
+          ]
+        },
+        "later_round_boxes": {
+          "r2": {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_r2_Zhou_Zr.json",
+            "bounds": {
+              "rhoe": [
+                28.9265136404281,
+                47.89634229451302
+              ],
+              "alpha": [
+                3.5525924933987216,
+                8.87330251749428
+              ],
+              "beta": [
+                2.1961785265032017,
+                5.045374993550056
+              ],
+              "A": [
+                0.5676751069680446,
+                0.9473878569680445
+              ],
+              "B": [
+                0.7725978133631105,
+                1.221527018949677
+              ],
+              "lamda": [
+                0.7972169293889532,
+                1.3477452626141053
+              ],
+              "kappa": [
+                0.19990604661526915,
+                0.5061962581752046
+              ],
+              "Fn3": [
+                -3.799406648883119,
+                1.9597449844912465
+              ],
+              "F2": [
+                0.12242204300189874,
+                1.6920715321324309
+              ],
+              "Fe": [
+                -6.408646859258933,
+                -0.13067511701932055
+              ],
+              "etha": [
+                0.5436453504713469,
+                0.9749857105997733
+              ],
+              "rhom": [
+                0.4171225566416979,
+                0.692122556641698
+              ],
+              "lattice_x": [
+                3.224103669,
+                3.2305583309999997
+              ],
+              "fe": [
+                2.5190378001543903,
+                4.49655971389606
+              ]
+            }
+          },
+          "r3": {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_r3_Zhou_Zr.json",
+            "bounds": {
+              "rhoe": [
+                32.994469341890614,
+                42.479383668933075
+              ],
+              "alpha": [
+                4.488211124270616,
+                7.1485661363183945
+              ],
+              "beta": [
+                2.730550147354129,
+                4.155148380877557
+              ],
+              "A": [
+                0.6654162902873326,
+                0.8552726652873326
+              ],
+              "B": [
+                0.9741016042039429,
+                1.198566206997226
+              ],
+              "lamda": [
+                0.9327135999359786,
+                1.2079777665485547
+              ],
+              "kappa": [
+                0.2734408359638047,
+                0.42658594174377246
+              ],
+              "Fn3": [
+                -5.7319856695705695,
+                -1.7005795262085137
+              ],
+              "F2": [
+                0.06334883048909012,
+                0.8481735750543562
+              ],
+              "Fe": [
+                -4.311349519132438,
+                -1.1723636480126318
+              ],
+              "etha": [
+                0.7124190019992391,
+                0.9280891820634523
+              ],
+              "rhom": [
+                0.40145129743032154,
+                0.5389512974303216
+              ],
+              "lattice_x": [
+                3.224103669,
+                3.2305583309999997
+              ],
+              "fe": [
+                3.7245406305837907,
+                5.10880597020296
+              ]
+            }
+          },
+          "r4": {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_r4_Zhou_Zr.json",
+            "bounds": {
+              "rhoe": [
+                29.0,
+                48.0
+              ],
+              "alpha": [
+                4.2,
+                8.5
+              ],
+              "beta": [
+                2.4,
+                4.6
+              ],
+              "A": [
+                0.55,
+                1.0
+              ],
+              "B": [
+                0.75,
+                1.3
+              ],
+              "lamda": [
+                0.95,
+                1.2
+              ],
+              "kappa": [
+                0.28,
+                0.44
+              ],
+              "Fn3": [
+                -10.0,
+                6.0
+              ],
+              "F2": [
+                -1.5,
+                3.0
+              ],
+              "Fe": [
+                -5.0,
+                -1.5
+              ],
+              "etha": [
+                0.45,
+                1.0
+              ],
+              "rhom": [
+                0.38,
+                0.8
+              ],
+              "lattice_x": [
+                3.224103669,
+                3.2305583309999997
+              ],
+              "fe": [
+                2.3,
+                5.5
+              ]
+            }
+          },
+          "r5": {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_r5_Zhou_Zr.json",
+            "bounds": {
+              "rhoe": [
+                36.94635781447321,
+                46.44635781447321
+              ],
+              "alpha": [
+                5.058187273261077,
+                7.208187273261077
+              ],
+              "beta": [
+                3.4829680163819026,
+                4.582968016381902
+              ],
+              "A": [
+                0.7888808123759736,
+                1.0138808123759737
+              ],
+              "B": [
+                0.8543990250568174,
+                1.1293990250568176
+              ],
+              "lamda": [
+                1.0046416944918686,
+                1.1296416944918686
+              ],
+              "kappa": [
+                0.3056529146531391,
+                0.38565291465313906
+              ],
+              "Fn3": [
+                -9.913973649465483,
+                -1.9139736494654835
+              ],
+              "F2": [
+                0.02192353552272186,
+                2.271923535522722
+              ],
+              "Fe": [
+                -5.368671045222954,
+                -3.6186710452229542
+              ],
+              "etha": [
+                0.5681763884513307,
+                0.8431763884513306
+              ],
+              "rhom": [
+                0.5341418608701798,
+                0.7441418608701797
+              ],
+              "lattice_x": [
+                3.224103669,
+                3.2305583309999997
+              ],
+              "fe": [
+                1.1535948165612298,
+                3.39359481656123
+              ]
+            }
+          }
+        },
+        "warm_start": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/seed_Zhou_Zr.npz",
+        "rule": "per-parameter union of every earlier box of the pair; lattice_x pinned to a0 +-0.1 %; rhom [0.30,0.85]; centre/seed = paper_quality winner",
+        "prior_box_sources": [
+          "runs_cpu_campaign",
+          "runs_expanded_topk10k",
+          "runs_hcp_ca_owl",
+          "runs_hcp_ca_reopt",
+          "runs_hcp_ca_vfe",
+          "runs_hcp_newton_reselect",
+          "runs_hcp_pub25",
+          "runs_hcp_surfaware",
+          "runs_hcp_surfaware_vfefix",
+          "runs_hcp_vfe_push",
+          "runs_relaxed_seeded",
+          "runs_reopt_lxpin_b200",
+          "runs_reopt_lxpin_v2_hcpfin",
+          "runs_reopt_lxpin_v3",
+          "runs_reopt_lxpin_v5",
+          "runs_reopt_v7_final",
+          "runs_reselect10k_cauchy",
+          "runs_reselect10k_hi",
+          "runs_reweight_surf_vfe",
+          "runs_sweep_reweighted",
+          "runs_sweep_seed1",
+          "widen_test/runs_reselect_dft",
+          "widen_test/runs_shift_newonly",
+          "widen_test/runs_wide60",
+          "widen_test/runs_widen_test_hcp",
+          "widen_test/runs_widesearch_hcp25"
+        ],
+        "superseded_legacy_box": "see legacy_first_stage_box"
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_Zhou_Zr.json"
+    },
+    "sobol": {
+      "status": "verified",
+      "value": {
+        "stage": "franken_v3",
+        "n_target_per_run": 10000000,
+        "per_run": [
+          {
+            "round": "r1",
+            "platform": "a30_falcon",
+            "run_tag": "Zhou_Zr",
+            "stream_seed_archive_meta": 44,
+            "batch_config": 128,
+            "batch_expected_from_submit_scripts": 128,
+            "n_evaluated": 657664,
+            "polished": true
+          },
+          {
+            "round": "r1",
+            "platform": "l40s_falcon",
+            "run_tag": "Zhou_Zr",
+            "stream_seed_archive_meta": 33,
+            "batch_config": null,
+            "batch_expected_from_submit_scripts": 256,
+            "n_evaluated": 276224,
+            "polished": false
+          },
+          {
+            "round": "r2",
+            "platform": "b200_owl",
+            "run_tag": "Zhou_Zr",
+            "stream_seed_archive_meta": 44,
+            "batch_config": 1024,
+            "batch_expected_from_submit_scripts": 1024,
+            "n_evaluated": 2174976,
+            "polished": true
+          },
+          {
+            "round": "r3",
+            "platform": "b200_owl",
+            "run_tag": "Zhou_Zr",
+            "stream_seed_archive_meta": 55,
+            "batch_config": 1024,
+            "batch_expected_from_submit_scripts": 1024,
+            "n_evaluated": 2142208,
+            "polished": true
+          },
+          {
+            "round": "r4",
+            "platform": "b200_owl",
+            "run_tag": "Zhou_Zr",
+            "stream_seed_archive_meta": 66,
+            "batch_config": 1024,
+            "batch_expected_from_submit_scripts": 1024,
+            "n_evaluated": 2177024,
+            "polished": true
+          },
+          {
+            "round": "r5",
+            "platform": "l40s_falcon",
+            "run_tag": "Zhou_Zr",
+            "stream_seed_archive_meta": 77,
+            "batch_config": 256,
+            "batch_expected_from_submit_scripts": 256,
+            "n_evaluated": 548608,
+            "polished": true
+          }
+        ],
+        "total_rows": 7976704
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/runs_franken_v3*/**/archive_meta.json, config.json; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/submit_franken_v3_*.sh",
+      "legacy": "see legacy_first_stage_sobol",
+      "later_stages_loop2_stage": {
+        "sobol_round_files": [
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r12.proposed.json",
+            "round": 12,
+            "n_rows": 768,
+            "sobol_seed": 1012,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 278 of round 11 (max/tol 3.726; centre before 3.824); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r13.proposed.json",
+            "round": 13,
+            "n_rows": 768,
+            "sobol_seed": 1013,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 124 of round 12 (max/tol incl. Cauchy 3.251; centre before 3.309); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r14.proposed.json",
+            "round": 14,
+            "n_rows": 768,
+            "sobol_seed": 1014,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 295 of round 13 (max/tol 3.200; centre before 3.295); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r15.proposed.json",
+            "round": 15,
+            "n_rows": 768,
+            "sobol_seed": 1015,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 9 of round 14 (max/tol 3.620; centre before 3.954); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r16.proposed.json",
+            "round": 16,
+            "n_rows": 768,
+            "sobol_seed": 1016,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 210 of round 15 (max/tol 3.848; centre before 4.076); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r17.proposed.json",
+            "round": 17,
+            "n_rows": 768,
+            "sobol_seed": 1017,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 202 of round 16 (max/tol 5.084; centre before 5.733); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r18.proposed.json",
+            "round": 18,
+            "n_rows": 768,
+            "sobol_seed": 1018,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 206 of round 17 (max/tol 4.096; centre before 4.795); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r19.proposed.json",
+            "round": 19,
+            "n_rows": 768,
+            "sobol_seed": 1019,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 235 of round 18 (max/tol incl. Cauchy 3.114; centre before 3.376); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r2.proposed.json",
+            "round": 2,
+            "n_rows": 768,
+            "sobol_seed": 1002,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 17,
+            "note": "centre = row i 0 of round 1 (max/tol 1.823; centre before 1.823); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r22.proposed.json",
+            "round": 22,
+            "n_rows": 768,
+            "sobol_seed": 1022,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 16,
+            "note": "centre = row i 93 of round 21 (max/tol incl. Cauchy 3.536; centre before 3.726); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r23.proposed.json",
+            "round": 23,
+            "n_rows": 1024,
+            "sobol_seed": 1023,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 291 of round 22 (max/tol incl. Cauchy 3.096; centre before 3.739); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r24.proposed.json",
+            "round": 24,
+            "n_rows": 1024,
+            "sobol_seed": 1024,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 1040 of round 23 (max/tol incl. Cauchy 3.102; centre before 3.200); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r25.proposed.json",
+            "round": 25,
+            "n_rows": 768,
+            "sobol_seed": 1025,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 16,
+            "note": "centre = row i 478 of round 24 (max/tol incl. Cauchy 3.090; centre before 3.620); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r26.proposed.json",
+            "round": 26,
+            "n_rows": 768,
+            "sobol_seed": 1026,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 309 of round 25 (max/tol incl. Cauchy 3.702; centre before 3.928); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r27.proposed.json",
+            "round": 27,
+            "n_rows": 1024,
+            "sobol_seed": 1027,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 2 of round 26 (max/tol incl. Cauchy 2.932; centre before 3.102); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r28.proposed.json",
+            "round": 28,
+            "n_rows": 1024,
+            "sobol_seed": 1028,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 18,
+            "note": "centre = row i 3 of round 27 (max/tol incl. Cauchy 2.793; centre before 3.096); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r29.proposed.json",
+            "round": 29,
+            "n_rows": 768,
+            "sobol_seed": 1029,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 176 of round 28 (max/tol incl. Cauchy 2.869; centre before 3.565); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r30.proposed.json",
+            "round": 30,
+            "n_rows": 768,
+            "sobol_seed": 1030,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 8 of round 29 (max/tol incl. Cauchy 2.601; centre before 2.869); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r31.proposed.json",
+            "round": 31,
+            "n_rows": 768,
+            "sobol_seed": 1031,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 98 of round 30 (max/tol incl. Cauchy 2.476; centre before 2.601); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r32.proposed.json",
+            "round": 32,
+            "n_rows": 768,
+            "sobol_seed": 1032,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 332 of round 31 (max/tol incl. Cauchy 2.007; centre before 2.119); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r33.proposed.json",
+            "round": 33,
+            "n_rows": 768,
+            "sobol_seed": 1033,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 0 of round 32 (max/tol incl. Cauchy 2.007; centre before 2.007); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r1.json",
+            "round": 1,
+            "n_rows": 768,
+            "sobol_seed": 1001,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "round 1: +-2 % original parameters, +-10 % full-form extras, around the shipped best set; four nested shells (1, 0.3, 0.1, 0.03 of the box), 192 rows each"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r11.json",
+            "round": 11,
+            "n_rows": 768,
+            "sobol_seed": 1011,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nw02 best row (it 187, merit 2.410); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r12.json",
+            "round": 12,
+            "n_rows": 768,
+            "sobol_seed": 1012,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nw07 best row (it 164, merit 2.203); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r13.json",
+            "round": 13,
+            "n_rows": 768,
+            "sobol_seed": 1013,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz01 best row (it 106, merit 2.146); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r14.json",
+            "round": 14,
+            "n_rows": 768,
+            "sobol_seed": 1014,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz02 best row (it 112, merit 2.579); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r15.json",
+            "round": 15,
+            "n_rows": 768,
+            "sobol_seed": 1015,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz03 best row (it 99, merit 2.870); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r16.json",
+            "round": 16,
+            "n_rows": 768,
+            "sobol_seed": 1016,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz05 best row (it 24, merit 3.520); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r17.json",
+            "round": 17,
+            "n_rows": 768,
+            "sobol_seed": 1017,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz06 best row (it 68, merit 3.106); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r18.json",
+            "round": 18,
+            "n_rows": 768,
+            "sobol_seed": 1018,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz07 best row (it 27, merit 2.212); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r21.json",
+            "round": 21,
+            "n_rows": 768,
+            "sobol_seed": 1021,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.44178387260778,
+              "hi": 0.4891273539896296
+            },
+            "n_probes": 19,
+            "note": "2026-10-08 steered round for lane nw02: centre = best row of round 11; analyze.py equal-sensitivity box x1.5; y = rho0_r/rhos_r sampled in 0.442-0.489 (centre 0.465); LP probes from round 11"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r22.json",
+            "round": 22,
+            "n_rows": 1024,
+            "sobol_seed": 1022,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.7089561928852643,
+              "hi": 0.8558404202837102
+            },
+            "n_probes": 20,
+            "note": "2026-10-08 steered round for lane nw07: centre = best row of round 12; analyze.py equal-sensitivity box x2.0; y = rho0_r/rhos_r sampled in 0.709-0.856 (centre 0.782); LP probes from round 12"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r23.json",
+            "round": 23,
+            "n_rows": 1024,
+            "sobol_seed": 1023,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.4664111365145861,
+              "hi": 0.5334091581399497
+            },
+            "n_probes": 20,
+            "note": "2026-10-08 steered round for lane nz01: centre = best row of round 13; analyze.py equal-sensitivity box x2.0; y = rho0_r/rhos_r sampled in 0.466-0.533 (centre 0.500); LP probes from round 13"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r24.json",
+            "round": 24,
+            "n_rows": 768,
+            "sobol_seed": 1024,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.5787153086081356,
+              "hi": 0.6774161638583323
+            },
+            "n_probes": 20,
+            "note": "2026-10-08 steered round for lane nz02: centre = best row of round 14; analyze.py equal-sensitivity box x1.5; y = rho0_r/rhos_r sampled in 0.579-0.677 (centre 0.628); LP probes from round 14"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r25.json",
+            "round": 25,
+            "n_rows": 768,
+            "sobol_seed": 1025,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.5702862018972259,
+              "hi": 0.6476004561353643
+            },
+            "n_probes": 19,
+            "note": "2026-10-08 steered round for lane nz03: centre = best row of round 15; analyze.py equal-sensitivity box x1.5; y = rho0_r/rhos_r sampled in 0.570-0.648 (centre 0.609); LP probes from round 15"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r26.json",
+            "round": 26,
+            "n_rows": 1024,
+            "sobol_seed": 1026,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "continued from r23 (nz01): centre = row i 1040 of round 23 (max/tol incl. Cauchy 3.102; centre before 3.200); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x2"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r27.json",
+            "round": 27,
+            "n_rows": 1024,
+            "sobol_seed": 1027,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "continued from r22 (nw07): centre = row i 291 of round 22 (max/tol incl. Cauchy 3.096; centre before 3.739); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x2"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r28.json",
+            "round": 28,
+            "n_rows": 768,
+            "sobol_seed": 1028,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.668642632447441,
+              "hi": 0.7884133703794729
+            },
+            "n_probes": 20,
+            "note": "2026-10-08 steered round for lane nz07: centre = best row of round 18; analyze.py equal-sensitivity box x2.0; y = rho0_r/rhos_r sampled in 0.669-0.788 (centre 0.729); LP probes from round 18"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r29.json",
+            "round": 29,
+            "n_rows": 768,
+            "sobol_seed": 1029,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "2026-10-08 15:16 nz07 continued (fixed analyser): centre = row i 176 of round 28 (max/tol incl. Cauchy 2.869; centre before 3.565); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); LP incl. Cauchy at r1 1.89 (sound 1.97), r2 1.61; probes = 19 LP rows from the r28 centre; box scaled x2 (to "
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r30.json",
+            "round": 30,
+            "n_rows": 768,
+            "sobol_seed": 1030,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "continued from r29 (nz07): centre = row i 8 of round 29 (max/tol incl. Cauchy 2.601; centre before 2.869); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x1"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r31.json",
+            "round": 31,
+            "n_rows": 768,
+            "sobol_seed": 1031,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 15:20 sampling round centred on zk2i9 (LAMMPS raw 9.81, Pc2 +26.5, twins 3/6): the no-seed lanes sit at raw 14-15 with Pc2 +40, so the twinning row gets its own round; +-2 % original, +-10 % extras, lattice_x inside 2 %; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r32.json",
+            "round": 32,
+            "n_rows": 768,
+            "sobol_seed": 1032,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "2026-10-08 15:47 zk2i9 fine round: r31 linear only within 0.03 u (R^2 0.77 at 0.12), every binding property moves with one direction (cos 0.98-1.00); centre r31 i332 (2.007 incl. Cauchy vs 2.119 at zk2i9: C11 -10.0, Pc2 +24.4); box 0.15 x the r31 half-widths (+-0.3 % original, +-1.5 % extras); 20 LP"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r33.json",
+            "round": 33,
+            "n_rows": 1024,
+            "sobol_seed": 1033,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "continued from r26 (nz01): centre = row i 2 of round 26 (max/tol incl. Cauchy 2.932; centre before 3.102); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x1"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r34.json",
+            "round": 34,
+            "n_rows": 1024,
+            "sobol_seed": 1034,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 18,
+            "note": "continued from r27 (nw07): centre = row i 3 of round 27 (max/tol incl. Cauchy 2.793; centre before 3.096); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x1"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r35.json",
+            "round": 35,
+            "n_rows": 768,
+            "sobol_seed": 1035,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "continued from r30 (nz07): centre moved by hand to r30 i580 (2.34 incl. Cauchy, raw 11.7, Pc2 +24.3; B' 7.01 just over the 7 bound, which demoted it in analyze) from i98 (2.476); centre = row i 98 of round 30 (max/tol incl. Cauchy 2.476; centre before 2.601); equal-sensitivity box (narrow stiff, wid"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r36.json",
+            "round": 36,
+            "n_rows": 64,
+            "sobol_seed": 1036,
+            "shells": [
+              1.0
+            ],
+            "ratio": null,
+            "n_probes": 45,
+            "note": "2026-10-08 16:12 zk2i9 line scans: r32 LP directions at r 1, 2, 4 (r32 half-width units; predicted 1.88 / 1.83 / 1.73 incl. Cauchy) scanned t = 0.1-1.5 (15 rows each) to measure where the linear model breaks (lesson i: lines measure); plus 64 rows in a 0.1 x r32 box; lattice_x clipped at -2 % on 6 l"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r40.json",
+            "round": 40,
+            "n_rows": 1536,
+            "sobol_seed": 1040,
+            "shells": [
+              1.0
+            ],
+            "ratio": null,
+            "n_probes": 2,
+            "note": "2026-10-08 16:3x space-filling map of the box spanning both Zr families and the gap no lane searched (F2 1.0-14.4, etha 0.05-1.76, B 0.10-0.50); centre = box middle; Sobol, one shell"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r41.json",
+            "round": 41,
+            "n_rows": 8,
+            "sobol_seed": 1041,
+            "shells": [
+              1.0
+            ],
+            "ratio": null,
+            "n_probes": 84,
+            "note": "2026-10-08 line scans along the common minimax downhill direction of basin_pull.py (B -, beta +, A +, F2 -, rhon_r +, lamda -, etha +, rhos_r -) and its reverse from the best rows of zj4,F16,shiptw,gz1,zj6,zh1,samp:zk2i9"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r42.json",
+            "round": 42,
+            "n_rows": 1,
+            "sobol_seed": 1042,
+            "shells": [
+              1.0
+            ],
+            "ratio": null,
+            "n_probes": 72,
+            "note": "2026-10-08 guard_lp.py LP points (all guards / without lattice_x wall / without twin margin / no guards) from lane bests; what-if rows (lattice_x may pass 2 %): search-time only"
+          }
+        ],
+        "sampler": "scipy qmc.Sobol scrambled, seed = box_r*.json seed (1000+round), n rows default 768 (mkbox.py)",
+        "lane_stage": "SLP sampling loop (slp.py): per iteration one batch of nproc rows around the centre; no Adam",
+        "adam": "none in loop2"
+      }
+    },
+    "adam": {
+      "status": "verified",
+      "value": {
+        "stage": "franken_v3",
+        "adam_steps": 200,
+        "adam_lr": 0.02,
+        "topk_polished": "5000 (H200/B200) / 2000 (L40S) / 1000 (A30)",
+        "warm_start": "seed_<fam>_<M>.npz inserted with --seed-params (paper_quality adopted winner)",
+        "adam_seeds": "no separate Adam seed: --seed STREAM seeds the Sobol sequence; Adam starts from the retained top-K rows"
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/run_task.sh; configs",
+      "legacy": "see legacy_first_stage_adam"
+    },
+    "box_updates": {
+      "status": "verified",
+      "value": {
+        "loop2_initial_box_file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr/box_r1.json",
+        "box_r1": {
+          "rhoe": [
+            17.86510207206084,
+            17.86510207206084
+          ],
+          "alpha": [
+            5.482820086107025,
+            5.706608661050169
+          ],
+          "beta": [
+            2.2413904169443435,
+            2.3328757400849294
+          ],
+          "A": [
+            0.5713163280811286,
+            0.5946353618803584
+          ],
+          "B": [
+            0.4533544765364031,
+            0.47185874088482777
+          ],
+          "lamda": [
+            1.0430865331218306,
+            1.0856614936574156
+          ],
+          "kappa": [
+            0.3394115354588514,
+            0.35326506751839637
+          ],
+          "Fn3": [
+            17.135519413274437,
+            17.83492836891829
+          ],
+          "F2": [
+            2.121120474033396,
+            2.20769681991231
+          ],
+          "Fe": [
+            -5.036105301404643,
+            -4.838610975859362
+          ],
+          "etha": [
+            0.2576671699801901,
+            0.2681841973263204
+          ],
+          "rhom": [
+            0.7316530880958045,
+            0.7615164794466538
+          ],
+          "lattice_x": [
+            3.1627843799999997,
+            3.27259269289295
+          ],
+          "fe": [
+            0.7448244830040817,
+            0.7752254823103707
+          ],
+          "lamda_rho": [
+            0.8818650867174364,
+            0.9178595800528419
+          ],
+          "beta_rho": [
+            2.0584197706631726,
+            2.5158463863661003
+          ],
+          "rhos_r": [
+            0.9,
+            1.1
+          ],
+          "rhon_r": [
+            0.765,
+            0.9349999999999999
+          ],
+          "rho0_r": [
+            1.035,
+            1.265
+          ],
+          "q3": [
+            0.9,
+            1.1
+          ]
+        },
+        "lane_box_in_steer": null,
+        "lane_lo_hi": {
+          "lo": null,
+          "hi": null
+        },
+        "adaptive_rule": "each slp iteration resets the box to equal sensitivity: half-width_i = D / stiffness_i, D grows after a long accepted step and shrinks after a failed one (slp.py docstring); final hw in state.json",
+        "box_r1_centre": "twin_cma/freeform_params/Zhou_Zr.params.json (shipped best set at the time); +-2 % original parameters, +-10 % the five full-form extras, rhoe fixed, lattice_x within 1 % (2 % Zr, Mg) of a0_exp, rhom 0.25-0.849 (mkbox.py)",
+        "sobol_rounds_box_files": [
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r12.proposed.json",
+            "round": 12,
+            "n_rows": 768,
+            "sobol_seed": 1012,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 278 of round 11 (max/tol 3.726; centre before 3.824); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r13.proposed.json",
+            "round": 13,
+            "n_rows": 768,
+            "sobol_seed": 1013,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 124 of round 12 (max/tol incl. Cauchy 3.251; centre before 3.309); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r14.proposed.json",
+            "round": 14,
+            "n_rows": 768,
+            "sobol_seed": 1014,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 295 of round 13 (max/tol 3.200; centre before 3.295); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r15.proposed.json",
+            "round": 15,
+            "n_rows": 768,
+            "sobol_seed": 1015,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 9 of round 14 (max/tol 3.620; centre before 3.954); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r16.proposed.json",
+            "round": 16,
+            "n_rows": 768,
+            "sobol_seed": 1016,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 210 of round 15 (max/tol 3.848; centre before 4.076); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r17.proposed.json",
+            "round": 17,
+            "n_rows": 768,
+            "sobol_seed": 1017,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 202 of round 16 (max/tol 5.084; centre before 5.733); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r18.proposed.json",
+            "round": 18,
+            "n_rows": 768,
+            "sobol_seed": 1018,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 206 of round 17 (max/tol 4.096; centre before 4.795); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r19.proposed.json",
+            "round": 19,
+            "n_rows": 768,
+            "sobol_seed": 1019,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 235 of round 18 (max/tol incl. Cauchy 3.114; centre before 3.376); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r2.proposed.json",
+            "round": 2,
+            "n_rows": 768,
+            "sobol_seed": 1002,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 17,
+            "note": "centre = row i 0 of round 1 (max/tol 1.823; centre before 1.823); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r22.proposed.json",
+            "round": 22,
+            "n_rows": 768,
+            "sobol_seed": 1022,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 16,
+            "note": "centre = row i 93 of round 21 (max/tol incl. Cauchy 3.536; centre before 3.726); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r23.proposed.json",
+            "round": 23,
+            "n_rows": 1024,
+            "sobol_seed": 1023,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 291 of round 22 (max/tol incl. Cauchy 3.096; centre before 3.739); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r24.proposed.json",
+            "round": 24,
+            "n_rows": 1024,
+            "sobol_seed": 1024,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 1040 of round 23 (max/tol incl. Cauchy 3.102; centre before 3.200); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r25.proposed.json",
+            "round": 25,
+            "n_rows": 768,
+            "sobol_seed": 1025,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 16,
+            "note": "centre = row i 478 of round 24 (max/tol incl. Cauchy 3.090; centre before 3.620); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r26.proposed.json",
+            "round": 26,
+            "n_rows": 768,
+            "sobol_seed": 1026,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 309 of round 25 (max/tol incl. Cauchy 3.702; centre before 3.928); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r27.proposed.json",
+            "round": 27,
+            "n_rows": 1024,
+            "sobol_seed": 1027,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 2 of round 26 (max/tol incl. Cauchy 2.932; centre before 3.102); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r28.proposed.json",
+            "round": 28,
+            "n_rows": 1024,
+            "sobol_seed": 1028,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 18,
+            "note": "centre = row i 3 of round 27 (max/tol incl. Cauchy 2.793; centre before 3.096); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r29.proposed.json",
+            "round": 29,
+            "n_rows": 768,
+            "sobol_seed": 1029,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 176 of round 28 (max/tol incl. Cauchy 2.869; centre before 3.565); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r30.proposed.json",
+            "round": 30,
+            "n_rows": 768,
+            "sobol_seed": 1030,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 8 of round 29 (max/tol incl. Cauchy 2.601; centre before 2.869); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r31.proposed.json",
+            "round": 31,
+            "n_rows": 768,
+            "sobol_seed": 1031,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 98 of round 30 (max/tol incl. Cauchy 2.476; centre before 2.601); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r32.proposed.json",
+            "round": 32,
+            "n_rows": 768,
+            "sobol_seed": 1032,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 332 of round 31 (max/tol incl. Cauchy 2.007; centre before 2.119); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r33.proposed.json",
+            "round": 33,
+            "n_rows": 768,
+            "sobol_seed": 1033,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 0 of round 32 (max/tol incl. Cauchy 2.007; centre before 2.007); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r1.json",
+            "round": 1,
+            "n_rows": 768,
+            "sobol_seed": 1001,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "round 1: +-2 % original parameters, +-10 % full-form extras, around the shipped best set; four nested shells (1, 0.3, 0.1, 0.03 of the box), 192 rows each"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r11.json",
+            "round": 11,
+            "n_rows": 768,
+            "sobol_seed": 1011,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nw02 best row (it 187, merit 2.410); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r12.json",
+            "round": 12,
+            "n_rows": 768,
+            "sobol_seed": 1012,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nw07 best row (it 164, merit 2.203); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r13.json",
+            "round": 13,
+            "n_rows": 768,
+            "sobol_seed": 1013,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz01 best row (it 106, merit 2.146); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r14.json",
+            "round": 14,
+            "n_rows": 768,
+            "sobol_seed": 1014,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz02 best row (it 112, merit 2.579); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r15.json",
+            "round": 15,
+            "n_rows": 768,
+            "sobol_seed": 1015,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz03 best row (it 99, merit 2.870); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r16.json",
+            "round": 16,
+            "n_rows": 768,
+            "sobol_seed": 1016,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz05 best row (it 24, merit 3.520); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r17.json",
+            "round": 17,
+            "n_rows": 768,
+            "sobol_seed": 1017,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz06 best row (it 68, merit 3.106); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r18.json",
+            "round": 18,
+            "n_rows": 768,
+            "sobol_seed": 1018,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz07 best row (it 27, merit 2.212); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r21.json",
+            "round": 21,
+            "n_rows": 768,
+            "sobol_seed": 1021,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.44178387260778,
+              "hi": 0.4891273539896296
+            },
+            "n_probes": 19,
+            "note": "2026-10-08 steered round for lane nw02: centre = best row of round 11; analyze.py equal-sensitivity box x1.5; y = rho0_r/rhos_r sampled in 0.442-0.489 (centre 0.465); LP probes from round 11"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r22.json",
+            "round": 22,
+            "n_rows": 1024,
+            "sobol_seed": 1022,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.7089561928852643,
+              "hi": 0.8558404202837102
+            },
+            "n_probes": 20,
+            "note": "2026-10-08 steered round for lane nw07: centre = best row of round 12; analyze.py equal-sensitivity box x2.0; y = rho0_r/rhos_r sampled in 0.709-0.856 (centre 0.782); LP probes from round 12"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r23.json",
+            "round": 23,
+            "n_rows": 1024,
+            "sobol_seed": 1023,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.4664111365145861,
+              "hi": 0.5334091581399497
+            },
+            "n_probes": 20,
+            "note": "2026-10-08 steered round for lane nz01: centre = best row of round 13; analyze.py equal-sensitivity box x2.0; y = rho0_r/rhos_r sampled in 0.466-0.533 (centre 0.500); LP probes from round 13"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r24.json",
+            "round": 24,
+            "n_rows": 768,
+            "sobol_seed": 1024,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.5787153086081356,
+              "hi": 0.6774161638583323
+            },
+            "n_probes": 20,
+            "note": "2026-10-08 steered round for lane nz02: centre = best row of round 14; analyze.py equal-sensitivity box x1.5; y = rho0_r/rhos_r sampled in 0.579-0.677 (centre 0.628); LP probes from round 14"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r25.json",
+            "round": 25,
+            "n_rows": 768,
+            "sobol_seed": 1025,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.5702862018972259,
+              "hi": 0.6476004561353643
+            },
+            "n_probes": 19,
+            "note": "2026-10-08 steered round for lane nz03: centre = best row of round 15; analyze.py equal-sensitivity box x1.5; y = rho0_r/rhos_r sampled in 0.570-0.648 (centre 0.609); LP probes from round 15"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r26.json",
+            "round": 26,
+            "n_rows": 1024,
+            "sobol_seed": 1026,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "continued from r23 (nz01): centre = row i 1040 of round 23 (max/tol incl. Cauchy 3.102; centre before 3.200); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x2"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r27.json",
+            "round": 27,
+            "n_rows": 1024,
+            "sobol_seed": 1027,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "continued from r22 (nw07): centre = row i 291 of round 22 (max/tol incl. Cauchy 3.096; centre before 3.739); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x2"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r28.json",
+            "round": 28,
+            "n_rows": 768,
+            "sobol_seed": 1028,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.668642632447441,
+              "hi": 0.7884133703794729
+            },
+            "n_probes": 20,
+            "note": "2026-10-08 steered round for lane nz07: centre = best row of round 18; analyze.py equal-sensitivity box x2.0; y = rho0_r/rhos_r sampled in 0.669-0.788 (centre 0.729); LP probes from round 18"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r29.json",
+            "round": 29,
+            "n_rows": 768,
+            "sobol_seed": 1029,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "2026-10-08 15:16 nz07 continued (fixed analyser): centre = row i 176 of round 28 (max/tol incl. Cauchy 2.869; centre before 3.565); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); LP incl. Cauchy at r1 1.89 (sound 1.97), r2 1.61; probes = 19 LP rows from the r28 centre; box scaled x2 (to "
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r30.json",
+            "round": 30,
+            "n_rows": 768,
+            "sobol_seed": 1030,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "continued from r29 (nz07): centre = row i 8 of round 29 (max/tol incl. Cauchy 2.601; centre before 2.869); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x1"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r31.json",
+            "round": 31,
+            "n_rows": 768,
+            "sobol_seed": 1031,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 15:20 sampling round centred on zk2i9 (LAMMPS raw 9.81, Pc2 +26.5, twins 3/6): the no-seed lanes sit at raw 14-15 with Pc2 +40, so the twinning row gets its own round; +-2 % original, +-10 % extras, lattice_x inside 2 %; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r32.json",
+            "round": 32,
+            "n_rows": 768,
+            "sobol_seed": 1032,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "2026-10-08 15:47 zk2i9 fine round: r31 linear only within 0.03 u (R^2 0.77 at 0.12), every binding property moves with one direction (cos 0.98-1.00); centre r31 i332 (2.007 incl. Cauchy vs 2.119 at zk2i9: C11 -10.0, Pc2 +24.4); box 0.15 x the r31 half-widths (+-0.3 % original, +-1.5 % extras); 20 LP"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r33.json",
+            "round": 33,
+            "n_rows": 1024,
+            "sobol_seed": 1033,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "continued from r26 (nz01): centre = row i 2 of round 26 (max/tol incl. Cauchy 2.932; centre before 3.102); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x1"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r34.json",
+            "round": 34,
+            "n_rows": 1024,
+            "sobol_seed": 1034,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 18,
+            "note": "continued from r27 (nw07): centre = row i 3 of round 27 (max/tol incl. Cauchy 2.793; centre before 3.096); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x1"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r35.json",
+            "round": 35,
+            "n_rows": 768,
+            "sobol_seed": 1035,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "continued from r30 (nz07): centre moved by hand to r30 i580 (2.34 incl. Cauchy, raw 11.7, Pc2 +24.3; B' 7.01 just over the 7 bound, which demoted it in analyze) from i98 (2.476); centre = row i 98 of round 30 (max/tol incl. Cauchy 2.476; centre before 2.601); equal-sensitivity box (narrow stiff, wid"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r36.json",
+            "round": 36,
+            "n_rows": 64,
+            "sobol_seed": 1036,
+            "shells": [
+              1.0
+            ],
+            "ratio": null,
+            "n_probes": 45,
+            "note": "2026-10-08 16:12 zk2i9 line scans: r32 LP directions at r 1, 2, 4 (r32 half-width units; predicted 1.88 / 1.83 / 1.73 incl. Cauchy) scanned t = 0.1-1.5 (15 rows each) to measure where the linear model breaks (lesson i: lines measure); plus 64 rows in a 0.1 x r32 box; lattice_x clipped at -2 % on 6 l"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r40.json",
+            "round": 40,
+            "n_rows": 1536,
+            "sobol_seed": 1040,
+            "shells": [
+              1.0
+            ],
+            "ratio": null,
+            "n_probes": 2,
+            "note": "2026-10-08 16:3x space-filling map of the box spanning both Zr families and the gap no lane searched (F2 1.0-14.4, etha 0.05-1.76, B 0.10-0.50); centre = box middle; Sobol, one shell"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r41.json",
+            "round": 41,
+            "n_rows": 8,
+            "sobol_seed": 1041,
+            "shells": [
+              1.0
+            ],
+            "ratio": null,
+            "n_probes": 84,
+            "note": "2026-10-08 line scans along the common minimax downhill direction of basin_pull.py (B -, beta +, A +, F2 -, rhon_r +, lamda -, etha +, rhos_r -) and its reverse from the best rows of zj4,F16,shiptw,gz1,zj6,zh1,samp:zk2i9"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r42.json",
+            "round": 42,
+            "n_rows": 1,
+            "sobol_seed": 1042,
+            "shells": [
+              1.0
+            ],
+            "ratio": null,
+            "n_probes": 72,
+            "note": "2026-10-08 guard_lp.py LP points (all guards / without lattice_x wall / without twin margin / no guards) from lane bests; what-if rows (lattice_x may pass 2 %): search-time only"
+          }
+        ]
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr/box_r1.json; steer.json; slp.py",
+      "gaps": [
+        "lane box history (state.json hw per iteration) not retained; only final hw in state.json; steer.json is the FINAL steer (earlier edits during the job not recorded except in notes)"
+      ]
+    },
+    "refinement_start_vector": {
+      "status": "verified",
+      "value": {
+        "steer_center_20_vector": {
+          "rhoe": 17.86510207206084,
+          "alpha": 5.20312606736158,
+          "beta": 2.253374317630474,
+          "A": 0.6169677512875245,
+          "B": 0.13871366894552745,
+          "lamda": 0.9302430755524481,
+          "kappa": 0.3469043967303274,
+          "Fn3": 15.072282204091433,
+          "F2": 12.514896200122129,
+          "Fe": -9.768478621203117,
+          "etha": 1.4949201905004041,
+          "rhom": 0.44360562699234063,
+          "lattice_x": 3.1627843799999997,
+          "fe": 0.5934613118957429,
+          "lamda_rho": 1.094185308882283,
+          "beta_rho": 2.1249458448882317,
+          "rhos_r": 1.0063859385730485,
+          "rhon_r": 0.8998096204046783,
+          "rho0_r": 1.1298248303602711,
+          "q3": 1.0721589240528493
+        },
+        "src": "zj4 it 58",
+        "chain_of_srcs": [
+          {
+            "lane": "zj8",
+            "steer_json": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr/slp_zj8/steer.json",
+            "src": "zj4 it 58",
+            "note": "Zr polish lane from the converged zj4 row (9.79 %, twin margin 0.015, bcc gap 10, Pc2 limit 30, bias S10m10 -1.8). Change: blended merit (largest + 0.3 x mean of |err|/tol) so the search lowers the errors that are not in the tie (E_coh, C12, C13, S10m10, Pc) and can slide along the tie. Start distance 0. | 11:32: Pc2 limit 30 -> 27 %. Six seeds on zj4i48 (Pc2 +29.5): 4 clean twins, 1 late (0.14), 1 mixed (twin 0.28, bcc 0.28). All runs so far: Pc2 <= 27: 9 of 9 clean; 29.5: 7 of 9; 34-35: 3 of 6.",
+            "method": null
+          },
+          {
+            "lane": "zj4",
+            "steer_json": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr/slp_zj4/steer.json",
+            "src": "zj1 it 18",
+            "note": "Zr what-if lane (search-time only; gate = MD twinning 3 of 3 + heating): twin margin >= 0.015, phase margin >= 10 meV. zj1 showed 0.025 -> 0.020 buys 11.01 -> 10.63 %; this lane measures the next 0.005. Earlier MD: margin 0.015 twinned 2 of 3. Start = zj1 it 18 (10.63 %), start distance 0. | 09:51: MD 7882931: zj6i18 (bcc gap 6 meV, Pc2 +34) went bcc in 2 of 3 seeds; zj4i27 (bcc gap 10 meV, twin margin 0.015) twinned 3 of 3. Phase-margin guard 10.0 -> 10 meV. Stalled x2 at 10.19 %: Pc2 limit 25 -> 30 % (what-if, search-time only) to combine margin 0.015 with the Pc2 trade-off. | 10:11: bias S10m10 -1.3 points (LAMMPS minus emulator: -0.48, -0.56, -0.84, -1.12 points on rows zj1i19, zj3i17, z",
+            "method": null
+          },
+          {
+            "lane": "zj1",
+            "steer_json": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr/slp_zj1/steer.json",
+            "src": "zh1 it 69",
+            "note": "Zr what-if lane (search-time only; the gate is MD twinning 3 of 3 plus heating): the zh1 row (11.0 %, Pc2 +27.5) is a vertex of five tied errors held by two guards, twin margin >= 0.025 and phase margin >= 10 meV. This lane sets twin margin >= 0.02 and phase margin >= 10.0 meV to measure what each guard costs. Earlier MD: margin 0.015 twinned 2 of 3, 0.025 3 of 3; Ti rows with phase margin 5-8 meV hold hcp to 750-900 K. Start distance 0 from zh1; biggest moves expected along the Pc2 / S0001 group (alpha, A up; F2 down). | 08:35 stop: stalled x3 at 10.63 %; row zj1i19 checked (twins 3/3, LAMMPS, heat).",
+            "method": null
+          },
+          {
+            "lane": "zh1",
+            "steer_json": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr/slp_zh1/steer.json",
+            "src": "zf2 it 79",
+            "note": "Zr study 2026-10-07: Pc2, S0001, VFE, SFE, C44 want the same parameter moves; the twin margin, C33 and S10m10 want the opposite ones (cos -0.86). Pc2 +42 % is mostly C11 -9.7 % amplified (Pc2 = 1.5 C12 - 0.5 C11). Tolerances set so that max/tol = 1 is the acceptable row: every property 10 % (user: more than 10 % not acceptable), Pc2 25 %, twin margin >= 0.025; from the zf2 row (9.7 %, Pc2 +42)",
+            "method": null
+          },
+          {
+            "lane": "zf2",
+            "steer_json": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr/slp_zf2/steer.json",
+            "src": "F16",
+            "note": "F16 end (9.09): continue; S10m10 scored with the LAMMPS offset (emulator -8.89, LAMMPS -9.65)",
+            "method": null
+          },
+          {
+            "lane": "F16",
+            "steer_json": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr/slp_F16/steer.json",
+            "src": null,
+            "note": "only refit row that reorients cleanly in MD (raw 16.9, Pc2 +58.8): improve properties and Cauchy, hold the twin margin",
+            "method": null
+          }
+        ]
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr/slp_zj8/steer.json key center"
+    },
+    "second_stage": {
+      "status": "verified",
+      "value": {
+        "method": "slp (steered sequential-LP sampling loop, loop2/slp.py)",
+        "objective": "merit = max_k w_k|err_k|/tol_k + sum_w*mean_k(w_k|err_k|/tol_k) + sum_q p_q*violation_q/scale_q (slp.py docstring)",
+        "steer_json_final": {
+          "q": {
+            "tw_margin": {
+              "lo": 0.015,
+              "p": 1.0,
+              "scale": 0.01,
+              "anchor": false
+            },
+            "Bprime": {
+              "lo": 2.0,
+              "hi": 7.0,
+              "p": 0.04,
+              "scale": 1.0,
+              "anchor": false
+            },
+            "lc_sheet": {
+              "lo": 0.2,
+              "p": 1.0,
+              "scale": 0.05,
+              "anchor": false
+            },
+            "lc_chain": {
+              "lo": 0.4,
+              "p": 0.5,
+              "scale": 0.1,
+              "anchor": false
+            },
+            "margin": {
+              "lo": 10.0,
+              "p": 1.0,
+              "scale": 3.0,
+              "anchor": false
+            }
+          },
+          "tol": {
+            "C11": 10.0,
+            "C12": 10.0,
+            "C44": 10.0,
+            "C13": 10.0,
+            "C33": 10.0,
+            "S0001": 10.0,
+            "S10m10": 10.0,
+            "VFE": 10.0,
+            "SFE": 10.0,
+            "Pc": 12.6,
+            "Pc2": 27.0
+          },
+          "bias": {
+            "S10m10": -1.8
+          },
+          "src": "zj4 it 58",
+          "sum_w": 0.3,
+          "note": "Zr polish lane from the converged zj4 row (9.79 %, twin margin 0.015, bcc gap 10, Pc2 limit 30, bias S10m10 -1.8). Change: blended merit (largest + 0.3 x mean of |err|/tol) so the search lowers the errors that are not in the tie (E_coh, C12, C13, S10m10, Pc) and can slide along the tie. Start distance 0. | 11:32: Pc2 limit 30 -> 27 %. Six seeds on zj4i48 (Pc2 +29.5): 4 clean twins, 1 late (0.14), 1 mixed (twin 0.28, bcc 0.28). All runs so far: Pc2 <= 27: 9 of 9 clean; 29.5: 7 of 9; 34-35: 3 of 6."
+        },
+        "sbatch": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/run_slp.sbatch (-t 3 h default, HRS env, 64 cpus, normal_q); env EAM_TARGET_SET=franken_v3 EAM_SURF_NEWTON=30,4,14 TC_FREEFORM=1 HCP_A0_FIX=1",
+        "iteration_selected": 30,
+        "n_iterations_in_lane_final": 75,
+        "iterations_listed": 75,
+        "selected_iteration_record": {
+          "it": 30,
+          "merit": 1.2175463450051696,
+          "parts": {
+            "max": 1.0035281218432601,
+            "mean": 0.7133323975405502,
+            "raw": 10.035281218432601,
+            "pen": {
+              "tw_margin": 0.0
+            }
+          },
+          "label": "lp:max:0.5",
+          "accepted": false,
+          "D": 0.008866101660360904,
+          "err": {
+            "a0": -0.8587709017620413,
+            "E_coh": -1.6671767951947913e-05,
+            "C11": -10.034942648442804,
+            "C12": -1.5264044331227913,
+            "C44": 10.034228968103177,
+            "c_over_a": 0.47038942404271017,
+            "S0001": 10.035281218432601,
+            "S10m10": -5.847340687968759,
+            "VFE": 10.033429176856428,
+            "SFE": 10.033891195335721,
+            "C13": 1.5458539851753064,
+            "C33": -10.034642437570987,
+            "Pc": -9.342061628968922,
+            "Pc2": 27.093224109317255
+          }
+        },
+        "lane_final_state_tol": {
+          "a0": 1.0,
+          "E_coh": 3.0,
+          "C11": 10.0,
+          "C12": 10.0,
+          "C44": 10.0,
+          "c_over_a": 1.0,
+          "S0001": 10.0,
+          "S10m10": 10.0,
+          "VFE": 10.0,
+          "SFE": 10.0,
+          "C13": 10.0,
+          "C33": 10.0,
+          "Pc": 12.6,
+          "Pc2": 27.0
+        },
+        "lane_final_state_w": {
+          "a0": 1.0,
+          "E_coh": 1.0,
+          "C11": 1.0,
+          "C12": 1.0,
+          "C44": 1.0,
+          "c_over_a": 1.0,
+          "S0001": 1.0,
+          "S10m10": 1.0,
+          "VFE": 1.0,
+          "SFE": 1.0,
+          "C13": 1.0,
+          "C33": 1.0,
+          "Pc": 1.0,
+          "Pc2": 1.0
+        },
+        "run_log": {
+          "files": [
+            "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/logs\\s2_Zr_zj8_7884829.out"
+          ],
+          "first_line": "[slp] Zr zj8 start Wed Oct  7 10:51:12 AM EDT 2026 on tc278",
+          "last_line": "[slp] Zr zj8 done Wed Oct  7 01:46:26 PM EDT 2026"
+        }
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/slp.py; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr/slp_zj8"
+    },
+    "objective_weights_caps_guards": {
+      "status": "verified",
+      "value": {
+        "tol_pct": {
+          "a0": 1.0,
+          "E_coh": 3.0,
+          "C11": 10.0,
+          "C12": 10.0,
+          "C44": 10.0,
+          "c_over_a": 1.0,
+          "S0001": 10.0,
+          "S10m10": 10.0,
+          "VFE": 10.0,
+          "SFE": 10.0,
+          "C13": 10.0,
+          "C33": 10.0,
+          "Pc": 12.6,
+          "Pc2": 27.0
+        },
+        "w": {
+          "a0": 1.0,
+          "E_coh": 1.0,
+          "C11": 1.0,
+          "C12": 1.0,
+          "C44": 1.0,
+          "c_over_a": 1.0,
+          "S0001": 1.0,
+          "S10m10": 1.0,
+          "VFE": 1.0,
+          "SFE": 1.0,
+          "C13": 1.0,
+          "C33": 1.0,
+          "Pc": 1.0,
+          "Pc2": 1.0
+        },
+        "bias": {
+          "S10m10": -1.8
+        },
+        "sum_w": 0.3,
+        "soft_guards_q": {
+          "tw_margin": {
+            "lo": 0.015,
+            "p": 1.0,
+            "scale": 0.01,
+            "anchor": false
+          },
+          "Bprime": {
+            "lo": 2.0,
+            "hi": 7.0,
+            "p": 0.04,
+            "scale": 1.0,
+            "anchor": false
+          },
+          "lc_sheet": {
+            "lo": 0.2,
+            "p": 1.0,
+            "scale": 0.05,
+            "anchor": false
+          },
+          "lc_chain": {
+            "lo": 0.4,
+            "p": 0.5,
+            "scale": 0.1,
+            "anchor": false
+          },
+          "margin": {
+            "lo": 10.0,
+            "p": 1.0,
+            "scale": 3.0,
+            "anchor": false
+          }
+        },
+        "hard_limits": "HARD dict in loop2/slp.py (rhom 0.25-0.849, rhon_r 0.30-0.995, rho0_r 1.005-3.0, lamda 0.2-3.0, ... lattice_x +-1 % guard, +-2 % for Zr, Mg per LATX dict)"
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr/slp_zj8/steer.json",
+      "gaps": [
+        "final steer only"
+      ]
+    },
+    "selection_record": {
+      "status": "verified",
+      "value": {
+        "variant": "Zr_fullform",
+        "variant_note": "full Zhou form (20 parameters): split lamda plus the density decay beta_rho, the embedding branch points rhos_r, rhon_r, rho0_r and the middle-branch cubic ratio q3 free (zhou_freeform.py); trust-region minimax refit with the elastic constants, surfaces, vacancy and stacking fault scored at 10 %, both hcp Cauchy pressures (Pc2 at 27 %), and guards on the {10-12} twin margin (>= 0.015), B' (2-7), the bcc phase margin (>= 10 meV) and low-coordination energies (loop2 lane zj8, iteration 30, 2026-10-07); c/a +0.47 %; reorients by {10-12} twinning under c-axis tension in 10 of 12 MD runs; disclosed exception (user 2026-10-09): C11 -10.0, C33 -10.0, C44 +10.0, S0001 +10.0, VFE +10.1, SFE +10.0 % (bar 5 %; S0001 and SFE 10 %), Pc2 +27 %",
+        "recommended": true,
+        "readme_sections": [
+          "L165 ## Zhou Zr: Cauchy pressures fitted with stiffness guards (2026-10-04)",
+          "L595 ## Zhou Zr: full Zhou form with twinning (2026-10-09)",
+          "L955 ### Zhou Zr"
+        ],
+        "readme": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/final_potentials_20260927/README_best_set.md",
+        "lane": "zj8",
+        "iteration": 30,
+        "cand_json": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr/cand/Zr_zj8i30.json",
+        "cand_json_params_equal_shipped": true,
+        "iters_row_equal_shipped": true,
+        "how_chosen": "full Zhou form (20 parameters): split lamda plus the density decay beta_rho, the embedding branch points rhos_r, rhon_r, rho0_r and the middle-branch cubic ratio q3 free (zhou_freeform.py); trust-region minimax refit with the elastic constants, surfaces, vacancy and stacking fault scored at 10 %, both hcp Cauchy pressures (Pc2 at 27 %), and guards on the {10-12} twin margin (>= 0.015), B' (2-7), the bcc phase margin (>= 10 meV) and low-coordination energies (loop2 lane zj8, iteration 30, 2026-10-07); c/a +0.47 %; reorients by {10-12} twinning under c-axis tension in 10 of 12 MD runs; disclosed exception (user 2026-10-09): C11 -10.0, C33 -10.0, C44 +10.0, S0001 +10.0, VFE +10.1, SFE +10.0 % (bar 5 %; S0001 and SFE 10 %), Pc2 +27 %"
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr/cand"
+    },
+    "target_set_and_tolerances": {
+      "status": "verified",
+      "value": {
+        "target_set_name": "franken_v3",
+        "target_set_files": [
+          "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/targets.py",
+          "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/targets_franken_v3.py"
+        ],
+        "stop_rule_tolerances_pct": {
+          "a0": 1,
+          "E_coh": 3,
+          "C11/C12/C44 (hcp also C13, C33)": 5,
+          "surfaces": 10,
+          "SFE": 10,
+          "VFE": "10 in minimax default, 5 for stop rule (MINIMAX_VFE_TOL)",
+          "lattice-scale guard": "1 (lattice_x / r0 vs published or experimental a0)"
+        },
+        "stop_rule_source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/final_potentials_20260927/README_best_set.md section Acceptance; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/minimax_polish.py TOL / SFE_TOL",
+        "first_stage_targets": {
+          "bulk": {
+            "a0": {
+              "value": 3.232,
+              "unit": "Ang",
+              "tier": "primary",
+              "source": "Arblaster 2018 (hcp a-lattice); cf. Zhou-CSV rep_a0=3.2082"
+            },
+            "E_coh": {
+              "value": -6.25,
+              "unit": "eV",
+              "tier": "primary",
+              "source": "Kittel ISSP; cf. Zhou-CSV rep_E_coh=-6.360"
+            },
+            "C11": {
+              "value": 142.4,
+              "unit": "GPa",
+              "tier": "websearch",
+              "source": "parameters/eam_Zhou.csv rep_C11"
+            },
+            "C12": {
+              "value": 71.424,
+              "unit": "GPa",
+              "tier": "websearch",
+              "source": "parameters/eam_Zhou.csv rep_C12"
+            },
+            "C44": {
+              "value": 25.008,
+              "unit": "GPa",
+              "tier": "websearch",
+              "source": "parameters/eam_Zhou.csv rep_C44"
+            },
+            "bulk_modulus": {
+              "value": 95.083,
+              "unit": "GPa",
+              "tier": "websearch",
+              "source": "parameters/eam_Zhou.csv rep_B (Voigt-computed from the Cij above)"
+            }
+          },
+          "surfaces": {
+            "S0001": {
+              "value": 1.610151,
+              "unit": "J/m^2",
+              "tier": "websearch",
+              "source": "Tran et al. 2016 Sci. Data 3:160080, raw Dryad dataset (self-extracted this session)"
+            },
+            "S10m10": {
+              "value": 1.659649,
+              "unit": "J/m^2",
+              "tier": "websearch",
+              "source": "Tran et al. 2016 Sci. Data 3:160080, raw Dryad dataset (self-extracted this session)"
+            }
+          },
+          "vfe": {
+            "value": 1.35,
+            "unit": "eV",
+            "tier": "websearch",
+            "relaxed": "unknown",
+            "source": "Hood, via a SECONDARY citation only (not independently opened)",
+            "fitted_status": "true"
+          }
+        },
+        "first_stage_sigma_rel": {
+          "bulk": {
+            "a0": 0.005,
+            "E_coh": 0.01,
+            "C11": 0.02,
+            "C12": 0.02,
+            "C44": 0.02,
+            "bulk_modulus": 0.03
+          },
+          "surface": 0.2,
+          "vfe": 0.15,
+          "mo_c44_special": false
+        },
+        "lane_tolerances_pct": {
+          "C11": 10.0,
+          "C12": 10.0,
+          "C44": 10.0,
+          "C13": 10.0,
+          "C33": 10.0,
+          "S0001": 10.0,
+          "S10m10": 10.0,
+          "VFE": 10.0,
+          "SFE": 10.0,
+          "Pc": 12.6,
+          "Pc2": 27.0
+        }
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/02_Campaigns/runs/runs/hcp/Zhou/Zr/config.json keys targets, sigmas; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/final_potentials_20260927 params.json target_set",
+      "gaps": [
+        "franken_v3 target VALUES that overrode the first-stage targets are in campaign/targets_franken_v3.py (read at runtime via EAM_TARGET_SET); not transcribed here"
+      ]
+    },
+    "lineage_to_20param_basis": {
+      "status": "verified",
+      "value": {
+        "freeform_params_file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/twin_cma/freeform_params/Zhou_Zr.params.json",
+        "ancestor_variant": "Zr_cauchy",
+        "ancestor_setfl_md5_in_file": "30673085e8f7061a2bf416af6d486ebb",
+        "ancestor_note": "FULL ZHOU FORM (zhou_freeform.py) start: shipped row + extras at defaults (identical potential). split-lamda Zhou (15 parameters), minimax polish with both hcp Cauchy pressures (C13-C44, C12-C66) in the objective plus stiffness guards for finite-temperature stability (B >= 45 GPa at +3 % volume, B >= 15 GPa at +6 %, bcc at least 10 meV above hcp): round 997 lane 27b, Cauchy within 25 %, c/a within 1 % of experiment (2026-10-04); hcp fraction 0.72 at 0.5 Tm (1064 K) in NPT MD; disclosed exception: C11 -9.1, C13 +9.1, C33 -9.1, SFE -9.1, S0001 +9.0, VFE +8.8, C44 +8.0, S10m10 +5.8, E_coh +5.3 % (bar 5 %)",
+        "note_names_round": "997",
+        "ancestor_minimax_result_match": {
+          "result_json": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/round_997\\Zr_bv27b\\minimax_1009532_0\\result.json",
+          "row": 0,
+          "after_worst": 1.8234282835831244,
+          "maxiter": 60
+        },
+        "statement": "every 20-parameter final row starts from the then-shipped 14/15-parameter row (ancestor_variant) with the five full-form extras at defaults (identical potential), then is searched in loop2 (or refit/Co); the ancestor itself descends from the 14-parameter first stage -> sharedpool rounds -> round 15 latx / round 96x-98x Cauchy minimax",
+        "alternates_dir_files": [
+          "Zhou_Zr_cauchy.eam.alloy",
+          "Zhou_Zr_dopt.eam.alloy"
+        ]
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/twin_cma/freeform_params/Zhou_Zr.params.json"
+    },
+    "lammps_validation_run": {
+      "status": "verified",
+      "value": {
+        "path": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/md_val/Zr_l2_zj8i30_7887990",
+        "declared_in": "params.json key validation_run",
+        "params_equal_shipped": true,
+        "max_rel_diff_vs_shipped": 0.0,
+        "lammps_worst_over_tol": 2.0069644299541856,
+        "lammps_pass": false,
+        "n_terms": 9,
+        "n_measured": 9,
+        "phase_margin_lammps_eV": 0.010000210539000243,
+        "parts": [
+          "bulk",
+          "bulk.log",
+          "fault",
+          "md_result.json",
+          "phase",
+          "summary"
+        ],
+        "independent_rerun_valrep_final_1009": {
+          "rows_json_keys": [
+            "Zhou_Zr__new",
+            "Zhou_Zr__old",
+            "Zhou_Zr__pub"
+          ],
+          "run_dirs": [
+            "Zhou_Zr__new",
+            "Zhou_Zr__old",
+            "Zhou_Zr__pub"
+          ],
+          "path": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/valrep_final_1009"
+        },
+        "best_of_trails_validation_copy": {
+          "path": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/Best_of_Trails/validation_runs/Zhou_Zr",
+          "source_trail_path": "Trail5/validation_hcp/runs/Zhou_Zr",
+          "trail_folder_available_on_Y": false
+        },
+        "setfl_vs_lammps_POT": {
+          "lammps_POT_path": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/md_val/Zr_l2_zj8i30_7887990/bulk/POT.eam.alloy",
+          "lammps_POT_md5": "e6acdb9305b566b691a0bbe5592a3077",
+          "shipped_md5": "74e3dd80756f96c078926fc19152df0c",
+          "byte_identical": false,
+          "body_identical_after_3_header_lines": true,
+          "same_line_count": true,
+          "max_rel_numeric_diff": 0.0
+        }
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/md_val/Zr_l2_zj8i30_7887990/md_result.json"
+    },
+    "franken_v3_stage": {
+      "status": "verified",
+      "value": {
+        "box_r1_to_r5": {
+          "r1": {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_Zhou_Zr.json",
+            "md5": "530075b990fb4ae29ad069e5656bac33",
+            "bounds": {
+              "rhoe": [
+                11.46832829183018,
+                49.4079856
+              ],
+              "alpha": [
+                3.053283951808883,
+                13.694703999999998
+              ],
+              "beta": [
+                1.6054502659062897,
+                7.303843199999999
+              ],
+              "A": [
+                0.12864387500000002,
+                0.8880693749999999
+              ],
+              "B": [
+                0.2560216,
+                1.1538800111731327
+              ],
+              "lamda": [
+                0.3989433335496959,
+                1.5
+              ],
+              "kappa": [
+                0.13741957688012907,
+                0.75
+              ],
+              "Fn3": [
+                -9.607556250000002,
+                1.9107470167487302
+              ],
+              "F2": [
+                -0.523216496376844,
+                2.61608248188422
+              ],
+              "Fe": [
+                -10.463286237066022,
+                2.0926572474132046
+              ],
+              "etha": [
+                0.23885320000000002,
+                1.101533920256853
+              ],
+              "rhom": [
+                0.3,
+                0.85
+              ],
+              "lattice_x": [
+                3.224103669,
+                3.2305583309999997
+              ],
+              "fe": [
+                0.7444230946547579,
+                3.5694544
+              ]
+            },
+            "n_params": 14,
+            "kinds_other_than_union": {
+              "rhom": "freed_physics_bound",
+              "lattice_x": "pinned_a0_razor"
+            },
+            "warm_start_npz": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/seed_Zhou_Zr.npz",
+            "warm_start_md5": "755b92f7c6e51895fccf3080bbb2adfc",
+            "origin": "franken_v3: per-parameter UNION of every box ever run for this pair (see sources), lattice_x razor-pinned to the FRANKEN v3 a0, rhom freed [0.30,0.85], floors clipped; centre/seed = paper_quality adopted winner",
+            "n_prior_configs": 92,
+            "prior_box_sources": [
+              "runs_cpu_campaign",
+              "runs_expanded_topk10k",
+              "runs_hcp_ca_owl",
+              "runs_hcp_ca_reopt",
+              "runs_hcp_ca_vfe",
+              "runs_hcp_newton_reselect",
+              "runs_hcp_pub25",
+              "runs_hcp_surfaware",
+              "runs_hcp_surfaware_vfefix",
+              "runs_hcp_vfe_push",
+              "runs_relaxed_seeded",
+              "runs_reopt_lxpin_b200",
+              "runs_reopt_lxpin_v2_hcpfin",
+              "runs_reopt_lxpin_v3",
+              "runs_reopt_lxpin_v5",
+              "runs_reopt_v7_final",
+              "runs_reselect10k_cauchy",
+              "runs_reselect10k_hi",
+              "runs_reweight_surf_vfe",
+              "runs_sweep_reweighted",
+              "runs_sweep_seed1",
+              "widen_test/runs_reselect_dft",
+              "widen_test/runs_shift_newonly",
+              "widen_test/runs_wide60",
+              "widen_test/runs_widen_test_hcp",
+              "widen_test/runs_widesearch_hcp25"
+            ],
+            "latest_prior_box": "runs_hcp_newton_reselect/Zr/hcp/Zhou/Zr/config.json",
+            "plain_first_stage_runs_dir_among_sources": false,
+            "seed_best": {
+              "rhoe": 41.99164266093495,
+              "alpha": 7.2327181398255815,
+              "beta": 4.349089039772977,
+              "A": 0.6353034609916365,
+              "B": 0.7925864750406293,
+              "lamda": 0.9014920633110928,
+              "kappa": 0.3933623605966079,
+              "Fn3": -8.646802000000001,
+              "F2": 1.057476648150189,
+              "Fe": -4.59436899834886,
+              "etha": 0.6973277642778387,
+              "rhom": 0.34576232922263445,
+              "lattice_x": 3.227331,
+              "fe": 2.555262694789541
+            }
+          },
+          "r2": {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_r2_Zhou_Zr.json",
+            "md5": "5f2cf113f812d071d7137537c62e0274",
+            "bounds": {
+              "rhoe": [
+                28.9265136404281,
+                47.89634229451302
+              ],
+              "alpha": [
+                3.5525924933987216,
+                8.87330251749428
+              ],
+              "beta": [
+                2.1961785265032017,
+                5.045374993550056
+              ],
+              "A": [
+                0.5676751069680446,
+                0.9473878569680445
+              ],
+              "B": [
+                0.7725978133631105,
+                1.221527018949677
+              ],
+              "lamda": [
+                0.7972169293889532,
+                1.3477452626141053
+              ],
+              "kappa": [
+                0.19990604661526915,
+                0.5061962581752046
+              ],
+              "Fn3": [
+                -3.799406648883119,
+                1.9597449844912465
+              ],
+              "F2": [
+                0.12242204300189874,
+                1.6920715321324309
+              ],
+              "Fe": [
+                -6.408646859258933,
+                -0.13067511701932055
+              ],
+              "etha": [
+                0.5436453504713469,
+                0.9749857105997733
+              ],
+              "rhom": [
+                0.4171225566416979,
+                0.692122556641698
+              ],
+              "lattice_x": [
+                3.224103669,
+                3.2305583309999997
+              ],
+              "fe": [
+                2.5190378001543903,
+                4.49655971389606
+              ]
+            },
+            "n_params": 14,
+            "kinds_other_than_union": {
+              "rhoe": "r2_zoom_from_union",
+              "alpha": "r2_zoom_from_union",
+              "beta": "r2_zoom_from_union",
+              "A": "r2_zoom_from_union",
+              "B": "r2_zoom_from_union",
+              "lamda": "r2_zoom_from_union",
+              "kappa": "r2_zoom_from_union",
+              "Fn3": "r2_zoom_from_union",
+              "F2": "r2_zoom_from_union",
+              "Fe": "r2_zoom_from_union",
+              "etha": "r2_zoom_from_union",
+              "rhom": "r2_zoom_from_union",
+              "lattice_x": "pinned_a0_razor",
+              "fe": "r2_shift_up_from_union"
+            },
+            "warm_start_npz": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/seed_r2_Zhou_Zr.npz",
+            "warm_start_md5": "90e8311599b87c0009c8c3db0a553470",
+            "origin": "franken_v3 ROUND 2: round-1 union box shifted/widened/zoomed around the LAMMPS top-100 winner (see kind per param); physics floors clipped, lattice_x razor pin kept"
+          },
+          "r3": {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_r3_Zhou_Zr.json",
+            "md5": "270d4b2ab85bc169ecd525b3b19f1b03",
+            "bounds": {
+              "rhoe": [
+                32.994469341890614,
+                42.479383668933075
+              ],
+              "alpha": [
+                4.488211124270616,
+                7.1485661363183945
+              ],
+              "beta": [
+                2.730550147354129,
+                4.155148380877557
+              ],
+              "A": [
+                0.6654162902873326,
+                0.8552726652873326
+              ],
+              "B": [
+                0.9741016042039429,
+                1.198566206997226
+              ],
+              "lamda": [
+                0.9327135999359786,
+                1.2079777665485547
+              ],
+              "kappa": [
+                0.2734408359638047,
+                0.42658594174377246
+              ],
+              "Fn3": [
+                -5.7319856695705695,
+                -1.7005795262085137
+              ],
+              "F2": [
+                0.06334883048909012,
+                0.8481735750543562
+              ],
+              "Fe": [
+                -4.311349519132438,
+                -1.1723636480126318
+              ],
+              "etha": [
+                0.7124190019992391,
+                0.9280891820634523
+              ],
+              "rhom": [
+                0.40145129743032154,
+                0.5389512974303216
+              ],
+              "lattice_x": [
+                3.224103669,
+                3.2305583309999997
+              ],
+              "fe": [
+                3.7245406305837907,
+                5.10880597020296
+              ]
+            },
+            "n_params": 14,
+            "kinds_other_than_union": {
+              "rhoe": "r3_zoom_from_r2",
+              "alpha": "r3_zoom_from_r2",
+              "beta": "r3_zoom_from_r2",
+              "A": "r3_zoom_from_r2",
+              "B": "r3_zoom_from_r2",
+              "lamda": "r3_zoom_from_r2",
+              "kappa": "r3_zoom_from_r2",
+              "Fn3": "r3_shift_down_from_r2",
+              "F2": "r3_zoom_from_r2",
+              "Fe": "r3_zoom_from_r2",
+              "etha": "r3_zoom_from_r2",
+              "rhom": "r3_zoom_from_r2",
+              "lattice_x": "pinned_a0_razor",
+              "fe": "r3_shift_up_from_r2"
+            },
+            "warm_start_npz": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/seed_r3_Zhou_Zr.npz",
+            "warm_start_md5": "2738b8a99050c6085c1df4645ef898e0",
+            "origin": "franken_v3 ROUND 3 (Zr only): r2 box shifted/zoomed around the merged r1+r2 top-100 rank-0 emulator candidate; floors clipped, lattice_x pin kept"
+          },
+          "r4": {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_r4_Zhou_Zr.json",
+            "md5": "6e1461712246be622e34083a95585811",
+            "bounds": {
+              "rhoe": [
+                29.0,
+                48.0
+              ],
+              "alpha": [
+                4.2,
+                8.5
+              ],
+              "beta": [
+                2.4,
+                4.6
+              ],
+              "A": [
+                0.55,
+                1.0
+              ],
+              "B": [
+                0.75,
+                1.3
+              ],
+              "lamda": [
+                0.95,
+                1.2
+              ],
+              "kappa": [
+                0.28,
+                0.44
+              ],
+              "Fn3": [
+                -10.0,
+                6.0
+              ],
+              "F2": [
+                -1.5,
+                3.0
+              ],
+              "Fe": [
+                -5.0,
+                -1.5
+              ],
+              "etha": [
+                0.45,
+                1.0
+              ],
+              "rhom": [
+                0.38,
+                0.8
+              ],
+              "lattice_x": [
+                3.224103669,
+                3.2305583309999997
+              ],
+              "fe": [
+                2.3,
+                5.5
+              ]
+            },
+            "n_params": 14,
+            "kinds_other_than_union": {
+              "rhoe": "r4_final",
+              "alpha": "r4_final",
+              "beta": "r4_final",
+              "A": "r4_final",
+              "B": "r4_final",
+              "lamda": "r4_final",
+              "kappa": "r4_final",
+              "Fn3": "r4_final",
+              "F2": "r4_final",
+              "Fe": "r4_final",
+              "etha": "r4_final",
+              "rhom": "r4_final",
+              "lattice_x": "pinned_a0_razor",
+              "fe": "r4_final"
+            },
+            "warm_start_npz": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/seed_r4_Zhou_Zr.npz",
+            "warm_start_md5": "3c43b4ca12ef9a1e849d1b0dd5ce0c82",
+            "origin": "franken_v3 ROUND 4 (FINAL): boxes designed jointly by multi-stage archive scans; Fn3/F2 released from degenerate wall-pinning, identified cutoff axes tightened, lattice_x pin kept"
+          },
+          "r5": {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_r5_Zhou_Zr.json",
+            "md5": "13a2bf6565b98bb59414f1363d3f051c",
+            "bounds": {
+              "rhoe": [
+                36.94635781447321,
+                46.44635781447321
+              ],
+              "alpha": [
+                5.058187273261077,
+                7.208187273261077
+              ],
+              "beta": [
+                3.4829680163819026,
+                4.582968016381902
+              ],
+              "A": [
+                0.7888808123759736,
+                1.0138808123759737
+              ],
+              "B": [
+                0.8543990250568174,
+                1.1293990250568176
+              ],
+              "lamda": [
+                1.0046416944918686,
+                1.1296416944918686
+              ],
+              "kappa": [
+                0.3056529146531391,
+                0.38565291465313906
+              ],
+              "Fn3": [
+                -9.913973649465483,
+                -1.9139736494654835
+              ],
+              "F2": [
+                0.02192353552272186,
+                2.271923535522722
+              ],
+              "Fe": [
+                -5.368671045222954,
+                -3.6186710452229542
+              ],
+              "etha": [
+                0.5681763884513307,
+                0.8431763884513306
+              ],
+              "rhom": [
+                0.5341418608701798,
+                0.7441418608701797
+              ],
+              "lattice_x": [
+                3.224103669,
+                3.2305583309999997
+              ],
+              "fe": [
+                1.1535948165612298,
+                3.39359481656123
+              ]
+            },
+            "n_params": 14,
+            "kinds_other_than_union": {
+              "rhoe": "r5",
+              "alpha": "r5",
+              "beta": "r5",
+              "A": "r5",
+              "B": "r5",
+              "lamda": "r5",
+              "kappa": "r5",
+              "Fn3": "r5",
+              "F2": "r5",
+              "Fe": "r5",
+              "etha": "r5",
+              "rhom": "r5",
+              "lattice_x": "r5",
+              "fe": "r5"
+            },
+            "warm_start_npz": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/seed_r5_Zhou_Zr.npz",
+            "warm_start_md5": "219dea73d9f61effe1a0e70ec7c0543a",
+            "origin": "Round 5 (re-recorded after the last pair joined worklist_r5.txt; box and seed unchanged). Round 5. Zhou/Zr r4 promoted at 20.91 and is the worst-scoring confirmed pair; auto_box refines the r4 box on the r4 LAMMPS winner (zoom on rhom, shift_down on fe, lattice_x re-pinned to a0 3.22733 +/-0.1%). Replaces the 2026-09-06 12:02 dry-run record whose box was byte-identical to r4."
+          }
+        },
+        "rounds_run": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5"
+        ],
+        "rounds_with_box": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5"
+        ],
+        "runs": [
+          {
+            "round": "r1",
+            "platform": "a30_falcon",
+            "run_tag": "Zhou_Zr",
+            "dir": "campaign/runs_franken_v3/a30_falcon/Zhou_Zr/hcp/Zhou/Zr",
+            "stream_seed_archive_meta": 44,
+            "n_evaluated": 657664,
+            "sobol_completed_all": false,
+            "polished": true,
+            "driver_seed_in_config": 44,
+            "batch_config": 128,
+            "topk_config": 1000,
+            "adam_steps": 200,
+            "adam_lr": 0.02,
+            "n_samples_target": 1000000,
+            "box_from": "campaign/franken_v3/box_Zhou_Zr.json",
+            "seed_params": "campaign/franken_v3/seed_Zhou_Zr.npz",
+            "n_params": 14,
+            "device": "NVIDIA A30",
+            "best_driver_loss": 17.53398751634523,
+            "stopped_on_walltime": true,
+            "batch_expected_from_submit_scripts": 128,
+            "batch_status": "verified",
+            "s81_match": true
+          },
+          {
+            "round": "r1",
+            "platform": "l40s_falcon",
+            "run_tag": "Zhou_Zr",
+            "dir": "campaign/runs_franken_v3/l40s_falcon/Zhou_Zr/hcp/Zhou/Zr",
+            "stream_seed_archive_meta": 33,
+            "n_evaluated": 276224,
+            "sobol_completed_all": false,
+            "polished": false,
+            "batch_expected_from_submit_scripts": 256,
+            "batch_status": "derived",
+            "s81_match": true
+          },
+          {
+            "round": "r2",
+            "platform": "b200_owl",
+            "run_tag": "Zhou_Zr",
+            "dir": "campaign/runs_franken_v3_r2/b200_owl/Zhou_Zr/hcp/Zhou/Zr",
+            "stream_seed_archive_meta": 44,
+            "n_evaluated": 2174976,
+            "sobol_completed_all": false,
+            "polished": true,
+            "driver_seed_in_config": 44,
+            "batch_config": 1024,
+            "topk_config": 5000,
+            "adam_steps": 200,
+            "adam_lr": 0.02,
+            "n_samples_target": 10000000,
+            "box_from": "campaign/franken_v3/box_r2_Zhou_Zr.json",
+            "seed_params": "campaign/franken_v3/seed_r2_Zhou_Zr.npz",
+            "n_params": 14,
+            "device": "NVIDIA B200",
+            "best_driver_loss": 17.099711358196075,
+            "stopped_on_walltime": true,
+            "batch_expected_from_submit_scripts": 1024,
+            "batch_status": "verified",
+            "s81_match": true
+          },
+          {
+            "round": "r3",
+            "platform": "b200_owl",
+            "run_tag": "Zhou_Zr",
+            "dir": "campaign/runs_franken_v3_r3/b200_owl/Zhou_Zr/hcp/Zhou/Zr",
+            "stream_seed_archive_meta": 55,
+            "n_evaluated": 2142208,
+            "sobol_completed_all": false,
+            "polished": true,
+            "driver_seed_in_config": 55,
+            "batch_config": 1024,
+            "topk_config": 5000,
+            "adam_steps": 200,
+            "adam_lr": 0.02,
+            "n_samples_target": 10000000,
+            "box_from": "campaign/franken_v3/box_r3_Zhou_Zr.json",
+            "seed_params": "campaign/franken_v3/seed_r3_Zhou_Zr.npz",
+            "n_params": 14,
+            "device": "NVIDIA B200",
+            "best_driver_loss": 22.341271033318186,
+            "stopped_on_walltime": true,
+            "batch_expected_from_submit_scripts": 1024,
+            "batch_status": "verified",
+            "s81_match": true
+          },
+          {
+            "round": "r4",
+            "platform": "b200_owl",
+            "run_tag": "Zhou_Zr",
+            "dir": "campaign/runs_franken_v3_r4/b200_owl/Zhou_Zr/hcp/Zhou/Zr",
+            "stream_seed_archive_meta": 66,
+            "n_evaluated": 2177024,
+            "sobol_completed_all": false,
+            "polished": true,
+            "driver_seed_in_config": 66,
+            "batch_config": 1024,
+            "topk_config": 5000,
+            "adam_steps": 200,
+            "adam_lr": 0.02,
+            "n_samples_target": 10000000,
+            "box_from": "campaign/franken_v3/box_r4_Zhou_Zr.json",
+            "seed_params": "campaign/franken_v3/seed_r4_Zhou_Zr.npz",
+            "n_params": 14,
+            "device": "NVIDIA B200",
+            "best_driver_loss": 17.17001530742915,
+            "stopped_on_walltime": true,
+            "batch_expected_from_submit_scripts": 1024,
+            "batch_status": "verified",
+            "s81_match": true
+          },
+          {
+            "round": "r5",
+            "platform": "l40s_falcon",
+            "run_tag": "Zhou_Zr",
+            "dir": "campaign/runs_franken_v3_r5/l40s_falcon/Zhou_Zr/hcp/Zhou/Zr",
+            "stream_seed_archive_meta": 77,
+            "n_evaluated": 548608,
+            "sobol_completed_all": false,
+            "polished": true,
+            "driver_seed_in_config": 77,
+            "batch_config": 256,
+            "topk_config": 2000,
+            "adam_steps": 200,
+            "adam_lr": 0.02,
+            "n_samples_target": 10000000,
+            "box_from": "campaign/franken_v3/box_r5_Zhou_Zr.json",
+            "seed_params": "campaign/franken_v3/seed_r5_Zhou_Zr.npz",
+            "n_params": 14,
+            "device": "NVIDIA L40S",
+            "best_driver_loss": 17.305256531022255,
+            "stopped_on_walltime": true,
+            "batch_expected_from_submit_scripts": 256,
+            "batch_status": "verified",
+            "s81_match": true
+          }
+        ],
+        "total_rows_evaluated_all_archives": 7976704,
+        "sobol_common": {
+          "driver": "campaign/driver.py --archive --seed-params seed_<fam>_<M>.npz --seed STREAM",
+          "n_samples_target_default": 10000000,
+          "sobol_seconds": 28800,
+          "reserve_seconds": 54000,
+          "adam_steps": 200,
+          "adam_lr": 0.02,
+          "topk_by_platform": "5000 H200/B200, 2000 L40S, 1000 A30 (r2-r4 on B200: 5000; r5 on L40S: 2000)",
+          "EAM_TARGET_SET": "franken_v3",
+          "EAM_SURF_NEWTON": "30,4,14",
+          "sigma_a0": 0.002,
+          "walltime_note": "runs with a meta.json stopped on walltime before the target (n_evaluated < target); killed runs have archives only"
+        },
+        "best_row": {
+          "emulator_best_round1_COMBINED_BEST": {
+            "source": "a30_falcon/Zhou_Zr",
+            "kind": "polished",
+            "total": 26.940346105597463,
+            "loss": 24.72437649032484,
+            "err_pct": {
+              "a0": 0.0011954667663865055,
+              "E_coh": 0.08296578277465017,
+              "C11": -7.148072880568692,
+              "C12": 3.6004457197289406,
+              "C44": 1.743691745933287,
+              "bulk_modulus": -1.7045719285641598,
+              "c_over_a": 2.5257762578586602,
+              "S0001": 1.2652996000377839,
+              "S10m10": 2.5865540178957094,
+              "VFE": 6.281772705469195
+            }
+          },
+          "lammps_top100_best_round1": {
+            "family": "Zhou",
+            "metal": "Zr",
+            "n_ok": "100",
+            "n_rows": "100",
+            "structure": "hcp",
+            "win_fid_max_pct": "4.337",
+            "win_idx": "0",
+            "win_lmp_sum_abs_pct": "20.909",
+            "win_status": "ok",
+            "win_err_B": "1.648",
+            "win_err_C11": "-6.071",
+            "win_err_C12": "8.769",
+            "win_err_C44": "2.08",
+            "win_err_E_coh": "-0.107",
+            "win_err_S0001": "0.05",
+            "win_err_S10m10": "0.725",
+            "win_err_VFE": "1.373",
+            "win_err_a0": "-0.086"
+          },
+          "adopted_paper_quality_v3_winner_SELECTION_md": {
+            "top100_idx": "1",
+            "lammps_sum_abs_pct": "18.62",
+            "lammps_mape_pct": "2.069",
+            "emu_vs_lammps_mape_pct": "0.263",
+            "candidate_stream": "thisround:stage1_sample/runs/a30_falcon/Zhou_Zr/hcp/Zhou/Zr/best.npz",
+            "note": "*(r9)*"
+          }
+        },
+        "link_to_next_stage": {
+          "paper_quality_v3_winner": {
+            "path": "paper_quality_v3/Zhou/Zr/params.json",
+            "selection_row": {
+              "top100_idx": "1",
+              "lammps_sum_abs_pct": "18.62",
+              "lammps_mape_pct": "2.069",
+              "emu_vs_lammps_mape_pct": "0.263",
+              "candidate_stream": "thisround:stage1_sample/runs/a30_falcon/Zhou_Zr/hcp/Zhou/Zr/best.npz",
+              "note": "*(r9)*"
+            },
+            "provenance_meta": {
+              "selection": "round 9 workspace package: 25 fresh-stream active-learning queries (10 exploit, up to 7 directional, balance diversity; historical measurements excluded) over a0,E_coh,C11,C12,C44,bulk_modulus,S0001,S10m10,VFE across streams: thisround:stage1_sample/runs/a30_falcon/Zhou_Zr/hcp/Zhou/Zr/best.npz,thisround:stage1_sample/runs/a30_falcon/Zhou_Zr/hcp/Zhou/Zr/best.npz:raw_archive",
+              "built": "tools/workspace.py package (round 9)",
+              "best_run_of_winner_idx": 1,
+              "best_sum_abs_pct_err": 16.381282753671417,
+              "csv_md5": "23fd29ea240ff1008f59f2f5c1cc1afa"
+            }
+          },
+          "next_stage_seed_evidence": [
+            {
+              "campaign": "campaign/faultfit_prod_zhou_Zr_20260918 (2026-09-18, A30, 1M Sobol)",
+              "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/faultfit_prod_zhou_Zr_20260918/run_prod.sh",
+              "seed_params": [
+                "paper_quality_v3/Zhou/Zr/lammps_sims/best_run/best.npz"
+              ],
+              "driver_seed": [
+                "31209"
+              ]
+            },
+            {
+              "campaign": "campaign/goalpass2_zhou_Zr_20260919",
+              "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign\\goalpass2_zhou_Zr_20260919",
+              "seed_params": [
+                "campaign/faultfit_prod_zhou_Zr_20260918/runs/hcp/Zhou/Zr/best.npz"
+              ],
+              "driver_seed": [
+                "40103"
+              ]
+            },
+            {
+              "campaign": "campaign/goalpass4_zhou_Zr_20260920",
+              "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign\\goalpass4_zhou_Zr_20260920",
+              "seed_params": [
+                "<own dir>/seed_elite.npz"
+              ],
+              "driver_seed": [
+                "44597"
+              ]
+            }
+          ]
+        },
+        "s81_mismatches": [],
+        "notes": [
+          "adopted franken winner came from a later workspace round (stage1_sample): thisround:stage1_sample/runs/a30_falcon/Zhou_Zr/hcp/Zhou/Zr/best.npz; that sampling directory is not on Y: (missing)"
+        ]
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/README.md; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_*.json; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/runs_franken_v3*/<platform>/<tag>/**/(config,meta,archive_meta).json; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/submit_franken_v3_*.sh; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/paper_quality_v3/SELECTION.md",
+      "status_detail": "verified for files read; batch of archive-only (killed) runs is derived from the submit scripts; link to the next stage: direct seed_params verified, sharedpool round 0 indirect = derived"
+    },
+    "franken_v3_link_summary": {
+      "status": "derived",
+      "value": "Direct (verified): the 2026-09-18..21 fault-fit / goalpass campaigns (A30) and the ZFS Cr pilot were seeded with --seed-params paper_quality_v3/<fam>/<M>/lammps_sims/best_run/best.npz, i.e. the LAMMPS-selected franken_v3 winner (run_prod.sh / config.json). ZFS DE seeds (verified): directopt_zfs/seeds.json holds 1 franken winner + 100 franken top-100 rows per metal. Indirect (derived): sharedpool round 0 (pool.py) seeds from merged_dimless_20260923/out, which screen.py builds from archives that carry gamma_isf_annni; screen.log lists 78 archives (faultfit_*, goalpass*) and none under runs_franken_v3 (franken_v3 archives have 10 plain columns, no gamma_isf_annni). So sharedpool did NOT read franken_v3 archives; it read archives of campaigns that were seeded with the franken_v3 winners. Round 15 (missing evidence): build_round15_latx.py names a scratchpad stage1g_all_<M>.npz (deleted) and src=round_6/<M>_pinned; loop2 boxes are built around the shipped best row (mkbox.py); both inherit from sharedpool rounds, not from franken_v3 archives. No test was made that a shipped vector equals a franken_v3 vector (not expected: all shipped vectors were matched to sharedpool/loop2/refit records in the parameter_vector field).",
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/merged_dimless_20260923/screen.py + screen.log; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/pool.py, build_round15_latx.py, directopt_zfs/make_seeds.py; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/faultfit_prod_*/run_prod.sh"
+    },
+    "legacy_first_stage_box": {
+      "status": "verified",
+      "value": {
+        "box": {
+          "rhoe": [
+            27.7919919,
+            33.9679901
+          ],
+          "alpha": [
+            7.703270999999999,
+            9.415109
+          ],
+          "beta": [
+            4.1084118,
+            5.0213922
+          ],
+          "A": [
+            0.3822003,
+            0.46713370000000004
+          ],
+          "B": [
+            0.5760486,
+            0.7040594
+          ],
+          "lamda": [
+            0.999,
+            1.001
+          ],
+          "kappa": [
+            0.499,
+            0.501
+          ],
+          "Fn3": [
+            -3.5227676000000003,
+            -2.8822644
+          ],
+          "F2": [
+            0.8357418000000001,
+            1.0214622
+          ],
+          "Fe": [
+            -4.9599275,
+            -4.0581225000000005
+          ],
+          "etha": [
+            0.5374197000000001,
+            0.6568463
+          ],
+          "rhom": [
+            0.499,
+            0.501
+          ],
+          "lattice_x": [
+            2.8799802000000003,
+            3.5199758
+          ],
+          "fe": [
+            2.0078181,
+            2.4539999
+          ]
+        },
+        "rule": "centre*(1+-0.10) per parameter, hard floors/ceilings, per-cell overrides (campaign/boxes.py)",
+        "kind_of_first_param": "fractional",
+        "franken_v3_union_summary_row": "| Zhou | Zr | hcp | 26 | 92 | 2.12 | F2 (5.5) | runs_hcp_newton_reselect/Zr/hcp/Zhou/Zr/config.json |"
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/02_Campaigns/runs/runs/hcp/Zhou/Zr/config.json key box; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/boxes.py; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/BOXES_SUMMARY.md",
+      "chain_status": "02_Campaigns/runs (A100, config dated 2026-07-28, legacy targets, +-10 % published-centre box, seed 0, Adam 50) is an EARLIER, SUPERSEDED campaign: it is not the search described by SI Table S81 and not the first stage of the shipped chain. Its config.json survives only as the box template (src_config, fractional widths x2) of the 2026-09-18 fault-fit runs. The franken_v3 boxes are unions over prior boxes of the pair and list no plain first-stage runs directory among their sources."
+    },
+    "legacy_first_stage_sobol": {
+      "status": "verified",
+      "value": {
+        "n_samples": 28000000,
+        "batch": 3072,
+        "topk": 256,
+        "seed": 0,
+        "n_samples_evaluated": 13962240,
+        "completed_all_samples": false,
+        "stopped_on_walltime": true,
+        "device": "cuda",
+        "cuda_device_name": "NVIDIA A100-SXM4-80GB",
+        "wall_seconds": 82902.86691621691,
+        "best_loss": 12.726079799904063,
+        "sampler": "scipy/torch Sobol sequence in the box (campaign/driver.py)"
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/02_Campaigns/runs/runs/hcp/Zhou/Zr/config.json + meta.json",
+      "loop2_stage": {
+        "sobol_round_files": [
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r12.proposed.json",
+            "round": 12,
+            "n_rows": 768,
+            "sobol_seed": 1012,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 278 of round 11 (max/tol 3.726; centre before 3.824); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r13.proposed.json",
+            "round": 13,
+            "n_rows": 768,
+            "sobol_seed": 1013,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 124 of round 12 (max/tol incl. Cauchy 3.251; centre before 3.309); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r14.proposed.json",
+            "round": 14,
+            "n_rows": 768,
+            "sobol_seed": 1014,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 295 of round 13 (max/tol 3.200; centre before 3.295); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r15.proposed.json",
+            "round": 15,
+            "n_rows": 768,
+            "sobol_seed": 1015,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 9 of round 14 (max/tol 3.620; centre before 3.954); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r16.proposed.json",
+            "round": 16,
+            "n_rows": 768,
+            "sobol_seed": 1016,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 210 of round 15 (max/tol 3.848; centre before 4.076); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r17.proposed.json",
+            "round": 17,
+            "n_rows": 768,
+            "sobol_seed": 1017,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 202 of round 16 (max/tol 5.084; centre before 5.733); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r18.proposed.json",
+            "round": 18,
+            "n_rows": 768,
+            "sobol_seed": 1018,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 206 of round 17 (max/tol 4.096; centre before 4.795); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r19.proposed.json",
+            "round": 19,
+            "n_rows": 768,
+            "sobol_seed": 1019,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 235 of round 18 (max/tol incl. Cauchy 3.114; centre before 3.376); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r2.proposed.json",
+            "round": 2,
+            "n_rows": 768,
+            "sobol_seed": 1002,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 17,
+            "note": "centre = row i 0 of round 1 (max/tol 1.823; centre before 1.823); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r22.proposed.json",
+            "round": 22,
+            "n_rows": 768,
+            "sobol_seed": 1022,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 16,
+            "note": "centre = row i 93 of round 21 (max/tol incl. Cauchy 3.536; centre before 3.726); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r23.proposed.json",
+            "round": 23,
+            "n_rows": 1024,
+            "sobol_seed": 1023,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 291 of round 22 (max/tol incl. Cauchy 3.096; centre before 3.739); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r24.proposed.json",
+            "round": 24,
+            "n_rows": 1024,
+            "sobol_seed": 1024,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 1040 of round 23 (max/tol incl. Cauchy 3.102; centre before 3.200); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r25.proposed.json",
+            "round": 25,
+            "n_rows": 768,
+            "sobol_seed": 1025,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 16,
+            "note": "centre = row i 478 of round 24 (max/tol incl. Cauchy 3.090; centre before 3.620); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r26.proposed.json",
+            "round": 26,
+            "n_rows": 768,
+            "sobol_seed": 1026,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 309 of round 25 (max/tol incl. Cauchy 3.702; centre before 3.928); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r27.proposed.json",
+            "round": 27,
+            "n_rows": 1024,
+            "sobol_seed": 1027,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 2 of round 26 (max/tol incl. Cauchy 2.932; centre before 3.102); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r28.proposed.json",
+            "round": 28,
+            "n_rows": 1024,
+            "sobol_seed": 1028,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 18,
+            "note": "centre = row i 3 of round 27 (max/tol incl. Cauchy 2.793; centre before 3.096); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r29.proposed.json",
+            "round": 29,
+            "n_rows": 768,
+            "sobol_seed": 1029,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 176 of round 28 (max/tol incl. Cauchy 2.869; centre before 3.565); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r30.proposed.json",
+            "round": 30,
+            "n_rows": 768,
+            "sobol_seed": 1030,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 8 of round 29 (max/tol incl. Cauchy 2.601; centre before 2.869); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r31.proposed.json",
+            "round": 31,
+            "n_rows": 768,
+            "sobol_seed": 1031,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "centre = row i 98 of round 30 (max/tol incl. Cauchy 2.476; centre before 2.601); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r32.proposed.json",
+            "round": 32,
+            "n_rows": 768,
+            "sobol_seed": 1032,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 332 of round 31 (max/tol incl. Cauchy 2.007; centre before 2.119); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r33.proposed.json",
+            "round": 33,
+            "n_rows": 768,
+            "sobol_seed": 1033,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "centre = row i 0 of round 32 (max/tol incl. Cauchy 2.007; centre before 2.007); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x)"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r1.json",
+            "round": 1,
+            "n_rows": 768,
+            "sobol_seed": 1001,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "round 1: +-2 % original parameters, +-10 % full-form extras, around the shipped best set; four nested shells (1, 0.3, 0.1, 0.03 of the box), 192 rows each"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r11.json",
+            "round": 11,
+            "n_rows": 768,
+            "sobol_seed": 1011,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nw02 best row (it 187, merit 2.410); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r12.json",
+            "round": 12,
+            "n_rows": 768,
+            "sobol_seed": 1012,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nw07 best row (it 164, merit 2.203); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r13.json",
+            "round": 13,
+            "n_rows": 768,
+            "sobol_seed": 1013,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz01 best row (it 106, merit 2.146); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r14.json",
+            "round": 14,
+            "n_rows": 768,
+            "sobol_seed": 1014,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz02 best row (it 112, merit 2.579); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r15.json",
+            "round": 15,
+            "n_rows": 768,
+            "sobol_seed": 1015,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz03 best row (it 99, merit 2.870); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r16.json",
+            "round": 16,
+            "n_rows": 768,
+            "sobol_seed": 1016,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz05 best row (it 24, merit 3.520); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r17.json",
+            "round": 17,
+            "n_rows": 768,
+            "sobol_seed": 1017,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz06 best row (it 68, merit 3.106); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r18.json",
+            "round": 18,
+            "n_rows": 768,
+            "sobol_seed": 1018,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 sampling round (user: \"Lets sample and steer each lane instead of optimization tasks\"): centre = lane nz07 best row (it 27, merit 2.212); +-2 % original parameters, +-10 % full-form extras; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r21.json",
+            "round": 21,
+            "n_rows": 768,
+            "sobol_seed": 1021,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.44178387260778,
+              "hi": 0.4891273539896296
+            },
+            "n_probes": 19,
+            "note": "2026-10-08 steered round for lane nw02: centre = best row of round 11; analyze.py equal-sensitivity box x1.5; y = rho0_r/rhos_r sampled in 0.442-0.489 (centre 0.465); LP probes from round 11"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r22.json",
+            "round": 22,
+            "n_rows": 1024,
+            "sobol_seed": 1022,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.7089561928852643,
+              "hi": 0.8558404202837102
+            },
+            "n_probes": 20,
+            "note": "2026-10-08 steered round for lane nw07: centre = best row of round 12; analyze.py equal-sensitivity box x2.0; y = rho0_r/rhos_r sampled in 0.709-0.856 (centre 0.782); LP probes from round 12"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r23.json",
+            "round": 23,
+            "n_rows": 1024,
+            "sobol_seed": 1023,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.4664111365145861,
+              "hi": 0.5334091581399497
+            },
+            "n_probes": 20,
+            "note": "2026-10-08 steered round for lane nz01: centre = best row of round 13; analyze.py equal-sensitivity box x2.0; y = rho0_r/rhos_r sampled in 0.466-0.533 (centre 0.500); LP probes from round 13"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r24.json",
+            "round": 24,
+            "n_rows": 768,
+            "sobol_seed": 1024,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.5787153086081356,
+              "hi": 0.6774161638583323
+            },
+            "n_probes": 20,
+            "note": "2026-10-08 steered round for lane nz02: centre = best row of round 14; analyze.py equal-sensitivity box x1.5; y = rho0_r/rhos_r sampled in 0.579-0.677 (centre 0.628); LP probes from round 14"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r25.json",
+            "round": 25,
+            "n_rows": 768,
+            "sobol_seed": 1025,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.5702862018972259,
+              "hi": 0.6476004561353643
+            },
+            "n_probes": 19,
+            "note": "2026-10-08 steered round for lane nz03: centre = best row of round 15; analyze.py equal-sensitivity box x1.5; y = rho0_r/rhos_r sampled in 0.570-0.648 (centre 0.609); LP probes from round 15"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r26.json",
+            "round": 26,
+            "n_rows": 1024,
+            "sobol_seed": 1026,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "continued from r23 (nz01): centre = row i 1040 of round 23 (max/tol incl. Cauchy 3.102; centre before 3.200); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x2"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r27.json",
+            "round": 27,
+            "n_rows": 1024,
+            "sobol_seed": 1027,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "continued from r22 (nw07): centre = row i 291 of round 22 (max/tol incl. Cauchy 3.096; centre before 3.739); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x2"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r28.json",
+            "round": 28,
+            "n_rows": 768,
+            "sobol_seed": 1028,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": {
+              "num": "rho0_r",
+              "den": "rhos_r",
+              "lo": 0.668642632447441,
+              "hi": 0.7884133703794729
+            },
+            "n_probes": 20,
+            "note": "2026-10-08 steered round for lane nz07: centre = best row of round 18; analyze.py equal-sensitivity box x2.0; y = rho0_r/rhos_r sampled in 0.669-0.788 (centre 0.729); LP probes from round 18"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r29.json",
+            "round": 29,
+            "n_rows": 768,
+            "sobol_seed": 1029,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "2026-10-08 15:16 nz07 continued (fixed analyser): centre = row i 176 of round 28 (max/tol incl. Cauchy 2.869; centre before 3.565); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); LP incl. Cauchy at r1 1.89 (sound 1.97), r2 1.61; probes = 19 LP rows from the r28 centre; box scaled x2 (to "
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r30.json",
+            "round": 30,
+            "n_rows": 768,
+            "sobol_seed": 1030,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 19,
+            "note": "continued from r29 (nz07): centre = row i 8 of round 29 (max/tol incl. Cauchy 2.601; centre before 2.869); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x1"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r31.json",
+            "round": 31,
+            "n_rows": 768,
+            "sobol_seed": 1031,
+            "shells": [
+              1.0,
+              0.3,
+              0.1,
+              0.03
+            ],
+            "ratio": null,
+            "n_probes": 0,
+            "note": "2026-10-08 15:20 sampling round centred on zk2i9 (LAMMPS raw 9.81, Pc2 +26.5, twins 3/6): the no-seed lanes sit at raw 14-15 with Pc2 +40, so the twinning row gets its own round; +-2 % original, +-10 % extras, lattice_x inside 2 %; four nested shells"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r32.json",
+            "round": 32,
+            "n_rows": 768,
+            "sobol_seed": 1032,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "2026-10-08 15:47 zk2i9 fine round: r31 linear only within 0.03 u (R^2 0.77 at 0.12), every binding property moves with one direction (cos 0.98-1.00); centre r31 i332 (2.007 incl. Cauchy vs 2.119 at zk2i9: C11 -10.0, Pc2 +24.4); box 0.15 x the r31 half-widths (+-0.3 % original, +-1.5 % extras); 20 LP"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r33.json",
+            "round": 33,
+            "n_rows": 1024,
+            "sobol_seed": 1033,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "continued from r26 (nz01): centre = row i 2 of round 26 (max/tol incl. Cauchy 2.932; centre before 3.102); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x1"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r34.json",
+            "round": 34,
+            "n_rows": 1024,
+            "sobol_seed": 1034,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 18,
+            "note": "continued from r27 (nw07): centre = row i 3 of round 27 (max/tol incl. Cauchy 2.793; centre before 3.096); equal-sensitivity box (narrow stiff, widen soft, 0.1-4 x); box scaled x1"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r35.json",
+            "round": 35,
+            "n_rows": 768,
+            "sobol_seed": 1035,
+            "shells": [
+              1.0,
+              0.5,
+              0.25,
+              0.1
+            ],
+            "ratio": null,
+            "n_probes": 20,
+            "note": "continued from r30 (nz07): centre moved by hand to r30 i580 (2.34 incl. Cauchy, raw 11.7, Pc2 +24.3; B' 7.01 just over the 7 bound, which demoted it in analyze) from i98 (2.476); centre = row i 98 of round 30 (max/tol incl. Cauchy 2.476; centre before 2.601); equal-sensitivity box (narrow stiff, wid"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r36.json",
+            "round": 36,
+            "n_rows": 64,
+            "sobol_seed": 1036,
+            "shells": [
+              1.0
+            ],
+            "ratio": null,
+            "n_probes": 45,
+            "note": "2026-10-08 16:12 zk2i9 line scans: r32 LP directions at r 1, 2, 4 (r32 half-width units; predicted 1.88 / 1.83 / 1.73 incl. Cauchy) scanned t = 0.1-1.5 (15 rows each) to measure where the linear model breaks (lesson i: lines measure); plus 64 rows in a 0.1 x r32 box; lattice_x clipped at -2 % on 6 l"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r40.json",
+            "round": 40,
+            "n_rows": 1536,
+            "sobol_seed": 1040,
+            "shells": [
+              1.0
+            ],
+            "ratio": null,
+            "n_probes": 2,
+            "note": "2026-10-08 16:3x space-filling map of the box spanning both Zr families and the gap no lane searched (F2 1.0-14.4, etha 0.05-1.76, B 0.10-0.50); centre = box middle; Sobol, one shell"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r41.json",
+            "round": 41,
+            "n_rows": 8,
+            "sobol_seed": 1041,
+            "shells": [
+              1.0
+            ],
+            "ratio": null,
+            "n_probes": 84,
+            "note": "2026-10-08 line scans along the common minimax downhill direction of basin_pull.py (B -, beta +, A +, F2 -, rhon_r +, lamda -, etha +, rhos_r -) and its reverse from the best rows of zj4,F16,shiptw,gz1,zj6,zh1,samp:zk2i9"
+          },
+          {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/loop2/Zr\\box_r42.json",
+            "round": 42,
+            "n_rows": 1,
+            "sobol_seed": 1042,
+            "shells": [
+              1.0
+            ],
+            "ratio": null,
+            "n_probes": 72,
+            "note": "2026-10-08 guard_lp.py LP points (all guards / without lattice_x wall / without twin margin / no guards) from lane bests; what-if rows (lattice_x may pass 2 %): search-time only"
+          }
+        ],
+        "sampler": "scipy qmc.Sobol scrambled, seed = box_r*.json seed (1000+round), n rows default 768 (mkbox.py)",
+        "lane_stage": "SLP sampling loop (slp.py): per iteration one batch of nproc rows around the centre; no Adam",
+        "adam": "none in loop2"
+      },
+      "chain_status": "02_Campaigns/runs (A100, config dated 2026-07-28, legacy targets, +-10 % published-centre box, seed 0, Adam 50) is an EARLIER, SUPERSEDED campaign: it is not the search described by SI Table S81 and not the first stage of the shipped chain. Its config.json survives only as the box template (src_config, fractional widths x2) of the 2026-09-18 fault-fit runs. The franken_v3 boxes are unions over prior boxes of the pair and list no plain first-stage runs directory among their sources."
+    },
+    "legacy_first_stage_adam": {
+      "status": "verified",
+      "value": {
+        "adam_steps": 50,
+        "adam_lr": 0.02,
+        "best_K_polished": 256,
+        "clamp": "params clamped to the box after every step + out-of-box penalty (DRIVER_SPEC.md)",
+        "loss": "sum_props ((pred-target)/(sigma_rel*|target|))^2 + phase-margin hinge + GSFE sigma-band hinge (DRIVER_SPEC.md)",
+        "sigmas": {
+          "bulk": {
+            "a0": 0.005,
+            "E_coh": 0.01,
+            "C11": 0.02,
+            "C12": 0.02,
+            "C44": 0.02,
+            "bulk_modulus": 0.03
+          },
+          "surface": 0.2,
+          "vfe": 0.15,
+          "mo_c44_special": false
+        }
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/02_Campaigns/runs/runs/hcp/Zhou/Zr/config.json",
+      "chain_status": "02_Campaigns/runs (A100, config dated 2026-07-28, legacy targets, +-10 % published-centre box, seed 0, Adam 50) is an EARLIER, SUPERSEDED campaign: it is not the search described by SI Table S81 and not the first stage of the shipped chain. Its config.json survives only as the box template (src_config, fractional widths x2) of the 2026-09-18 fault-fit runs. The franken_v3 boxes are unions over prior boxes of the pair and list no plain first-stage runs directory among their sources."
+    }
+  },
+  "github_release": {
+    "path": "potentials/cdhm_ZJW_Zr.eam.alloy",
+    "md5": "23eb7e40a41888a0a68a40801f3823ad",
+    "sha256": "805b079475dfa9a8b7ee3bf01535bc5940d34abf648b488fba7419a6c9aef435",
+    "body_sha256": "cfcf06a4804aaccb39d2322faf60bcc368c2d06487220060f7b9c991de0f7769",
+    "source_md5": "74e3dd80756f96c078926fc19152df0c",
+    "parameters_path": "parameters/cdhm_ZJW_Zr.params.json"
+  }
+}

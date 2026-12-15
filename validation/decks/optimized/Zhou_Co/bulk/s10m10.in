@@ -1,0 +1,45 @@
+# S10m10 (first-order prism) hcp surface -- rigid single-point AND atoms-relaxed.
+# In LAMMPS' orthogonal hcp cell the y-face (normal along the a*sqrt(3) axis,
+# i.e. [01-10]) is the first-order prism (10-10) plane, so vacuum goes along y.
+# The prism termination is a puckered double sheet; cutting at an integer cell
+# boundary gives the symmetric termination. Ideal c/a matches the emulator.
+# Required -var: a0, ecoh   (pot hard-coded POT.eam.alloy, element Co)
+clear
+units metal
+dimension 3
+boundary p p p
+atom_style atomic
+variable Lat  equal ${a0}
+variable emin equal ${ecoh}
+variable nx   equal 6
+variable nyf  equal 8       # filled cells along [01-10] (slab thickness)
+variable ny   equal 13      # total -> vacuum = (13-8) cells along y
+variable nz   equal 6
+# ysh shifts the cleave plane within the cell (units: cells). The (10-10) plane is
+# a puckered double sheet; the low-energy termination cleaves the WIDE gap, so the
+# runner scans ysh and keeps the minimum-energy result.
+variable ylo  equal ${ysh}
+variable yhi  equal ${ysh}+${nyf}
+lattice hcp ${Lat}
+region whole block 0 ${nx} 0 ${ny} 0 ${nz} units lattice
+create_box 1 whole
+region fill block 0 ${nx} ${ylo} ${yhi} 0 ${nz} units lattice
+create_atoms 1 region fill
+pair_style eam/alloy
+pair_coeff * * POT.eam.alloy Co
+neighbor 2.0 bin
+neigh_modify delay 10 check yes
+compute eng all pe/atom
+compute eatoms all reduce sum c_eng
+thermo 50
+thermo_style custom step pe lx ly lz c_eatoms
+# ---- rigid single-point (compare to emulator UNRELAXED) ----
+run 0
+variable area equal "lx*lz"
+variable Sun equal "(c_eatoms - v_emin*count(all))/(2.0*v_area)*16021.7733"
+print "S_UNREL = ${Sun}" file S10m10.dat
+# ---- atoms relaxed, in-plane box fixed at bulk ----
+min_style cg
+minimize 1e-25 1e-25 20000 200000
+variable Sre equal "(c_eatoms - v_emin*count(all))/(2.0*v_area)*16021.7733"
+print "S_RELAX = ${Sre}" append S10m10.dat

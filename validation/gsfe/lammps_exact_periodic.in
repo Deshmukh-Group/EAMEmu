@@ -1,0 +1,57 @@
+# One canonical GSFE point in an explicitly generated commensurate cell.
+# Required variables: data, pot, elem, frac, period, dxhat, dyhat.
+clear
+units metal
+dimension 3
+boundary p p p
+atom_style atomic
+read_data ${data}
+
+pair_style eam/alloy
+pair_coeff * * ${pot} ${elem}
+neighbor 2.0 bin
+neigh_modify delay 0 every 1 check yes
+thermo 100
+thermo_style custom step pe lx ly lz press pxx pyy pzz
+
+fix normal all setforce 0.0 0.0 NULL
+min_style cg
+min_modify dmax 0.05 line quadratic
+run 0
+variable Eref_now equal pe
+variable E0 equal ${Eref_now}
+variable area_now equal lx*ly
+variable area equal ${area_now}
+variable nat_now equal count(all)
+variable nat equal ${nat_now}
+
+# The data builder places both z=0 and z=Lz/2 midway between atomic planes.
+variable zmid equal zlo+0.5*(zhi-zlo)
+region upper_region block INF INF INF INF ${zmid} INF units box
+group upper region upper_region
+variable nup_now equal count(upper)
+variable nup equal ${nup_now}
+variable shift equal ${frac}*${period}
+variable dx equal ${dxhat}*v_shift
+variable dy equal ${dyhat}*v_shift
+displace_atoms upper move ${dx} ${dy} 0.0 units box
+
+run 0
+variable Erigid_now equal pe
+variable Erigid equal ${Erigid_now}
+variable gamma_rigid equal (v_Erigid-v_E0)/(2.0*v_area)*16021.76634
+
+# etol=0 prevents the energy-change criterion from terminating while residual
+# normal forces are still above the explicit ftol.
+minimize 0.0 1.0e-10 20000 200000
+variable Erelaxed_now equal pe
+variable Erelaxed equal ${Erelaxed_now}
+variable gamma_relaxed equal (v_Erelaxed-v_E0)/(2.0*v_area)*16021.76634
+compute force_components all property/atom fx fy fz
+variable abs_fz atom abs(c_force_components[3])
+compute max_abs_fz all reduce max v_abs_fz
+run 0
+variable force_residual_now equal c_max_abs_fz
+variable force_residual equal ${force_residual_now}
+
+print "GSFE frac=${frac} period=${period} shift=${shift} nat=${nat} nup=${nup} area=${area} E0=${E0} Erigid=${Erigid} Erelaxed=${Erelaxed} gamma_rigid=${gamma_rigid} gamma_relaxed=${gamma_relaxed} force_residual=${force_residual}"

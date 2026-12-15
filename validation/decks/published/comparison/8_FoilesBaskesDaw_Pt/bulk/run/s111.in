@@ -1,0 +1,37 @@
+# S111 surface -- rigid single-point AND atoms-relaxed
+# Required -var: a0, ecoh
+clear
+units metal
+dimension 3
+boundary p p p
+atom_style atomic
+variable Lat equal ${a0}
+variable emin equal ${ecoh}
+variable xdim equal ${Lat}*sqrt(6)*6
+variable ydim equal ${Lat}*sqrt(2)*6
+variable zdim equal ${Lat}*sqrt(3)*16
+variable zcut equal ${Lat}*sqrt(3)*12
+lattice fcc ${Lat}
+region 1 block -.001 ${xdim} -.001 ${ydim} -.001 ${zcut} units box
+region whole block 0 ${xdim} 0 ${ydim} 0 ${zdim} units box
+create_box 1 whole
+lattice fcc ${Lat} orient x 1 1 -2 orient y -1 1 0 orient z 1 1 1
+create_atoms 1 region 1
+pair_style eam/alloy
+pair_coeff * * POT.eam.alloy Pt
+neighbor 2.0 bin
+neigh_modify delay 10 check yes
+compute eng all pe/atom
+compute eatoms all reduce sum c_eng
+thermo 50
+thermo_style custom step pe lx ly lz c_eatoms
+# ---- rigid single-point (compare to emulator UNRELAXED) ----
+run 0
+variable area equal "lx*ly"
+variable Sun equal "(c_eatoms - v_emin*count(all))/(2.0*v_area)*16021.7733"
+print "S_UNREL = ${Sun}" file S111.dat
+# ---- atoms relaxed, in-plane lattice fixed at bulk ----
+min_style cg
+minimize 1e-25 1e-25 20000 200000
+variable Sre equal "(c_eatoms - v_emin*count(all))/(2.0*v_area)*16021.7733"
+print "S_RELAX = ${Sre}" append S111.dat

@@ -1,0 +1,13 @@
+potential,family,metal,structure,property,unit,in_stop_rule,tol_pct,target,emulator,lammps,iprpy,emulator_err_pct,lammps_err_pct,iprpy_err_pct,emulator_vs_lammps_pct,emulator_vs_iprpy_pct,iprpy_vs_lammps_pct,fidelity_share_of_tol
+Zhou_Co,Zhou,Co,hcp,a0,Å,yes,1.0,2.49833,2.4764,2.4764,2.4764,-0.878,-0.878,-0.878,-0.0,-0.0,0.0,0.0
+Zhou_Co,Zhou,Co,hcp,c_over_a,-,no (round-13 rule),5.0,1.62316,1.63318,1.63318,1.63318,0.617,0.617,0.617,0.0,0.0,0.0,0.0
+Zhou_Co,Zhou,Co,hcp,E_coh,eV/atom,yes,3.0,-4.39,-4.50561,-4.50561,-4.50561,-2.633,-2.633,-2.633,0.0,0.0,-0.0,0.0
+Zhou_Co,Zhou,Co,hcp,C11,GPa,yes,5.0,306.0,305.3808,305.37784,305.37783,-0.202,-0.203,-0.203,0.001,0.001,-0.0,0.0002
+Zhou_Co,Zhou,Co,hcp,C12,GPa,yes,5.0,165.0,160.28586,160.28448,160.28445,-2.857,-2.858,-2.858,0.001,0.001,-0.0,0.0002
+Zhou_Co,Zhou,Co,hcp,C13,GPa,no (round-13 rule),5.0,102.0,100.6398,100.63873,100.63876,-1.334,-1.335,-1.335,0.001,0.001,0.0,0.0002
+Zhou_Co,Zhou,Co,hcp,C33,GPa,no (round-13 rule),5.0,357.0,372.04012,372.0384,372.0385,4.213,4.212,4.212,0.0,0.0,0.0,0.0001
+Zhou_Co,Zhou,Co,hcp,C44,GPa,yes,5.0,75.0,71.70826,71.71009,71.71012,-4.389,-4.387,-4.387,-0.003,-0.003,0.0,0.0005
+Zhou_Co,Zhou,Co,hcp,S0001,J/m²,yes,10.0,2.27296,2.2224,2.2224,2.2224,-2.224,-2.224,-2.224,-0.0,-0.0,0.0,0.0
+Zhou_Co,Zhou,Co,hcp,S10m10,J/m²,yes,10.0,2.43382,2.43109,2.43086,2.43076,-0.112,-0.122,-0.126,0.01,0.014,-0.004,0.001
+Zhou_Co,Zhou,Co,hcp,VFE,eV,yes,10.0,1.93,2.0147,2.01493,2.01621,4.389,4.4,4.467,-0.011,-0.075,0.064,0.0012
+Zhou_Co,Zhou,Co,hcp,SFE,mJ/m²,yes,10.0,27.0,28.17897,28.17889,28.17888,4.367,4.366,4.366,0.0,0.0,-0.0,0.0

@@ -1,0 +1,46 @@
+# Mass density: 0 K relaxed cell + 300 K NPT average (LAMMPS-of-the-same-potential)
+# Required -var: pot, elem, lat, a0, mass, cpl, ofile
+#   cpl = "iso"  (cubic)  or  "aniso" (hcp)  -- coupling for box/relax + npt
+clear
+units metal
+dimension 3
+boundary p p p
+atom_style atomic
+box tilt large
+
+lattice ${lat} ${a0}
+region box block 0 6 0 6 0 6 units lattice
+create_box 1 box
+create_atoms 1 box
+mass 1 ${mass}
+
+pair_style eam/alloy
+pair_coeff * * ${pot} ${elem}
+neighbor 1.0 bin
+neigh_modify delay 0 every 1 check yes
+
+# ---- 0 K relaxed density (zero-pressure cell) ----
+min_style cg
+min_modify dmax 0.02 line quadratic
+fix rlx all box/relax ${cpl} 0.0 vmax 0.001
+minimize 1e-14 1e-14 20000 200000
+unfix rlx
+variable natoms equal count(all)
+variable vol0   equal vol
+variable dens0  equal density
+print "DENSITY_0K elem=${elem} dens=${dens0} natoms=${natoms} vol=${vol0}" append ${ofile} screen yes
+
+# ---- 300 K NPT equilibrium density ----
+reset_timestep 0
+velocity all create 300.0 90514 mom yes rot yes dist gaussian
+fix integ all npt temp 300.0 300.0 0.1 ${cpl} 0.0 0.0 1.0
+timestep 0.001
+thermo 2000
+thermo_style custom step temp pe press vol density
+run 20000
+# ---- production average over 10 ps ----
+variable dinst equal density
+fix davg all ave/time 100 100 10000 v_dinst
+run 10000
+variable dens300 equal f_davg
+print "DENSITY_300K elem=${elem} temp=300 dens=${dens300}" append ${ofile} screen yes

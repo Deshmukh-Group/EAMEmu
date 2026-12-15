@@ -1,0 +1,39 @@
+# Bulk relax -> a0, E_coh, V0  (LAMMPS-of-the-same-potential)
+# Required -var: ainit, pot, elem, lat, ofile
+clear
+units metal
+dimension 3
+boundary p p p
+atom_style atomic
+box tilt large
+
+variable a0 equal ${ainit}
+lattice ${lat} ${a0}
+region box prism 0 4 0 4 0 4 0 0 0
+create_box 1 box
+create_atoms 1 box
+
+pair_style eam/alloy
+pair_coeff * * ${pot} ${elem}
+neighbor 1.0 bin
+neigh_modify delay 0 every 1 check yes
+
+thermo 20
+thermo_style custom step pe lx ly lz xy xz yz press pxx pyy pzz vol
+
+min_style cg
+min_modify dmax 0.02 line quadratic
+fix rlx all box/relax iso 0.0 vmax 0.001
+minimize 1e-14 1e-14 20000 200000
+unfix rlx
+minimize 1e-14 1e-14 20000 200000
+
+variable natoms equal count(all)
+variable e0     equal pe
+variable vol0   equal vol
+variable a0rel  equal lx/4.0
+variable ecoh   equal v_e0/v_natoms
+
+write_restart restart.equil
+
+print "EQUIL elem=${elem} a0=${a0rel} ecoh=${ecoh} vol0=${vol0} natoms=${natoms} e0=${e0} press=$(press)" append ${ofile} screen yes

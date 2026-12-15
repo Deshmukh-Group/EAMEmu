@@ -1,0 +1,41 @@
+[zhou_split_lamda] 15th parameter lamda_rho (density-tail lamda); methods rewritten: total_energy(1), _energy_at_strain(2), _energy_at_strain_vectors(1), energy_of_neighbors(1), _pair_terms(1), surface_energies(1), surface_energies_slab(1), surface_energies_slab_relaxed(2), surface_energies_slab_newton(1)
+[hcp_cij] C13, C33 scored for hcp (sigma 0.02); full hcp Born gate on
+[hcp_vfe_relax] Zhou hcp relaxed VFE: row-independent L-BFGS, supercell L per row (grouped); cubic/reduced path unchanged
+[zfs_free_splice] s1, s2 searched for ('Cr',); derived now ('rho_n', 'rho_m', 'f1', 'fn0', 'fn1', 'fn2', 'fn3', 'fe0', 'fe1', 'fe2', 'Xdens')
+[zhou_freeform] +beta_rho,rhos_r,rhon_r,rho0_r,q3; methods rewritten: total_energy(1), _energy_at_strain(2), _energy_at_strain_vectors(1), energy_of_neighbors(1), _pair_terms(1), surface_energies(1), surface_energies_slab(1), surface_energies_slab_relaxed(2), surface_energies_slab_newton(1)
+[hcp_a0_fix] Zhou equilibrium_lattice: guarded Newton (downhill step where d2E <= 0, 5 % clip, 40 steps, final IFT step only where convex)
+[zfs_ext] Xdens free; derived now ('rho_n', 'rho_m', 'f1', 'fn0', 'fn1', 'fn2', 'fn3', 'fe0', 'fe1', 'fe2')
+[zfs_ext] ZFS surfaces: iterated Newton n_newton 30, n_relax 4, n_layers 14
+Zhou_Fe AD done 58.1 s
+own-FD compared 112 n>0.05 0 max 3e-05
+  ownFD S100   fe         AD -0.320207 FD -0.320178 scaled 0.00003
+  ownFD S100   rhoe       AD +0.320207 FD +0.320179 scaled 0.00003
+  ownFD S110   fe         AD -0.090300 FD -0.090273 scaled 0.00003
+  ownFD S110   etha       AD -0.305233 FD -0.305260 scaled 0.00003
+  ownFD S110   rhoe       AD +0.090300 FD +0.090274 scaled 0.00003
+  ownFD S100   lamda      AD -0.047048 FD -0.047071 scaled 0.00002
+  defect FD chunk 1 / 7
+  defect FD chunk 2 / 7
+  defect FD chunk 3 / 7
+  defect FD chunk 4 / 7
+  defect FD chunk 5 / 7
+  defect FD chunk 6 / 7
+  defect FD chunk 7 / 7
+defect-FD compared 28 max 1e-05
+  defFD SFE    lamda      AD -2.323532 FD -2.323519 scaled 0.00001
+  defFD VFE    fe         AD -0.551354 FD -0.551351 scaled 0.00000
+  defFD VFE    lamda      AD +0.623657 FD +0.623654 scaled 0.00000
+  defFD SFE    rhoe       AD +0.215221 FD +0.215222 scaled 0.00000
+  defFD VFE    alpha      AD -0.048515 FD -0.048516 scaled 0.00000
+  defFD SFE    alpha      AD +0.347490 FD +0.347490 scaled 0.00000
+n compared 140 n scaled_diff>0.05 0
+  S100   fe         AD -0.32021 FD -0.32018 scaled 0.0000
+  S100   rhoe       AD +0.32021 FD +0.32018 scaled 0.0000
+  S110   fe         AD -0.09030 FD -0.09027 scaled 0.0000
+  S110   etha       AD -0.30523 FD -0.30526 scaled 0.0000
+  S110   rhoe       AD +0.09030 FD +0.09027 scaled 0.0000
+  S100   lamda      AD -0.04705 FD -0.04707 scaled 0.0000
+  S110   beta       AD -0.97597 FD -0.97599 scaled 0.0000
+  S100   beta       AD -0.83250 FD -0.83252 scaled 0.0000
+DONE Zhou_Fe
+EXIT 0

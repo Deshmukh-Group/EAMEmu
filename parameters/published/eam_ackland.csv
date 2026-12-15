@@ -1,0 +1,2 @@
+element,paper_id,doi,crystal_structure,eam_fs_file,element_index,rep_a0,rep_E_coh,rep_C11,rep_C12,rep_C44,rep_B,rep_mass_amu,notes
+Mo,AcklandThetford1987,10.1080/01418618708204464,bcc,Ackland_Thetford_1987_Mo.eam.fs,0,3.1500,-6.810,463.0,158.0,109.0,259.667,95.950,"Ackland-Thetford 1987 (Phil. Mag. A 56, 15) Mo. NIST IPR LAMMPS .eam.fs by Izzy Rodger (2025) confirmed to tabulate the paper equations. Only Mo file is available; V/Nb/Ta/W use the same form but separate NIST entries were not downloaded."

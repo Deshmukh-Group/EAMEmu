@@ -1,0 +1,59 @@
+# Uniaxial tension, Zhou_Mg hcp, loading [0001] along x, a = 3.116376116769 c = 5.070432153062 (own 0 K)
+units metal
+dimension 3
+boundary p p p
+atom_style atomic
+lattice custom 1.0 a1 5.070432153062 0 0 a2 0 3.116376116769 0 a3 0 0 5.397721769738 basis 0.0000000000000000 0.0000000000000000 0.0000000000000000 basis 0.0000000000000000 0.5000000000000000 0.5000000000000000 basis 0.5000000000000000 0.5000000000000000 0.8333333333333334 basis 0.5000000000000000 0.0000000000000000 0.3333333333333333
+region box block 0 12 0 20 0 11
+create_box 1 box
+create_atoms 1 box
+mass 1 24.305
+print "BUILT $(atoms:%.0f) $(lx:%.9f) $(ly:%.9f) $(lz:%.9f)"
+
+pair_style eam/alloy
+pair_coeff * * ${pot} Mg
+
+compute csym all centro/atom 12
+compute eng all pe/atom
+
+min_style cg
+minimize 1e-10 1e-8 10000 100000
+
+neighbor 2.0 bin
+neigh_modify delay 1 check yes
+
+reset_timestep 0
+timestep 0.002
+velocity all create 300.0 4928459 rot yes dist gaussian
+fix 1 all npt temp 300 300 0.1 aniso 1 1 1
+thermo 1000
+thermo_style custom step temp pe ke etotal lx ly lz pxx pyy pzz
+thermo_modify flush yes
+run 10000            # 20 ps
+unfix 1
+
+variable tmp equal "lx"
+variable L0 equal ${tmp}
+print "Initial Length, L0: ${L0}"
+
+reset_timestep 0
+fix 1 all npt temp 300 300 1 y 1 1 1 z 1 1 1
+variable srate equal 1.0e9
+variable srate1 equal "v_srate / 1.0e12"      # 1e-3 /ps
+fix 2 all deform 1 x erate ${srate1} units box remap x
+
+variable strain equal "(lx - v_L0)/v_L0"
+variable p1 equal "v_strain"
+variable p2 equal "-pxx/10000"
+variable p3 equal "-pyy/10000"
+variable p4 equal "-pzz/10000"
+fix def1 all print 100 "${p1} ${p2} ${p3} ${p4}" file Zhou_Mg_0001.def1.txt screen no
+
+dump 3 all custom 2000 dump.strain.lammpstrj id type x y z c_eng c_csym fx fy fz
+
+thermo 1000
+thermo_style custom step v_strain temp v_p2 v_p3 v_p4 ke pe press
+thermo_modify flush yes
+
+run 150000           # 300 ps -> 30% engineering strain
+print "All done"

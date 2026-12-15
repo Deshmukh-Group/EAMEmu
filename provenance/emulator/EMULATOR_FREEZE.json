@@ -1,0 +1,31 @@
+{
+  "frozen_at": "2026-09-16T15:51:46-04:00",
+  "label": "franken_v3 emulator plus shared phase/ANNNI/tension diagnostics for the phase-correction campaign",
+  "note": "These are the files campaign/driver.py imports (eam_common + the per-family PE calculators). eam_common was intentionally extended on 2026-09-16 with the shared relaxed BCC/FCC/HCP property, canonical phase differences, ideal-HCP ANNNI estimate, and directional Young's moduli; the family potential algebra remains unchanged. Re-frozen so sampling, optimization, validation and selection use one property implementation.",
+  "files": {
+    "eam_common.py": {
+      "md5": "c626867c50d4cebbd3a90b8db03b8efd",
+      "sha256": "6ee3807878c69e72feb56f5ec341bdc715341273bb7ce283202b4f3eb95191f0",
+      "bytes": 84959,
+      "mtime": "2026-09-16T15:43:58-04:00"
+    },
+    "eam_emulator_Zhou.py": {
+      "md5": "97e81c4256298ce373174d7e8392d404",
+      "sha256": "b4545ed2c663fe9ca39940a531ea69b4d7e69c930ddd05d1427c3325977e5b2f",
+      "bytes": 105168,
+      "mtime": "2026-08-24T15:28:53"
+    },
+    "eam_emulator_ZhouFosterSills.py": {
+      "md5": "0e1be84df21dd1272fc1ab37094ef98e",
+      "sha256": "c4e3d5a82ed1e8dfbd4d480716d17a9ce0b067e4584a79f8e98d808f44c6c918",
+      "bytes": 30552,
+      "mtime": "2026-07-28T11:38:01"
+    },
+    "eam_emulator_DawBaskes.py": {
+      "md5": "738ac817c9cbd9b9448d1c02adf03f45",
+      "sha256": "67df68485e911160fe6fee8261e15f6a888aeff6aa903d17d43e812b716e0cf7",
+      "bytes": 23892,
+      "mtime": "2026-07-28T11:37:57"
+    }
+  }
+}

@@ -1,0 +1,1250 @@
+{
+  "set": "Zhou_Pd",
+  "family": "Zhou",
+  "metal": "Pd",
+  "structure": "fcc",
+  "n_inputs": 14,
+  "variant": "Pd_latx",
+  "generated": "2026-11-17",
+  "data_root": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family",
+  "fields": {
+    "shipped_setfl": {
+      "status": "verified",
+      "value": {
+        "path": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/final_potentials_20260927/potentials/Zhou_Pd.eam.alloy",
+        "md5_recomputed": "719c740f86f683bae8c50389873349c3",
+        "md5_in_params_json": "719c740f86f683bae8c50389873349c3",
+        "match": true,
+        "lammps_worst_over_tol_in_params_json": 0.2611531487031601
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/final_potentials_20260927/parameters/Zhou_Pd.params.json"
+    },
+    "parameter_vector": {
+      "status": "verified",
+      "value": {
+        "order": [
+          "rhoe",
+          "alpha",
+          "beta",
+          "A",
+          "B",
+          "lamda",
+          "kappa",
+          "Fn3",
+          "F2",
+          "Fe",
+          "etha",
+          "rhom",
+          "lattice_x",
+          "fe"
+        ],
+        "values": {
+          "rhoe": 22.821842164212775,
+          "alpha": 5.945626401001721,
+          "beta": 4.091730765838696,
+          "A": 0.8418563449819617,
+          "B": 0.9387812827271386,
+          "lamda": 0.8903509683668936,
+          "kappa": 0.6489174142788773,
+          "Fn3": -7.474522505602702,
+          "F2": 3.1568488458304085,
+          "Fe": -2.50293186390592,
+          "etha": 1.8187296066517322,
+          "rhom": 0.45973642672978815,
+          "lattice_x": 3.8710678551913986,
+          "fe": 1.5336714744672824
+        }
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/final_potentials_20260927/parameters/Zhou_Pd.params.json keys parameters, param_order"
+    },
+    "best_of_trails_comparison": {
+      "status": "verified",
+      "value": {
+        "best_of_trails_file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/Best_of_Trails/potentials/Zhou_Pd.eam.alloy",
+        "best_of_trails_md5": "719c740f86f683bae8c50389873349c3",
+        "best_of_trails_variant": "Pd_latx",
+        "shipped_md5": "719c740f86f683bae8c50389873349c3",
+        "same_file": true,
+        "best_of_trails_pick_row": {
+          "potential": "Zhou_Pd",
+          "structure": "fcc",
+          "trail": "4",
+          "shipped_in": "T2+T3+T4+T5",
+          "md5": "719c740f",
+          "worst_over_tol": "0.2659663018449887"
+        },
+        "source_trail": "Trail4/validation_fcc_bcc/runs/Zhou_Pd"
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/Best_of_Trails/README.md; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/Best_of_Trails/potentials"
+    },
+    "first_stage_box": {
+      "status": "verified",
+      "value": {
+        "stage": "franken_v3 round 1 (the search of SI Table S81)",
+        "box_file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_Zhou_Pd.json",
+        "bounds": {
+          "rhoe": [
+            7.7925885,
+            32.002869000000004
+          ],
+          "alpha": [
+            4.3486985,
+            13.099375
+          ],
+          "beta": [
+            2.319306,
+            6.957918
+          ],
+          "A": [
+            0.2033815,
+            0.726585
+          ],
+          "B": [
+            0.29944,
+            1.099035
+          ],
+          "lamda": [
+            0.18932425000000003,
+            1.1321984999999999
+          ],
+          "kappa": [
+            0.12358725,
+            0.5958945
+          ],
+          "Fn3": [
+            -0.3475215,
+            -0.05792075
+          ],
+          "F2": [
+            0.3704355,
+            2.222613
+          ],
+          "Fe": [
+            -3.5291295,
+            -1.0743817500000001
+          ],
+          "etha": [
+            0.565,
+            1.6949999999999998
+          ],
+          "rhom": [
+            0.3,
+            0.85
+          ],
+          "lattice_x": [
+            3.8723237999999998,
+            3.8800761999999995
+          ],
+          "fe": [
+            0.7977085,
+            2.7929375
+          ]
+        },
+        "later_round_boxes": {},
+        "warm_start": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/seed_Zhou_Pd.npz",
+        "rule": "per-parameter union of every earlier box of the pair; lattice_x pinned to a0 +-0.1 %; rhom [0.30,0.85]; centre/seed = paper_quality winner",
+        "prior_box_sources": [
+          "runs_expanded_topk10k",
+          "runs_relaxed_seeded",
+          "runs_reopt_lxpin_b200",
+          "runs_reopt_lxpin_v2",
+          "runs_reselect10k_cauchy",
+          "runs_reselect10k_hi",
+          "runs_reweight_surf_vfe",
+          "runs_sweep_reweighted",
+          "runs_sweep_seed1",
+          "widen_test/runs_shift_all",
+          "widen_test/runs_widesearch"
+        ],
+        "superseded_legacy_box": "see legacy_first_stage_box"
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_Zhou_Pd.json"
+    },
+    "sobol": {
+      "status": "verified",
+      "value": {
+        "stage": "franken_v3",
+        "n_target_per_run": 10000000,
+        "per_run": [
+          {
+            "round": "r1",
+            "platform": "a30_falcon",
+            "run_tag": "Zhou_Pd",
+            "stream_seed_archive_meta": 44,
+            "batch_config": 256,
+            "batch_expected_from_submit_scripts": 256,
+            "n_evaluated": 1000000,
+            "polished": true
+          },
+          {
+            "round": "r1",
+            "platform": "l40s_falcon",
+            "run_tag": "Zhou_Pd",
+            "stream_seed_archive_meta": 33,
+            "batch_config": null,
+            "batch_expected_from_submit_scripts": 512,
+            "n_evaluated": 827392,
+            "polished": false
+          }
+        ],
+        "total_rows": 1827392
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/runs_franken_v3*/**/archive_meta.json, config.json; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/submit_franken_v3_*.sh",
+      "legacy": "see legacy_first_stage_sobol"
+    },
+    "adam": {
+      "status": "verified",
+      "value": {
+        "stage": "franken_v3",
+        "adam_steps": 200,
+        "adam_lr": 0.02,
+        "topk_polished": "5000 (H200/B200) / 2000 (L40S) / 1000 (A30)",
+        "warm_start": "seed_<fam>_<M>.npz inserted with --seed-params (paper_quality adopted winner)",
+        "adam_seeds": "no separate Adam seed: --seed STREAM seeds the Sobol sequence; Adam starts from the retained top-K rows"
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/run_task.sh; configs",
+      "legacy": "see legacy_first_stage_adam"
+    },
+    "box_updates": {
+      "status": "verified",
+      "value": {
+        "step1_first_stage_box": "see first_stage_box (franken_v3); legacy box: legacy_first_stage_box",
+        "step2_sharedpool_rounds_0_6": {
+          "rule": "pool.py: TEST box = hull of top-64 seeds widened by 25 % of range + 1 % of |centre|; pins rhom +-10 % of 0.5 from round 3 (pool.py docstring); seeds from every same-structure Zhou metal rescaled by exact scaling maps",
+          "run_seed_rule": "seed = 20260923 + ROUND per run_t4.sbatch (--seed $((20260923 + ROUND)), --seed-params-n 256)",
+          "round_6_box": {
+            "rhoe": [
+              16.989450374335686,
+              21.256499574335688
+            ],
+            "alpha": [
+              5.391532949796405,
+              7.131012349796405
+            ],
+            "beta": [
+              3.215633523864307,
+              4.143355923864307
+            ],
+            "A": [
+              0.9688661903027355,
+              1.1841697881477877
+            ],
+            "B": [
+              0.8370715670196444,
+              1.0230874708017876
+            ],
+            "lamda": [
+              0.9653280153166977,
+              1.1798453520537415
+            ],
+            "kappa": [
+              0.5759981520883536,
+              0.7039977414413211
+            ],
+            "Fn3": [
+              -6.754563326631394,
+              -5.5264609036075045
+            ],
+            "F2": [
+              2.9218859716536025,
+              3.5711939653544027
+            ],
+            "Fe": [
+              -3.0368277649500026,
+              -2.4846772622318207
+            ],
+            "etha": [
+              1.480210954259543,
+              1.8091467218727746
+            ],
+            "rhom": [
+              0.45,
+              0.5490476261387693
+            ],
+            "lattice_x": [
+              3.0795595031792287,
+              3.857630703179229
+            ],
+            "fe": [
+              1.6873488194813562,
+              2.0623152238105464
+            ]
+          },
+          "round_6_archive_meta": {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/round_6/Pd_pinned\\runs_597586\\fcc\\Zhou\\Pd\\archive_meta.json",
+            "seed": 20260938,
+            "n_samples_target": 5000000,
+            "n_written": 272896
+          },
+          "task_lines_found": [
+            "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923\\round_0\\tasks.txt: Pd pinned 4096 64 100",
+            "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923\\round_2\\tasks_b2.txt: Zhou Pd Pd_pinned 256 8 30 64",
+            "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923\\round_4\\tasks_cmb12.txt: Pd_pinned 1 30 0",
+            "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923\\round_4\\tasks_cmb16.txt: Pd_pinned 1 30 2",
+            "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923\\round_4\\tasks_cmb4.txt: Pd_pinned 2 20",
+            "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923\\round_4\\tasks_cmb8.txt: Pd_pinned 2 30 0",
+            "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923\\round_4\\tasks_mmC.txt: Pd_pinned 2 20",
+            "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923\\round_5\\tasks_b.txt: Pd_pinned 1 30 0"
+          ],
+          "round_6_centre_src": {
+            "centre_worst": 0.2340970178065245,
+            "centre_src": "round_4/Pd_pinned/minimax_597449_0/result.json",
+            "n_seeds": 2,
+            "n_minimax_rows": 5
+          }
+        },
+        "step3_round_15_box": {
+          "rule": "Round 15 (2026-09-26): guarded minimax from archive rows already inside the 1 % lattice-scale guard.",
+          "box": {
+            "rhoe": [
+              16.989450374335686,
+              21.256499574335688
+            ],
+            "alpha": [
+              5.391532949796405,
+              7.131012349796405
+            ],
+            "beta": [
+              3.215633523864307,
+              4.143355923864307
+            ],
+            "A": [
+              0.965089184521659,
+              1.1841697881477877
+            ],
+            "B": [
+              0.835879153556635,
+              1.0252805805285479
+            ],
+            "lamda": [
+              0.9616003961430213,
+              1.1798453520537415
+            ],
+            "kappa": [
+              0.5759981520883536,
+              0.7039977414413211
+            ],
+            "Fn3": [
+              -6.773220328884431,
+              -5.5264609036075045
+            ],
+            "F2": [
+              2.919249414938569,
+              3.5711939653544027
+            ],
+            "Fe": [
+              -3.0416452647499663,
+              -2.4846772622318207
+            ],
+            "etha": [
+              1.4765116734051977,
+              1.8091467218727746
+            ],
+            "rhom": [
+              0.45,
+              0.5490476261387693
+            ],
+            "lattice_x": [
+              3.8374379999999997,
+              3.92925956
+            ],
+            "fe": [
+              1.684251158712372,
+              2.0623152238105464
+            ]
+          },
+          "src": "round_6/Pd_pinned",
+          "latx_refs": [
+            3.890356,
+            3.8762
+          ],
+          "length_scale_bound": "lattice_x in [min(refs)*0.99, max(refs)*1.01]"
+        },
+        "step4_minimax_widening": {
+          "widened_bounds": [
+            {
+              "step": 1,
+              "param": "rhoe",
+              "side": "upper",
+              "old": 21.256499574335688,
+              "new": 22.32326187433569
+            },
+            {
+              "step": 1,
+              "param": "A",
+              "side": "lower",
+              "old": 0.965089184521659,
+              "new": 0.9103190336151269
+            },
+            {
+              "step": 1,
+              "param": "B",
+              "side": "upper",
+              "old": 1.0252805805285479,
+              "new": 1.0726309372715261
+            },
+            {
+              "step": 1,
+              "param": "lamda",
+              "side": "lower",
+              "old": 0.9616003961430213,
+              "new": 0.9070391571653412
+            },
+            {
+              "step": 1,
+              "param": "kappa",
+              "side": "upper",
+              "old": 0.7039977414413211,
+              "new": 0.735997638779563
+            },
+            {
+              "step": 1,
+              "param": "F2",
+              "side": "upper",
+              "old": 3.5711939653544027,
+              "new": 3.7341801029583612
+            },
+            {
+              "step": 1,
+              "param": "fe",
+              "side": "lower",
+              "old": 1.684251158712372,
+              "new": 1.5897351424378285
+            },
+            {
+              "step": 2,
+              "param": "rhoe",
+              "side": "upper",
+              "old": 22.32326187433569,
+              "new": 23.65671474933569
+            },
+            {
+              "step": 2,
+              "param": "beta",
+              "side": "upper",
+              "old": 4.143355923864307,
+              "new": 4.3752865238643075
+            },
+            {
+              "step": 2,
+              "param": "B",
+              "side": "upper",
+              "old": 1.0726309372715261,
+              "new": 1.131818883200249
+            },
+            {
+              "step": 2,
+              "param": "lamda",
+              "side": "lower",
+              "old": 0.9070391571653412,
+              "new": 0.8388376084432412
+            },
+            {
+              "step": 2,
+              "param": "Fn3",
+              "side": "lower",
+              "old": -6.773220328884431,
+              "new": -7.084910185203663
+            },
+            {
+              "step": 2,
+              "param": "F2",
+              "side": "lower",
+              "old": 2.919249414938569,
+              "new": 2.715516742933621
+            },
+            {
+              "step": 2,
+              "param": "Fe",
+              "side": "upper",
+              "old": -2.4846772622318207,
+              "new": -2.3454352616022844
+            },
+            {
+              "step": 2,
+              "param": "fe",
+              "side": "lower",
+              "old": 1.5897351424378285,
+              "new": 1.471590122094649
+            },
+            {
+              "step": 3,
+              "param": "A",
+              "side": "lower",
+              "old": 0.9103190336151269,
+              "new": 0.8418563449819617
+            },
+            {
+              "step": 3,
+              "param": "Fn3",
+              "side": "lower",
+              "old": -7.084910185203663,
+              "new": -7.474522505602702
+            },
+            {
+              "step": 3,
+              "param": "etha",
+              "side": "upper",
+              "old": 1.8091467218727746,
+              "new": 1.8923054839896687
+            }
+          ],
+          "final_box": {
+            "rhoe": [
+              16.989450374335686,
+              23.65671474933569
+            ],
+            "alpha": [
+              5.391532949796405,
+              7.131012349796405
+            ],
+            "beta": [
+              3.215633523864307,
+              4.3752865238643075
+            ],
+            "A": [
+              0.8418563449819617,
+              1.1841697881477877
+            ],
+            "B": [
+              0.835879153556635,
+              1.131818883200249
+            ],
+            "lamda": [
+              0.8388376084432412,
+              1.1798453520537415
+            ],
+            "kappa": [
+              0.5759981520883536,
+              0.735997638779563
+            ],
+            "Fn3": [
+              -7.474522505602702,
+              -5.5264609036075045
+            ],
+            "F2": [
+              2.715516742933621,
+              3.7341801029583612
+            ],
+            "Fe": [
+              -3.0416452647499663,
+              -2.3454352616022844
+            ],
+            "etha": [
+              1.4765116734051977,
+              1.8923054839896687
+            ],
+            "rhom": [
+              0.45,
+              0.5490476261387693
+            ],
+            "lattice_x": [
+              3.8374379999999997,
+              3.92925956
+            ],
+            "fe": [
+              1.471590122094649,
+              2.0623152238105464
+            ]
+          }
+        }
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/pool.py; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/round_15/Pd_latx/src_config/config.json; minimax result.json",
+      "gaps": [
+        "rounds 1-5 per-round Sobol/Adam settings are only in tasks_*.txt / run logs, not tabulated per set here"
+      ]
+    },
+    "refinement_start_vector": {
+      "status": "verified",
+      "value": {
+        "start_row_index_in_seed_elite": 6,
+        "start_vector": {
+          "rhoe": 19.51147019995856,
+          "alpha": 6.424775743796842,
+          "beta": 3.8420084840356035,
+          "A": 1.0916804914583498,
+          "B": 0.9987062488135624,
+          "lamda": 1.0041836518837193,
+          "kappa": 0.6260516660858255,
+          "Fn3": -5.9024785851473895,
+          "F2": 3.1187163759466445,
+          "Fe": -2.9880990195694395,
+          "etha": 1.5212345710743802,
+          "rhom": 0.45973642672978815,
+          "lattice_x": 3.8385333731608227,
+          "fe": 1.8231323091858245
+        },
+        "seed_row_worst_over_tol_before": 8.635748265520547,
+        "before_errs_pct": {
+          "a0": 8.64,
+          "E_coh": -7.89,
+          "C11": -6.81,
+          "C12": -3.76,
+          "C44": -1.02,
+          "S100": -13.38,
+          "S110": -8.7,
+          "S111": -9.27,
+          "VFE": 1.6,
+          "SFE": -11.66,
+          "LATX": -0.972
+        }
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/round_15/Pd_latx/seed_elite.npz row start_row (best.npz key start_row)",
+      "gaps": [
+        "seed archive file recorded in provenance is a /tmp path (missing); the 24 seed rows themselves are in seed_elite.npz"
+      ]
+    },
+    "second_stage": {
+      "status": "derived",
+      "value": {
+        "solver": "minimax_polish.py: SLSQP on the epigraph form min t s.t. |r_k|<=t, phase margin >=1 meV, box coordinates u in [0,1]; float64 autograd",
+        "objective": "minimax (max |err|/tol) -- default MINIMAX_OBJECTIVE=max, no property weights",
+        "tolerances": {
+          "a0": 0.01,
+          "E_coh": 0.03,
+          "C11": 0.05,
+          "C12": 0.05,
+          "C44": 0.05,
+          "VFE": 0.1,
+          "surfaces": 0.1,
+          "SFE": 0.1
+        },
+        "guards": {
+          "lattice_x": "within 1 % of published/experimental a0 (hard bound, LATX_TOL 0.01) + exponential LATX residual (tau 0.0025, mu 0.05)",
+          "phase_margin_min_meV": 1.0,
+          "joint_rows": "alpha>=beta, kappa<=lamda joint SLSQP rows"
+        },
+        "settings": {
+          "maxiter": 30,
+          "search_points": 5,
+          "EAM_SURF_NEWTON": "30,4,14",
+          "target_set": "franken_v3"
+        },
+        "stopping": {
+          "status": 0,
+          "message": "Optimization terminated successfully",
+          "nit": 42,
+          "nfev": 48,
+          "seconds": 3303.8,
+          "result_worst_over_tol": 0.24776019925408566
+        },
+        "job": "minimax_600455_4",
+        "slurm_job_id": "600455",
+        "queue": "t4_normal_q (run_t4/run_minimax.sbatch; 7 CPU lanes x 4 threads)"
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/minimax_polish.py; result.json",
+      "gaps": [
+        "objective/tolerances taken from minimax_polish.py defaults and run_minimax.sbatch (no MINIMAX_* env set there); the exact job script of jobs 6004xx is not archived, settings maxiter/search_points are verified from result.json"
+      ]
+    },
+    "objective_weights_caps_guards": {
+      "status": "verified",
+      "value": {
+        "objective": "minimax (max |err|/tol) -- default MINIMAX_OBJECTIVE=max, no property weights",
+        "weights": "none (all terms weight 1 in tolerance units)",
+        "caps": "none",
+        "guards": {
+          "lattice_x": "within 1 % of published/experimental a0 (hard bound, LATX_TOL 0.01) + exponential LATX residual (tau 0.0025, mu 0.05)",
+          "phase_margin_min_meV": 1.0,
+          "joint_rows": "alpha>=beta, kappa<=lamda joint SLSQP rows"
+        }
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/minimax_polish.py"
+    },
+    "selection_record": {
+      "status": "verified",
+      "value": {
+        "variant": "Pd_latx",
+        "variant_note": "lattice_x held within 1 % of experiment (round 15)",
+        "recommended": true,
+        "readme_sections": [],
+        "readme": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/final_potentials_20260927/README_best_set.md",
+        "chosen_candidate": "minimax_600455_4",
+        "start_row": 6,
+        "best_npz_params_equal_shipped": true,
+        "how_chosen": "best valid worst/tol among the 8 minimax jobs of round 15 (one per start row); README: lattice_x held within 1 % of experiment",
+        "all_jobs_worst": {
+          "minimax_600455_0": 0.2477602000131092,
+          "minimax_600455_1": 0.24776020253580605,
+          "minimax_600455_2": 0.24776020084222183,
+          "minimax_600455_3": 0.24776020085928213,
+          "minimax_600455_4": 0.24776019925408566,
+          "minimax_600455_5": 0.24776020001740706,
+          "minimax_600455_6": 0.38012291024150574,
+          "minimax_600455_7": 0.24776020161400786
+        },
+        "seed_archive_file_in_provenance": "/tmp/eamemu_run/archive_ref",
+        "seed_archive_exists": false,
+        "n_seeds": 24,
+        "seed_W_first_last": [
+          1.6107220603218948,
+          2.0424405266256893
+        ],
+        "seed_source_rule": "build_round15_latx.py: 24 lowest-scoring in-guard, phase-valid archive rows per metal from stage1g re-score (W = max(worst non-SFE/tol, |SFE_L8|/10 %))"
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/round_15/Pd_latx"
+    },
+    "target_set_and_tolerances": {
+      "status": "verified",
+      "value": {
+        "target_set_name": "franken_v3",
+        "target_set_files": [
+          "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/targets.py",
+          "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/targets_franken_v3.py"
+        ],
+        "stop_rule_tolerances_pct": {
+          "a0": 1,
+          "E_coh": 3,
+          "C11/C12/C44 (hcp also C13, C33)": 5,
+          "surfaces": 10,
+          "SFE": 10,
+          "VFE": "10 in minimax default, 5 for stop rule (MINIMAX_VFE_TOL)",
+          "lattice-scale guard": "1 (lattice_x / r0 vs published or experimental a0)"
+        },
+        "stop_rule_source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/final_potentials_20260927/README_best_set.md section Acceptance; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/minimax_polish.py TOL / SFE_TOL",
+        "first_stage_targets": {
+          "bulk": {
+            "a0": {
+              "value": 3.859,
+              "unit": "Ang",
+              "tier": "websearch",
+              "source": "background-agent pull; cf. Zhou/DawBaskes rep_a0=3.8903/3.89"
+            },
+            "E_coh": {
+              "value": -3.89,
+              "unit": "eV",
+              "tier": "websearch",
+              "source": "background-agent pull; cf. Zhou/DawBaskes rep_E_coh=-3.910/-3.91"
+            },
+            "C11": {
+              "value": 232.0,
+              "unit": "GPa",
+              "tier": "websearch",
+              "source": "Simmons & Wang 1971 reproduction (jakubmikula.com)"
+            },
+            "C12": {
+              "value": 176.0,
+              "unit": "GPa",
+              "tier": "websearch",
+              "source": "Simmons & Wang 1971 reproduction (jakubmikula.com)"
+            },
+            "C44": {
+              "value": 71.2,
+              "unit": "GPa",
+              "tier": "websearch",
+              "source": "Simmons & Wang 1971 reproduction (jakubmikula.com)"
+            },
+            "bulk_modulus": {
+              "value": 194.67,
+              "unit": "GPa",
+              "tier": "websearch",
+              "source": "DERIVED, not sourced: B=(C11+2*C12)/3 from C11=232.0 (Simmons & Wang 1971 reproduction (jakubmikula.com)) and C12=176.0"
+            }
+          },
+          "surfaces": {
+            "S100": {
+              "value": 1.525549,
+              "unit": "J/m^2",
+              "tier": "websearch",
+              "source": "Tran et al. 2016 Sci. Data 3:160080, raw Dryad dataset (self-extracted this session)"
+            },
+            "S110": {
+              "value": 1.573936,
+              "unit": "J/m^2",
+              "tier": "websearch",
+              "source": "Tran et al. 2016 Sci. Data 3:160080, raw Dryad dataset (self-extracted this session)"
+            },
+            "S111": {
+              "value": 1.338106,
+              "unit": "J/m^2",
+              "tier": "websearch",
+              "source": "Tran et al. 2016 Sci. Data 3:160080, raw Dryad dataset (self-extracted this session)"
+            }
+          },
+          "vfe": {
+            "value": 1.775,
+            "unit": "eV",
+            "tier": "websearch",
+            "relaxed": "unknown",
+            "source": "Korhonen, Puska & Nieminen, PRB 51, 9526 (1995), Table III",
+            "fitted_status": "true"
+          }
+        },
+        "first_stage_sigma_rel": {
+          "bulk": {
+            "a0": 0.005,
+            "E_coh": 0.01,
+            "C11": 0.02,
+            "C12": 0.02,
+            "C44": 0.02,
+            "bulk_modulus": 0.03
+          },
+          "surface": 0.2,
+          "vfe": 0.15,
+          "mo_c44_special": false
+        }
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/02_Campaigns/runs/runs/fcc/Zhou/Pd/config.json keys targets, sigmas; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/final_potentials_20260927 params.json target_set",
+      "gaps": [
+        "franken_v3 target VALUES that overrode the first-stage targets are in campaign/targets_franken_v3.py (read at runtime via EAM_TARGET_SET); not transcribed here"
+      ]
+    },
+    "lammps_validation_run": {
+      "status": "verified",
+      "value": {
+        "path": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/md_val/Pd_latx_r15m_600455",
+        "declared_in": "params.json key validation_run",
+        "params_equal_shipped": true,
+        "max_rel_diff_vs_shipped": 0.0,
+        "lammps_worst_over_tol": 0.2611531487031601,
+        "lammps_pass": true,
+        "n_terms": 10,
+        "n_measured": 10,
+        "phase_margin_lammps_eV": 0.023898950542000197,
+        "parts": [
+          "bulk",
+          "bulk.log",
+          "fault",
+          "md_result.json",
+          "phase",
+          "summary"
+        ],
+        "independent_rerun_valrep_final_1009": {
+          "rows_json_keys": [
+            "Zhou_Pd__ship",
+            "Zhou_Pd__pub"
+          ],
+          "run_dirs": [
+            "Zhou_Pd__pub",
+            "Zhou_Pd__ship"
+          ],
+          "path": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/valrep_final_1009"
+        },
+        "best_of_trails_validation_copy": {
+          "path": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/01_Final/Best_of_Trails/validation_runs/Zhou_Pd",
+          "source_trail_path": "Trail4/validation_fcc_bcc/runs/Zhou_Pd",
+          "trail_folder_available_on_Y": false
+        },
+        "setfl_vs_lammps_POT": {
+          "lammps_POT_path": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/md_val/Pd_latx_r15m_600455/bulk/POT.eam.alloy",
+          "lammps_POT_md5": "37f2dfd42977db9311b68e76c030dd27",
+          "shipped_md5": "719c740f86f683bae8c50389873349c3",
+          "byte_identical": false,
+          "body_identical_after_3_header_lines": true,
+          "same_line_count": true,
+          "max_rel_numeric_diff": 0.0
+        }
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/md_val/Pd_latx_r15m_600455/md_result.json"
+    },
+    "franken_v3_stage": {
+      "status": "verified",
+      "value": {
+        "box_r1_to_r5": {
+          "r1": {
+            "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_Zhou_Pd.json",
+            "md5": "5858405091e6150daaeb067a52227a51",
+            "bounds": {
+              "rhoe": [
+                7.7925885,
+                32.002869000000004
+              ],
+              "alpha": [
+                4.3486985,
+                13.099375
+              ],
+              "beta": [
+                2.319306,
+                6.957918
+              ],
+              "A": [
+                0.2033815,
+                0.726585
+              ],
+              "B": [
+                0.29944,
+                1.099035
+              ],
+              "lamda": [
+                0.18932425000000003,
+                1.1321984999999999
+              ],
+              "kappa": [
+                0.12358725,
+                0.5958945
+              ],
+              "Fn3": [
+                -0.3475215,
+                -0.05792075
+              ],
+              "F2": [
+                0.3704355,
+                2.222613
+              ],
+              "Fe": [
+                -3.5291295,
+                -1.0743817500000001
+              ],
+              "etha": [
+                0.565,
+                1.6949999999999998
+              ],
+              "rhom": [
+                0.3,
+                0.85
+              ],
+              "lattice_x": [
+                3.8723237999999998,
+                3.8800761999999995
+              ],
+              "fe": [
+                0.7977085,
+                2.7929375
+              ]
+            },
+            "n_params": 14,
+            "kinds_other_than_union": {
+              "rhom": "freed_physics_bound",
+              "lattice_x": "pinned_a0_razor"
+            },
+            "warm_start_npz": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/seed_Zhou_Pd.npz",
+            "warm_start_md5": "f9bd98b92f4ff5faedc2d0091df8a0ab",
+            "origin": "franken_v3: per-parameter UNION of every box ever run for this pair (see sources), lattice_x razor-pinned to the FRANKEN v3 a0, rhom freed [0.30,0.85], floors clipped; centre/seed = paper_quality adopted winner",
+            "n_prior_configs": 13,
+            "prior_box_sources": [
+              "runs_expanded_topk10k",
+              "runs_relaxed_seeded",
+              "runs_reopt_lxpin_b200",
+              "runs_reopt_lxpin_v2",
+              "runs_reselect10k_cauchy",
+              "runs_reselect10k_hi",
+              "runs_reweight_surf_vfe",
+              "runs_sweep_reweighted",
+              "runs_sweep_seed1",
+              "widen_test/runs_shift_all",
+              "widen_test/runs_widesearch"
+            ],
+            "latest_prior_box": "runs_reopt_lxpin_v2/Pd/fcc/Zhou/Pd/config.json",
+            "plain_first_stage_runs_dir_among_sources": false,
+            "seed_best": {
+              "rhoe": 16.871728548849834,
+              "alpha": 8.075123960300068,
+              "beta": 4.313446393670462,
+              "A": 0.34950896576670104,
+              "B": 0.740635542687829,
+              "lamda": 0.21861435702852203,
+              "kappa": 0.2833396835718351,
+              "Fn3": -0.2624755751294848,
+              "F2": 0.5939886151735594,
+              "Fe": -1.6218067688612923,
+              "etha": 1.3620311164123704,
+              "rhom": 0.5012616893360391,
+              "lattice_x": 3.8762,
+              "fe": 1.689755676895345
+            }
+          }
+        },
+        "rounds_run": [
+          "r1"
+        ],
+        "rounds_with_box": [
+          "r1"
+        ],
+        "runs": [
+          {
+            "round": "r1",
+            "platform": "a30_falcon",
+            "run_tag": "Zhou_Pd",
+            "dir": "campaign/runs_franken_v3/a30_falcon/Zhou_Pd/fcc/Zhou/Pd",
+            "stream_seed_archive_meta": 44,
+            "n_evaluated": 1000000,
+            "sobol_completed_all": true,
+            "polished": true,
+            "driver_seed_in_config": 44,
+            "batch_config": 256,
+            "topk_config": 1000,
+            "adam_steps": 200,
+            "adam_lr": 0.02,
+            "n_samples_target": 1000000,
+            "box_from": "campaign/franken_v3/box_Zhou_Pd.json",
+            "seed_params": "campaign/franken_v3/seed_Zhou_Pd.npz",
+            "n_params": 14,
+            "device": "NVIDIA A30",
+            "best_driver_loss": 0.48588738647914204,
+            "stopped_on_walltime": false,
+            "batch_expected_from_submit_scripts": 256,
+            "batch_status": "verified",
+            "s81_match": true
+          },
+          {
+            "round": "r1",
+            "platform": "l40s_falcon",
+            "run_tag": "Zhou_Pd",
+            "dir": "campaign/runs_franken_v3/l40s_falcon/Zhou_Pd/fcc/Zhou/Pd",
+            "stream_seed_archive_meta": 33,
+            "n_evaluated": 827392,
+            "sobol_completed_all": false,
+            "polished": false,
+            "batch_expected_from_submit_scripts": 512,
+            "batch_status": "derived",
+            "s81_match": true
+          }
+        ],
+        "total_rows_evaluated_all_archives": 1827392,
+        "sobol_common": {
+          "driver": "campaign/driver.py --archive --seed-params seed_<fam>_<M>.npz --seed STREAM",
+          "n_samples_target_default": 10000000,
+          "sobol_seconds": 28800,
+          "reserve_seconds": 54000,
+          "adam_steps": 200,
+          "adam_lr": 0.02,
+          "topk_by_platform": "5000 H200/B200, 2000 L40S, 1000 A30 (r2-r4 on B200: 5000; r5 on L40S: 2000)",
+          "EAM_TARGET_SET": "franken_v3",
+          "EAM_SURF_NEWTON": "30,4,14",
+          "sigma_a0": 0.002,
+          "walltime_note": "runs with a meta.json stopped on walltime before the target (n_evaluated < target); killed runs have archives only"
+        },
+        "best_row": {
+          "emulator_best_round1_COMBINED_BEST": {
+            "source": "a30_falcon/Zhou_Pd",
+            "kind": "polished",
+            "total": 6.038913742392447,
+            "loss": 0.48588738647914204,
+            "err_pct": {
+              "a0": -0.0011880636886487537,
+              "E_coh": 0.0011359683631112147,
+              "C11": -0.016058873756899916,
+              "C12": 0.0029391374276942404,
+              "C44": 0.003616698571051486,
+              "bulk_modulus": -0.0029408963899534265,
+              "S100": -2.931049946414727,
+              "S110": 0.8308462596054873,
+              "S111": 1.6496390644351933,
+              "VFE": 0.6024397301296336
+            }
+          },
+          "lammps_top100_best_round1": {
+            "family": "Zhou",
+            "metal": "Pd",
+            "n_ok": "100",
+            "n_rows": "100",
+            "structure": "fcc",
+            "win_fid_max_pct": "0.212",
+            "win_idx": "1",
+            "win_lmp_sum_abs_pct": "6.355",
+            "win_status": "ok",
+            "win_err_C11": "-0.627",
+            "win_err_C12": "-0.093",
+            "win_err_C44": "0.214",
+            "win_err_E_coh": "0.008",
+            "win_err_S100": "-2.859",
+            "win_err_S110": "0.927",
+            "win_err_S111": "1.439",
+            "win_err_VFE": "0.185",
+            "win_err_a0": "-0.003"
+          },
+          "adopted_paper_quality_v3_winner_SELECTION_md": {
+            "top100_idx": "1",
+            "lammps_sum_abs_pct": "6.35",
+            "lammps_mape_pct": "0.706",
+            "emu_vs_lammps_mape_pct": "0.045",
+            "candidate_stream": "a30_falcon/Zhou_Pd",
+            "note": ""
+          }
+        },
+        "link_to_next_stage": {
+          "paper_quality_v3_winner": {
+            "path": "paper_quality_v3/Zhou/Pd/params.json",
+            "selection_row": {
+              "top100_idx": "1",
+              "lammps_sum_abs_pct": "6.35",
+              "lammps_mape_pct": "0.706",
+              "emu_vs_lammps_mape_pct": "0.045",
+              "candidate_stream": "a30_falcon/Zhou_Pd",
+              "note": ""
+            },
+            "provenance_meta": {
+              "selection": "top-100 by sum(|%err|) over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE across streams: a30_falcon/Zhou_Pd",
+              "built": "build_top100_val.py 2026-08-31",
+              "best_run_of_winner_idx": 1,
+              "best_sum_abs_pct_err": 6.038913742392447,
+              "csv_md5": "b7e7a340b3ece550621198730f8e7cb1"
+            }
+          },
+          "next_stage_seed_evidence": [
+            {
+              "campaign": "campaign/faultfit_prod_zhou_Pd_20260918 (2026-09-18, A30, 1M Sobol)",
+              "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/faultfit_prod_zhou_Pd_20260918/run_prod.sh",
+              "seed_params": [
+                "paper_quality_v3/Zhou/Pd/lammps_sims/best_run/best.npz"
+              ],
+              "driver_seed": [
+                "31203"
+              ]
+            },
+            {
+              "campaign": "campaign/goalpass2_zhou_Pd_20260919",
+              "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign\\goalpass2_zhou_Pd_20260919",
+              "seed_params": [
+                "campaign/faultfit_prod_zhou_Pd_20260918/runs/fcc/Zhou/Pd/best.npz"
+              ],
+              "driver_seed": [
+                "40111"
+              ]
+            },
+            {
+              "campaign": "campaign/goalpass4_zhou_Pd_20260920",
+              "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign\\goalpass4_zhou_Pd_20260920",
+              "seed_params": [
+                "<own dir>/seed_elite.npz"
+              ],
+              "driver_seed": [
+                "48468"
+              ]
+            },
+            {
+              "campaign": "campaign/goalpass5_zhou_Pd_20260921",
+              "file": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign\\goalpass5_zhou_Pd_20260921",
+              "seed_params": [
+                "<own dir>/seed_elite.npz"
+              ],
+              "driver_seed": [
+                "58468"
+              ]
+            }
+          ]
+        },
+        "s81_mismatches": [],
+        "notes": []
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/README.md; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/box_*.json; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/runs_franken_v3*/<platform>/<tag>/**/(config,meta,archive_meta).json; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/submit_franken_v3_*.sh; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/paper_quality_v3/SELECTION.md",
+      "status_detail": "verified for files read; batch of archive-only (killed) runs is derived from the submit scripts; link to the next stage: direct seed_params verified, sharedpool round 0 indirect = derived"
+    },
+    "franken_v3_link_summary": {
+      "status": "derived",
+      "value": "Direct (verified): the 2026-09-18..21 fault-fit / goalpass campaigns (A30) and the ZFS Cr pilot were seeded with --seed-params paper_quality_v3/<fam>/<M>/lammps_sims/best_run/best.npz, i.e. the LAMMPS-selected franken_v3 winner (run_prod.sh / config.json). ZFS DE seeds (verified): directopt_zfs/seeds.json holds 1 franken winner + 100 franken top-100 rows per metal. Indirect (derived): sharedpool round 0 (pool.py) seeds from merged_dimless_20260923/out, which screen.py builds from archives that carry gamma_isf_annni; screen.log lists 78 archives (faultfit_*, goalpass*) and none under runs_franken_v3 (franken_v3 archives have 10 plain columns, no gamma_isf_annni). So sharedpool did NOT read franken_v3 archives; it read archives of campaigns that were seeded with the franken_v3 winners. Round 15 (missing evidence): build_round15_latx.py names a scratchpad stage1g_all_<M>.npz (deleted) and src=round_6/<M>_pinned; loop2 boxes are built around the shipped best row (mkbox.py); both inherit from sharedpool rounds, not from franken_v3 archives. No test was made that a shipped vector equals a franken_v3 vector (not expected: all shipped vectors were matched to sharedpool/loop2/refit records in the parameter_vector field).",
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/merged_dimless_20260923/screen.py + screen.log; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/sharedpool_20260923/pool.py, build_round15_latx.py, directopt_zfs/make_seeds.py; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/faultfit_prod_*/run_prod.sh"
+    },
+    "legacy_first_stage_box": {
+      "status": "verified",
+      "value": {
+        "box": {
+          "rhoe": [
+            19.2017214,
+            23.468770600000003
+          ],
+          "alpha": [
+            7.8276573,
+            9.5671367
+          ],
+          "beta": [
+            4.1747508,
+            5.1024732
+          ],
+          "A": [
+            0.3660867,
+            0.4474393
+          ],
+          "B": [
+            0.5389919999999999,
+            0.658768
+          ],
+          "lamda": [
+            0.6793191,
+            0.8302789
+          ],
+          "kappa": [
+            0.3575367,
+            0.43698929999999997
+          ],
+          "Fn3": [
+            -0.2548491,
+            -0.2085129
+          ],
+          "F2": [
+            1.3335678,
+            1.6299161999999998
+          ],
+          "Fe": [
+            -2.5880283,
+            -2.1174777
+          ],
+          "etha": [
+            1.017,
+            1.2429999999999999
+          ],
+          "rhom": [
+            0.499,
+            0.501
+          ],
+          "lattice_x": [
+            3.5013204,
+            4.2793916
+          ],
+          "fe": [
+            1.4358753000000002,
+            1.7549587
+          ]
+        },
+        "rule": "centre*(1+-0.10) per parameter, hard floors/ceilings, per-cell overrides (campaign/boxes.py)",
+        "kind_of_first_param": "fractional",
+        "franken_v3_union_summary_row": "| Zhou | Pd | fcc | 11 | 13 | 1.25 | rhom (183.3) | runs_reopt_lxpin_v2/Pd/fcc/Zhou/Pd/config.json |"
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/02_Campaigns/runs/runs/fcc/Zhou/Pd/config.json key box; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/boxes.py; Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/campaign/franken_v3/BOXES_SUMMARY.md",
+      "chain_status": "02_Campaigns/runs (A100, config dated 2026-07-28, legacy targets, +-10 % published-centre box, seed 0, Adam 50) is an EARLIER, SUPERSEDED campaign: it is not the search described by SI Table S81 and not the first stage of the shipped chain. Its config.json survives only as the box template (src_config, fractional widths x2) of the 2026-09-18 fault-fit runs. The franken_v3 boxes are unions over prior boxes of the pair and list no plain first-stage runs directory among their sources."
+    },
+    "legacy_first_stage_sobol": {
+      "status": "verified",
+      "value": {
+        "n_samples": 28000000,
+        "batch": 1024,
+        "topk": 256,
+        "seed": 0,
+        "n_samples_evaluated": 25811968,
+        "completed_all_samples": false,
+        "stopped_on_walltime": true,
+        "device": "cuda",
+        "cuda_device_name": "NVIDIA A100-SXM4-80GB",
+        "wall_seconds": 82864.55302037485,
+        "best_loss": 0.6622441470695689,
+        "sampler": "scipy/torch Sobol sequence in the box (campaign/driver.py)"
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/02_Campaigns/runs/runs/fcc/Zhou/Pd/config.json + meta.json",
+      "rounds_note": "first-stage Sobol (this field) is stage 1; sharedpool rounds re-ran Sobol+Adam with seed 20260923+ROUND (see box_updates)",
+      "chain_status": "02_Campaigns/runs (A100, config dated 2026-07-28, legacy targets, +-10 % published-centre box, seed 0, Adam 50) is an EARLIER, SUPERSEDED campaign: it is not the search described by SI Table S81 and not the first stage of the shipped chain. Its config.json survives only as the box template (src_config, fractional widths x2) of the 2026-09-18 fault-fit runs. The franken_v3 boxes are unions over prior boxes of the pair and list no plain first-stage runs directory among their sources."
+    },
+    "legacy_first_stage_adam": {
+      "status": "verified",
+      "value": {
+        "adam_steps": 50,
+        "adam_lr": 0.02,
+        "best_K_polished": 256,
+        "clamp": "params clamped to the box after every step + out-of-box penalty (DRIVER_SPEC.md)",
+        "loss": "sum_props ((pred-target)/(sigma_rel*|target|))^2 + phase-margin hinge + GSFE sigma-band hinge (DRIVER_SPEC.md)",
+        "sigmas": {
+          "bulk": {
+            "a0": 0.005,
+            "E_coh": 0.01,
+            "C11": 0.02,
+            "C12": 0.02,
+            "C44": 0.02,
+            "bulk_modulus": 0.03
+          },
+          "surface": 0.2,
+          "vfe": 0.15,
+          "mo_c44_special": false
+        }
+      },
+      "source": "Y:/PEUQSE_Runs/temp_dir_results/eam_emulator_family/02_Campaigns/runs/runs/fcc/Zhou/Pd/config.json",
+      "chain_status": "02_Campaigns/runs (A100, config dated 2026-07-28, legacy targets, +-10 % published-centre box, seed 0, Adam 50) is an EARLIER, SUPERSEDED campaign: it is not the search described by SI Table S81 and not the first stage of the shipped chain. Its config.json survives only as the box template (src_config, fractional widths x2) of the 2026-09-18 fault-fit runs. The franken_v3 boxes are unions over prior boxes of the pair and list no plain first-stage runs directory among their sources."
+    }
+  },
+  "github_release": {
+    "path": "potentials/cdhm_ZJW_Pd.eam.alloy",
+    "md5": "76f1a5d5e69614a226f46df96dc03025",
+    "sha256": "4bf27e904deb40d07674797aff7ed82b90692a4c2ba0aab10faba242636eeefe",
+    "body_sha256": "339e0a25759984563de618ab399f4a6f09358c1a3c73e64b922294fd43d8f3b1",
+    "source_md5": "719c740f86f683bae8c50389873349c3",
+    "parameters_path": "parameters/cdhm_ZJW_Pd.params.json"
+  }
+}

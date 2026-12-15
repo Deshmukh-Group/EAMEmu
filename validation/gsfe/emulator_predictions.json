@@ -1,0 +1,4378 @@
+{
+  "schema": "eam-gsfe-fidelity-v3-matched-finite-cell-relaxation",
+  "created_utc": "2026-09-17T01:08:42.202973+00:00",
+  "selection": "all 21 adopted paper_quality_v3 / FRANKEN-v3 potentials",
+  "method": {
+    "emulator": "infinite-lattice single planar cut; no free surfaces",
+    "normal_relaxation": "12 layers per side, matched to the 24-plane LAMMPS fidelity cell; detached full-Hessian damped Newton; full-graph envelope evaluation. This is a controlled finite-cell convention, not a claim of the infinite-thickness relaxed limit.",
+    "n_curve_points": 17,
+    "rmax_over_a": 4.0,
+    "units": "mJ/m^2",
+    "source": "emulators/eam_gsfe.py (to be exposed by eam_common.py after job 839563)",
+    "source_sha256": "13b6eab4a80e0afafb82ea9b21703d7477a5895137d1c72a5aa7404354acde20",
+    "eam_common_sha256": "6ee3807878c69e72feb56f5ec341bdc715341273bb7ce283202b4f3eb95191f0"
+  },
+  "pairs": [
+    {
+      "task_id": 1,
+      "family": "DawBaskes",
+      "metal": "Ni",
+      "structure": "fcc",
+      "path": {
+        "name": "fcc_111_112",
+        "plane": "(111)",
+        "direction": "[1 1 -2]",
+        "period_shift_over_a": [
+          0.5,
+          0.5,
+          -1.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "intrinsic (111) Shockley fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 3.5269668668699374,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          13.871514542743682,
+          53.012003320314975,
+          111.9707300751899,
+          183.0787560719698,
+          256.71027520595953,
+          321.91521089093294,
+          367.55941085545487,
+          384.0977227603845,
+          367.0087911800447,
+          320.83736252155,
+          255.15063175111663,
+          181.10218476953537,
+          109.65783093954381,
+          50.45455413078642,
+          11.167352297334567,
+          -2.7523359118864037
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          13.799521391156878,
+          52.06217081263547,
+          107.56565464698812,
+          139.88586640442648,
+          132.3273168492126,
+          139.21760175528652,
+          149.03946460832557,
+          152.93382167140132,
+          147.996085087772,
+          137.17596723680538,
+          129.37883974684783,
+          136.1969188223896,
+          105.01373754248077,
+          49.402491255100834,
+          11.06605972587626,
+          -2.7556657847869053
+        ],
+        "gamma_usf_rigid_mJ_m2": 384.0988497559227,
+        "gamma_usf_relaxed_mJ_m2": 152.9492291283908,
+        "gamma_usf_fraction_of_period": 0.165436093587713,
+        "gamma_isf_rigid_mJ_m2": -2.7523359118864037,
+        "gamma_isf_relaxed_mJ_m2": -2.7556657847869053,
+        "max_normal_force_residual_eV_A": 1.0275399998857594e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/DawBaskes/Ni/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "549e5f076727479e17b9154a72649998fe6b10a5ee0c81dbef321b8d04330805"
+      },
+      "params": {
+        "path": "paper_quality_v3/DawBaskes/Ni/params.json",
+        "sha256": "96c4cde22e614ca9b195132943118c7f249b96379b249bd7024c29bb2f301d8e",
+        "selection": "ROUND 2: rank 0 of RANKED.csv over the merged r1+r2 top-100 (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE); see campaign/franken_v3/",
+        "round": 2
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/DawBaskes/Ni/results.json",
+        "sha256": "00e7bee54e157348d86aff3cacf6020d83f2eabbb8e92871a2088e4659325b30",
+        "properties": {
+          "a0": {
+            "emulator": 3.526967,
+            "lammps": 3.526967,
+            "target": 3.5099,
+            "emu_vs_target_pct": 0.4862531696059701,
+            "lammps_vs_target_pct": 0.4862531696059701,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -4.436768,
+            "lammps": -4.436768,
+            "target": -4.44,
+            "emu_vs_target_pct": 0.07279279279280558,
+            "lammps_vs_target_pct": 0.07279279279280558,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 235.424272,
+            "lammps": 248.600339,
+            "target": 261.2,
+            "emu_vs_target_pct": -9.868196018376718,
+            "lammps_vs_target_pct": -4.823759954058192,
+            "emu_vs_lammps_pct": -5.300100174038777
+          },
+          "C12": {
+            "emulator": 160.163273,
+            "lammps": 173.641831,
+            "target": 150.8,
+            "emu_vs_target_pct": 6.209066976127316,
+            "lammps_vs_target_pct": 15.147102785145877,
+            "emu_vs_lammps_pct": -7.762275899981723
+          },
+          "C44": {
+            "emulator": 138.184085,
+            "lammps": 137.909689,
+            "target": 131.7,
+            "emu_vs_target_pct": 4.923375094912697,
+            "lammps_vs_target_pct": 4.7150258162490495,
+            "emu_vs_lammps_pct": 0.1989678912262824
+          },
+          "S100": {
+            "emulator": 2.400921,
+            "lammps": 2.377175,
+            "target": 2.582264,
+            "emu_vs_target_pct": -7.022635950468273,
+            "lammps_vs_target_pct": -7.942216597528374,
+            "emu_vs_lammps_pct": 0.9989167814738101
+          },
+          "S110": {
+            "emulator": 2.656893,
+            "lammps": 2.636075,
+            "target": 2.673264,
+            "emu_vs_target_pct": -0.6123974287612414,
+            "lammps_vs_target_pct": -1.3911458052777481,
+            "emu_vs_lammps_pct": 0.7897347381997942
+          },
+          "S111": {
+            "emulator": 2.103609,
+            "lammps": 2.088801,
+            "target": 2.249168,
+            "emu_vs_target_pct": -6.471681973067374,
+            "lammps_vs_target_pct": -7.130058759505734,
+            "emu_vs_lammps_pct": 0.7089234445981178
+          },
+          "VFE": {
+            "emulator": 2.410314,
+            "lammps": 2.410316,
+            "target": 1.79,
+            "emu_vs_target_pct": 34.65441340782123,
+            "lammps_vs_target_pct": 34.6545251396648,
+            "emu_vs_lammps_pct": -8.297667193162502e-05
+          }
+        },
+        "mape": {
+          "emu_vs_target": 7.813423645770403,
+          "lammps_vs_target": 8.484764535536506,
+          "emu_vs_lammps": 1.7510002117989374,
+          "sum_lammps_vs_target": 76.3629
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 300.89,
+          "sigma_abs": 45.1335,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Su et al., J. Appl. Phys. 126, 105112 (2019), Table III, relaxed full gamma-surface",
+          "doi": "https://doi.org/10.1063/1.5115282",
+          "temperature": "0 K static",
+          "geometry": "fcc (111), leading a/6<112> partial path; atoms relaxed normal to fault",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        },
+        {
+          "name": "fcc_intrinsic_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 125.0,
+          "sigma_abs": 18.75,
+          "unit": "mJ/m^2",
+          "evidence": "experiment_compilation",
+          "source": "Hartford et al., Phys. Rev. B 58, 2487 (1998), Table I experimental column (compiled from Hirth & Lothe, Theory of Dislocations, 2nd ed.)",
+          "doi": "https://doi.org/10.1103/PhysRevB.58.2487",
+          "temperature": "ambient / source compilation",
+          "geometry": "fcc intrinsic (111) a/6<112> fault; evaluated by explicit planar cut",
+          "uncertainty_basis": "15% objective sigma (5 mJ/m^2 floor) covers experimental scatter and the ANNNI-vs-explicit-fault approximation",
+          "notes": "Direct experimental magnitude; no Tran-style rescaling is required. Explicit GSFE replaces ANNNI only after emulator/LAMMPS fidelity passes."
+        }
+      ]
+    },
+    {
+      "task_id": 2,
+      "family": "DawBaskes",
+      "metal": "Pd",
+      "structure": "fcc",
+      "path": {
+        "name": "fcc_111_112",
+        "plane": "(111)",
+        "direction": "[1 1 -2]",
+        "period_shift_over_a": [
+          0.5,
+          0.5,
+          -1.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "intrinsic (111) Shockley fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 3.8937768109105173,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          7.7023717208169025,
+          30.617932189176667,
+          66.92966663527365,
+          112.63745159121761,
+          161.65599635910561,
+          206.29604272196954,
+          238.21734755849357,
+          249.93642647887089,
+          237.80711748184987,
+          205.4928568371177,
+          160.49345069959423,
+          111.16360655602239,
+          65.20438980772741,
+          28.709588946369955,
+          5.684056253748761,
+          -2.0544650511103675
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          7.636739307395536,
+          29.74627751653351,
+          63.302467459991945,
+          103.19148087642326,
+          141.96718387991567,
+          166.8883591252904,
+          183.30608263399685,
+          189.38081532288336,
+          182.6921988078748,
+          165.69868129557815,
+          140.46828939505508,
+          101.48701546958893,
+          61.43127394091784,
+          27.764743518413194,
+          5.5967341764789555,
+          -2.0568088390710755
+        ],
+        "gamma_usf_rigid_mJ_m2": 249.93730855482275,
+        "gamma_usf_relaxed_mJ_m2": 189.38450609935936,
+        "gamma_usf_fraction_of_period": 0.1661656521534212,
+        "gamma_isf_rigid_mJ_m2": -2.0544650511103675,
+        "gamma_isf_relaxed_mJ_m2": -2.0568088390710755,
+        "max_normal_force_residual_eV_A": 2.007132399727959e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/DawBaskes/Pd/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "dec93dffdb3ac56ae4a61e564ddce15b1066d97d36a1fe94a24aedc9451ba48d"
+      },
+      "params": {
+        "path": "paper_quality_v3/DawBaskes/Pd/params.json",
+        "sha256": "73d42afd66231005a7e6bb4c1e5abfe2f8a98afa5d3ef8744e1d95511075d51d",
+        "selection": "ROUND 2: rank 0 of RANKED.csv over the merged r1+r2 top-100 (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE); see campaign/franken_v3/",
+        "round": 2
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/DawBaskes/Pd/results.json",
+        "sha256": "3ea9690f0952d00ff9270c59f2202b03cd675ceb7d39bb6cf55f220d8c01f2ed",
+        "properties": {
+          "a0": {
+            "emulator": 3.893777,
+            "lammps": 3.893775,
+            "target": 3.8762,
+            "emu_vs_target_pct": 0.45345957380940555,
+            "lammps_vs_target_pct": 0.45340797688458645,
+            "emu_vs_lammps_pct": 5.136403618173794e-05
+          },
+          "E_coh": {
+            "emulator": -3.866128,
+            "lammps": -3.866128,
+            "target": -3.89,
+            "emu_vs_target_pct": 0.6136760925449958,
+            "lammps_vs_target_pct": 0.6136760925449958,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 212.040926,
+            "lammps": 225.380243,
+            "target": 234.1,
+            "emu_vs_target_pct": -9.422927808628783,
+            "lammps_vs_target_pct": -3.72480008543357,
+            "emu_vs_lammps_pct": -5.918583112007735
+          },
+          "C12": {
+            "emulator": 179.70204,
+            "lammps": 193.098111,
+            "target": 176.1,
+            "emu_vs_target_pct": 2.0454514480408954,
+            "lammps_vs_target_pct": 9.652533219761496,
+            "emu_vs_lammps_pct": -6.937442800773944
+          },
+          "C44": {
+            "emulator": 71.711147,
+            "lammps": 71.668439,
+            "target": 71.2,
+            "emu_vs_target_pct": 0.717903089887632,
+            "lammps_vs_target_pct": 0.6579199438202298,
+            "emu_vs_lammps_pct": 0.05959108443814497
+          },
+          "S100": {
+            "emulator": 1.74994,
+            "lammps": 1.690304,
+            "target": 2.139638,
+            "emu_vs_target_pct": -18.213267851851576,
+            "lammps_vs_target_pct": -21.00046830351677,
+            "emu_vs_lammps_pct": 3.528122751883686
+          },
+          "S110": {
+            "emulator": 1.93156,
+            "lammps": 1.767916,
+            "target": 2.207503,
+            "emu_vs_target_pct": -12.500232162764899,
+            "lammps_vs_target_pct": -19.913313821091066,
+            "emu_vs_lammps_pct": 9.256322132952013
+          },
+          "S111": {
+            "emulator": 1.505494,
+            "lammps": 1.67785,
+            "target": 1.876743,
+            "emu_vs_target_pct": -19.781557730600298,
+            "lammps_vs_target_pct": -10.597774975049859,
+            "emu_vs_lammps_pct": -10.272431981404772
+          },
+          "VFE": {
+            "emulator": 2.016951,
+            "lammps": 2.01696,
+            "target": 1.7,
+            "emu_vs_target_pct": 18.64417647058825,
+            "lammps_vs_target_pct": 18.644705882352948,
+            "emu_vs_lammps_pct": -0.000446216087573662
+          }
+        },
+        "mape": {
+          "emu_vs_target": 9.154739136524082,
+          "lammps_vs_target": 9.473177811161726,
+          "emu_vs_lammps": 3.9969990492871172,
+          "sum_lammps_vs_target": 85.2586
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 214.93,
+          "sigma_abs": 32.2395,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Su et al., J. Appl. Phys. 126, 105112 (2019), Table III, relaxed full gamma-surface",
+          "doi": "https://doi.org/10.1063/1.5115282",
+          "temperature": "0 K static",
+          "geometry": "fcc (111), leading a/6<112> partial path; atoms relaxed normal to fault",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        },
+        {
+          "name": "fcc_intrinsic_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 180.0,
+          "sigma_abs": 27.0,
+          "unit": "mJ/m^2",
+          "evidence": "experiment_compilation",
+          "source": "Hartford et al., Phys. Rev. B 58, 2487 (1998), Table I experimental column (compiled from Hirth & Lothe, Theory of Dislocations, 2nd ed.)",
+          "doi": "https://doi.org/10.1103/PhysRevB.58.2487",
+          "temperature": "ambient / source compilation",
+          "geometry": "fcc intrinsic (111) a/6<112> fault; evaluated by explicit planar cut",
+          "uncertainty_basis": "15% objective sigma (5 mJ/m^2 floor) covers experimental scatter and the ANNNI-vs-explicit-fault approximation",
+          "notes": "Direct experimental magnitude; no Tran-style rescaling is required. Explicit GSFE replaces ANNNI only after emulator/LAMMPS fidelity passes."
+        }
+      ]
+    },
+    {
+      "task_id": 3,
+      "family": "ZFS",
+      "metal": "Cr",
+      "structure": "bcc",
+      "path": {
+        "name": "bcc_110_111",
+        "plane": "(110)",
+        "direction": "[1 -1 1]",
+        "period_shift_over_a": [
+          0.5,
+          -0.5,
+          0.5
+        ],
+        "intrinsic_fraction": null,
+        "fault_kind": "unstable barrier; no intrinsic minimum expected"
+      },
+      "equilibrium": {
+        "a0_A": 2.870539889470524,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.0625,
+          0.125,
+          0.1875,
+          0.25,
+          0.3125,
+          0.375,
+          0.4375,
+          0.5,
+          0.5625,
+          0.625,
+          0.6875,
+          0.75,
+          0.8125,
+          0.875,
+          0.9375,
+          1.0
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          61.894753764370385,
+          173.4779165553614,
+          286.81741256895145,
+          402.3260750009619,
+          509.0860012516316,
+          626.0832441651492,
+          727.212913165199,
+          761.3142876618266,
+          727.212913165199,
+          626.0832441651492,
+          509.0860012516316,
+          402.3260750009619,
+          286.81741256895145,
+          173.47791655543955,
+          61.894753764370385,
+          0.0
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          61.88990601164136,
+          172.9617885262595,
+          283.9605412453434,
+          391.09004066544895,
+          498.04887832485394,
+          620.4681743426697,
+          714.9414530124533,
+          743.1206397594831,
+          714.9414530124533,
+          620.4681743426697,
+          498.0488783247758,
+          391.09004066544895,
+          283.9605412453434,
+          172.9617885262595,
+          61.88990601164136,
+          0.0
+        ],
+        "gamma_usf_rigid_mJ_m2": 761.3142876618266,
+        "gamma_usf_relaxed_mJ_m2": 743.1206397594831,
+        "gamma_usf_fraction_of_period": 0.5,
+        "gamma_isf_rigid_mJ_m2": null,
+        "gamma_isf_relaxed_mJ_m2": null,
+        "max_normal_force_residual_eV_A": 1.7821485567395787e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/ZFS/Cr/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "af14a7cd18f1ff81b118b7eccf4dae606f97508790baf003eac0065020eda4fa"
+      },
+      "params": {
+        "path": "paper_quality_v3/ZFS/Cr/params.json",
+        "sha256": "c915956a84163cb375b2429d72b09b1ce90e4d09a5cc847574f48c7064d8ad27",
+        "selection": "ROUND 3: rank 0 of the LAMMPS-gated rounds/r3-ZFS-Cr/stage2_package pool (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE); promoted by agentic_work_optimization under guards/predicates.promotion_gate",
+        "round": 3
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/ZFS/Cr/results.json",
+        "sha256": "10483de86c59117004780a5857ea07ab415b62a523f36a9ed4b48cfc04d3ced4",
+        "properties": {
+          "a0": {
+            "emulator": 2.87054,
+            "lammps": 2.87054,
+            "target": 2.87,
+            "emu_vs_target_pct": 0.01881533101045244,
+            "lammps_vs_target_pct": 0.01881533101045244,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -4.093075,
+            "lammps": -4.093075,
+            "target": -4.1,
+            "emu_vs_target_pct": 0.16890243902438656,
+            "lammps_vs_target_pct": 0.16890243902438656,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 350.564505,
+            "lammps": 343.362053,
+            "target": 350.0,
+            "emu_vs_target_pct": 0.16128714285714196,
+            "lammps_vs_target_pct": -1.8965562857142848,
+            "emu_vs_lammps_pct": 2.097626087994061
+          },
+          "C12": {
+            "emulator": 67.768882,
+            "lammps": 67.543151,
+            "target": 67.8,
+            "emu_vs_target_pct": -0.04589675516223039,
+            "lammps_vs_target_pct": -0.3788333333333371,
+            "emu_vs_lammps_pct": 0.3342026492071866
+          },
+          "C44": {
+            "emulator": 100.663965,
+            "lammps": 100.657595,
+            "target": 100.8,
+            "emu_vs_target_pct": -0.13495535714284979,
+            "lammps_vs_target_pct": -0.1412748015872982,
+            "emu_vs_lammps_pct": 0.006328384857599651
+          },
+          "S100": {
+            "emulator": 2.505474,
+            "lammps": 2.498042,
+            "target": 2.563979,
+            "emu_vs_target_pct": -2.2818049601810237,
+            "lammps_vs_target_pct": -2.5716669286292877,
+            "emu_vs_lammps_pct": 0.29751301219115234
+          },
+          "S110": {
+            "emulator": 2.170505,
+            "lammps": 2.165541,
+            "target": 2.259771,
+            "emu_vs_target_pct": -3.9502232748362682,
+            "lammps_vs_target_pct": -4.169891550958041,
+            "emu_vs_lammps_pct": 0.22922678443861125
+          },
+          "S111": {
+            "emulator": 2.605077,
+            "lammps": 2.596742,
+            "target": 2.425241,
+            "emu_vs_target_pct": 7.415180594423394,
+            "lammps_vs_target_pct": 7.071503409351881,
+            "emu_vs_lammps_pct": 0.32097913462331656
+          },
+          "VFE": {
+            "emulator": 2.271536,
+            "lammps": 2.267966,
+            "target": 2.27,
+            "emu_vs_target_pct": 0.06766519823789445,
+            "lammps_vs_target_pct": -0.08960352422907891,
+            "emu_vs_lammps_pct": 0.1574097671658347
+          }
+        },
+        "mape": {
+          "emu_vs_target": 1.5827478947639604,
+          "lammps_vs_target": 1.8341164004264496,
+          "emu_vs_lammps": 0.382587313386418,
+          "sum_lammps_vs_target": 16.507047603838046
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 1489.65,
+          "sigma_abs": 223.44750000000002,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Xu et al., J. Mech. Phys. Solids 141, 104017 (2020), AFM-DFT {110}<111> value",
+          "doi": "https://doi.org/10.1016/j.jmps.2020.104017",
+          "temperature": "0 K static",
+          "geometry": "bcc (110)[1 -1 1], full a/2<111> period; AFM reference",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": "Do not substitute the FCC/HCP ANNNI estimate for this BCC barrier."
+        }
+      ]
+    },
+    {
+      "task_id": 4,
+      "family": "ZFS",
+      "metal": "Fe",
+      "structure": "bcc",
+      "path": {
+        "name": "bcc_110_111",
+        "plane": "(110)",
+        "direction": "[1 -1 1]",
+        "period_shift_over_a": [
+          0.5,
+          -0.5,
+          0.5
+        ],
+        "intrinsic_fraction": null,
+        "fault_kind": "unstable barrier; no intrinsic minimum expected"
+      },
+      "equilibrium": {
+        "a0_A": 2.855393258707917,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.0625,
+          0.125,
+          0.1875,
+          0.25,
+          0.3125,
+          0.375,
+          0.4375,
+          0.5,
+          0.5625,
+          0.625,
+          0.6875,
+          0.75,
+          0.8125,
+          0.875,
+          0.9375,
+          1.0
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          45.38345705702886,
+          176.95385467785383,
+          347.0553218478031,
+          511.6431831501583,
+          667.0160655676254,
+          785.9925115137049,
+          850.3442746974839,
+          869.1117620102714,
+          850.3442746974839,
+          785.9925115137049,
+          667.0160655676254,
+          511.6431831501583,
+          347.0553218478031,
+          176.95385467785383,
+          45.38345705702886,
+          0.0
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          43.060051050876226,
+          158.123444135949,
+          332.2159746813962,
+          511.2858431917365,
+          649.4795187742602,
+          753.1237128583231,
+          821.7574363696493,
+          846.3685974600739,
+          821.7574363696493,
+          753.1237128584021,
+          649.4795187742602,
+          511.2858431917365,
+          332.2159746813962,
+          158.123444135949,
+          43.060051050876226,
+          0.0
+        ],
+        "gamma_usf_rigid_mJ_m2": 869.1117620102714,
+        "gamma_usf_relaxed_mJ_m2": 846.3685974600739,
+        "gamma_usf_fraction_of_period": 0.5,
+        "gamma_isf_rigid_mJ_m2": null,
+        "gamma_isf_relaxed_mJ_m2": null,
+        "max_normal_force_residual_eV_A": 3.6426761195475096e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/ZFS/Fe/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "177c2f54a0e3a4ee9b3a01f140a757aa6868e0a667886347a70692b728cef988"
+      },
+      "params": {
+        "path": "paper_quality_v3/ZFS/Fe/params.json",
+        "sha256": "325d7ca89b36e37f3f22c4c2a31226b94c719b04ab63ed411781867970849987",
+        "selection": "rank 0 of RANKED.csv (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE); see campaign/franken_v3/",
+        "round": null
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/ZFS/Fe/results.json",
+        "sha256": "44ff888563950f71fc1e62a5e28f06aefd72baafde64d2d09e5c11e8c9afc3d5",
+        "properties": {
+          "a0": {
+            "emulator": 2.855393,
+            "lammps": 2.855393,
+            "target": 2.8554,
+            "emu_vs_target_pct": -0.00024514954122330555,
+            "lammps_vs_target_pct": -0.00024514954122330555,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -4.279945,
+            "lammps": -4.279945,
+            "target": -4.28,
+            "emu_vs_target_pct": 0.0012850467289855691,
+            "lammps_vs_target_pct": 0.0012850467289855691,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 243.098973,
+            "lammps": 242.998712,
+            "target": 243.1,
+            "emu_vs_target_pct": -0.00042245989304543396,
+            "lammps_vs_target_pct": -0.041665158371033524,
+            "emu_vs_lammps_pct": 0.0412598894762821
+          },
+          "C12": {
+            "emulator": 138.103244,
+            "lammps": 138.309132,
+            "target": 138.1,
+            "emu_vs_target_pct": 0.002349022447498291,
+            "lammps_vs_target_pct": 0.15143519188994278,
+            "emu_vs_lammps_pct": -0.14886074189231108
+          },
+          "C44": {
+            "emulator": 121.896486,
+            "lammps": 121.963955,
+            "target": 121.9,
+            "emu_vs_target_pct": -0.0028826907301146734,
+            "lammps_vs_target_pct": 0.052465135356844037,
+            "emu_vs_lammps_pct": -0.05531880300208588
+          },
+          "S100": {
+            "emulator": 2.369456,
+            "lammps": 2.366823,
+            "target": 2.390563,
+            "emu_vs_target_pct": -0.882930088016932,
+            "lammps_vs_target_pct": -0.9930715065865277,
+            "emu_vs_lammps_pct": 0.11124617261197332
+          },
+          "S110": {
+            "emulator": 2.338752,
+            "lammps": 2.337021,
+            "target": 2.340643,
+            "emu_vs_target_pct": -0.08078976588912051,
+            "lammps_vs_target_pct": -0.15474380330533166,
+            "emu_vs_lammps_pct": 0.07406865406857394
+          },
+          "S111": {
+            "emulator": 2.635671,
+            "lammps": 2.620221,
+            "target": 2.611262,
+            "emu_vs_target_pct": 0.9347587488348509,
+            "lammps_vs_target_pct": 0.34309081202881747,
+            "emu_vs_lammps_pct": 0.5896449192644424
+          },
+          "VFE": {
+            "emulator": 1.799146,
+            "lammps": 1.799112,
+            "target": 1.8,
+            "emu_vs_target_pct": -0.0474444444444518,
+            "lammps_vs_target_pct": -0.049333333333333326,
+            "emu_vs_lammps_pct": 0.0018898212006738585
+          }
+        },
+        "mape": {
+          "emu_vs_target": 0.21701193516958026,
+          "lammps_vs_target": 0.19859279301578214,
+          "emu_vs_lammps": 0.1135876668351492,
+          "sum_lammps_vs_target": 1.7873
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 956.0,
+          "sigma_abs": 143.4,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Tu et al., Comput. Mater. Sci. 159, 357-364 (2019), Table 1, DFT/CI-NEB",
+          "doi": "https://doi.org/10.1016/j.commatsci.2018.12.013",
+          "temperature": "0 K static",
+          "geometry": "bcc (110)<111>, full a/2<111> period; magnetic DFT/CI-NEB",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "task_id": 5,
+      "family": "ZFS",
+      "metal": "Ni",
+      "structure": "fcc",
+      "path": {
+        "name": "fcc_111_112",
+        "plane": "(111)",
+        "direction": "[1 1 -2]",
+        "period_shift_over_a": [
+          0.5,
+          0.5,
+          -1.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "intrinsic (111) Shockley fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 3.5080514380826346,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          13.928559698539264,
+          50.36274738962026,
+          100.31114533450408,
+          154.72386911409248,
+          205.6563019663954,
+          246.89357731471756,
+          274.1737978554805,
+          285.18754898084507,
+          279.4817301285312,
+          258.3036643883119,
+          224.39525569429793,
+          181.8164092339564,
+          135.90338240716116,
+          93.3111366715656,
+          61.83522704488266,
+          49.63918805021835
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          13.828285030110452,
+          49.09225271435952,
+          95.35607703014911,
+          143.03782112568334,
+          185.14854205541616,
+          217.5660609389492,
+          238.33356851969467,
+          246.79065959269386,
+          243.00761417004048,
+          227.56382485927995,
+          201.60796055774586,
+          167.21232884828015,
+          127.99005588652375,
+          89.69702203959238,
+          60.25011728402575,
+          48.581512773511236
+        ],
+        "gamma_usf_rigid_mJ_m2": 285.3981864632452,
+        "gamma_usf_relaxed_mJ_m2": 247.01376477159928,
+        "gamma_usf_fraction_of_period": 0.17064439808671483,
+        "gamma_isf_rigid_mJ_m2": 49.63918805021835,
+        "gamma_isf_relaxed_mJ_m2": 48.581512773511236,
+        "max_normal_force_residual_eV_A": 4.615731040152504e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/ZFS/Ni/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "b5c81a21d785478758b9582caa51ea890c4a6a2726f3d650a0e818271d8d0e5e"
+      },
+      "params": {
+        "path": "paper_quality_v3/ZFS/Ni/params.json",
+        "sha256": "300457516ac92031cfc1bba4a6902f2160ae3be4cb6be282342a6f50cc0a2ddb",
+        "selection": "rank 2 of RANKED.csv, promoted by the MD stability gate (rank 0/1 reject); LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE; see campaign/franken_v3/",
+        "round": null
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/ZFS/Ni/results.json",
+        "sha256": "82f197178d9561b5209e8471bc59ada58e4f140784d1421079dc96b7c4bc586e",
+        "properties": {
+          "a0": {
+            "emulator": 3.508051,
+            "lammps": 3.508051,
+            "target": 3.5099,
+            "emu_vs_target_pct": -0.05267956352032791,
+            "lammps_vs_target_pct": -0.05267956352032791,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -4.428657,
+            "lammps": -4.428657,
+            "target": -4.44,
+            "emu_vs_target_pct": 0.2554729729729753,
+            "lammps_vs_target_pct": 0.2554729729729753,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 263.819477,
+            "lammps": 262.836317,
+            "target": 261.2,
+            "emu_vs_target_pct": 1.0028625574272656,
+            "lammps_vs_target_pct": 0.6264613323124119,
+            "emu_vs_lammps_pct": 0.374057897029503
+          },
+          "C12": {
+            "emulator": 151.174114,
+            "lammps": 151.090837,
+            "target": 150.8,
+            "emu_vs_target_pct": 0.24808620689654612,
+            "lammps_vs_target_pct": 0.19286273209547877,
+            "emu_vs_lammps_pct": 0.05511717431283381
+          },
+          "C44": {
+            "emulator": 131.924783,
+            "lammps": 131.927209,
+            "target": 131.7,
+            "emu_vs_target_pct": 0.17067805618830842,
+            "lammps_vs_target_pct": 0.17252012148824314,
+            "emu_vs_lammps_pct": -0.0018388928397735057
+          },
+          "S100": {
+            "emulator": 2.444891,
+            "lammps": 2.441951,
+            "target": 2.582264,
+            "emu_vs_target_pct": -5.319866597683263,
+            "lammps_vs_target_pct": -5.433720177332756,
+            "emu_vs_lammps_pct": 0.12039553619217438
+          },
+          "S110": {
+            "emulator": 2.635653,
+            "lammps": 2.626958,
+            "target": 2.673264,
+            "emu_vs_target_pct": -1.4069317508484032,
+            "lammps_vs_target_pct": -1.7321895630210842,
+            "emu_vs_lammps_pct": 0.3309912073204024
+          },
+          "S111": {
+            "emulator": 2.275287,
+            "lammps": 2.270776,
+            "target": 2.249168,
+            "emu_vs_target_pct": 1.1612738577109403,
+            "lammps_vs_target_pct": 0.9607108050621417,
+            "emu_vs_lammps_pct": 0.19865455685633154
+          },
+          "VFE": {
+            "emulator": 1.8547,
+            "lammps": 1.8547,
+            "target": 1.79,
+            "emu_vs_target_pct": 3.614525139664803,
+            "lammps_vs_target_pct": 3.614525139664803,
+            "emu_vs_lammps_pct": 0.0
+          }
+        },
+        "mape": {
+          "emu_vs_target": 1.470264078101426,
+          "lammps_vs_target": 1.449015823052247,
+          "emu_vs_lammps": 0.12011725161677983,
+          "sum_lammps_vs_target": 13.0411
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 300.89,
+          "sigma_abs": 45.1335,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Su et al., J. Appl. Phys. 126, 105112 (2019), Table III, relaxed full gamma-surface",
+          "doi": "https://doi.org/10.1063/1.5115282",
+          "temperature": "0 K static",
+          "geometry": "fcc (111), leading a/6<112> partial path; atoms relaxed normal to fault",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        },
+        {
+          "name": "fcc_intrinsic_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 125.0,
+          "sigma_abs": 18.75,
+          "unit": "mJ/m^2",
+          "evidence": "experiment_compilation",
+          "source": "Hartford et al., Phys. Rev. B 58, 2487 (1998), Table I experimental column (compiled from Hirth & Lothe, Theory of Dislocations, 2nd ed.)",
+          "doi": "https://doi.org/10.1103/PhysRevB.58.2487",
+          "temperature": "ambient / source compilation",
+          "geometry": "fcc intrinsic (111) a/6<112> fault; evaluated by explicit planar cut",
+          "uncertainty_basis": "15% objective sigma (5 mJ/m^2 floor) covers experimental scatter and the ANNNI-vs-explicit-fault approximation",
+          "notes": "Direct experimental magnitude; no Tran-style rescaling is required. Explicit GSFE replaces ANNNI only after emulator/LAMMPS fidelity passes."
+        }
+      ]
+    },
+    {
+      "task_id": 6,
+      "family": "Zhou",
+      "metal": "Ag",
+      "structure": "fcc",
+      "path": {
+        "name": "fcc_111_112",
+        "plane": "(111)",
+        "direction": "[1 1 -2]",
+        "period_shift_over_a": [
+          0.5,
+          0.5,
+          -1.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "intrinsic (111) Shockley fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 4.06987657873445,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          5.6810516229450965,
+          20.884391489276457,
+          41.84828473132412,
+          64.08835913858081,
+          84.04940478617674,
+          100.35993892703148,
+          113.3961021140608,
+          123.9235719884185,
+          132.09050823143195,
+          137.11307579694696,
+          137.57237688470354,
+          132.42879883233024,
+          122.42180390815693,
+          110.56828787808792,
+          100.9625126609474,
+          97.15938269553654
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          5.6734363445344105,
+          20.766088226851217,
+          41.24494326291607,
+          62.24151888730751,
+          80.07350689114818,
+          93.81455713567145,
+          104.70959285631163,
+          114.42524958969607,
+          123.50646906488522,
+          130.74700785292268,
+          133.80035157605985,
+          130.7412889854895,
+          121.88842031942683,
+          110.44958193190824,
+          100.92908722121223,
+          97.1298161839357
+        ],
+        "gamma_usf_rigid_mJ_m2": 138.06191204449485,
+        "gamma_usf_relaxed_mJ_m2": 133.8003522448931,
+        "gamma_usf_fraction_of_period": 0.2291569206627682,
+        "gamma_isf_rigid_mJ_m2": 97.15938269553654,
+        "gamma_isf_relaxed_mJ_m2": 97.1298161839357,
+        "max_normal_force_residual_eV_A": 2.1308570800243488e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Ag/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "4fe4ba0be235fda606d55a92ee19046a2ffff2fe90ae806da1a63f63337908be"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Ag/params.json",
+        "sha256": "90f4b25f5cdd30640adee9c74d360a954919e20d9291dc2c14f2d1644b60f504",
+        "selection": "rank 0 of RANKED.csv (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE); see campaign/franken_v3/",
+        "round": null
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Ag/results.json",
+        "sha256": "bbea2d6d69a3f750a6f529ec5c49221ffd75215782a4f2ef8557f7a568a0b596",
+        "properties": {
+          "a0": {
+            "emulator": 4.069877,
+            "lammps": 4.069877,
+            "target": 4.0696,
+            "emu_vs_target_pct": 0.00680656575583936,
+            "lammps_vs_target_pct": 0.00680656575583936,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -2.950001,
+            "lammps": -2.950001,
+            "target": -2.95,
+            "emu_vs_target_pct": -3.389830507443013e-05,
+            "lammps_vs_target_pct": -3.389830507443013e-05,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 131.594079,
+            "lammps": 131.437733,
+            "target": 131.49,
+            "emu_vs_target_pct": 0.07915354779829986,
+            "lammps_vs_target_pct": -0.039749790858620807,
+            "emu_vs_lammps_pct": 0.11895062128010453
+          },
+          "C12": {
+            "emulator": 97.250253,
+            "lammps": 97.110543,
+            "target": 97.33,
+            "emu_vs_target_pct": -0.08193465529641177,
+            "lammps_vs_target_pct": -0.2254772423713052,
+            "emu_vs_lammps_pct": 0.14386697436136647
+          },
+          "C44": {
+            "emulator": 51.010742,
+            "lammps": 50.993617,
+            "target": 51.09,
+            "emu_vs_target_pct": -0.15513407711881566,
+            "lammps_vs_target_pct": -0.1886533568213016,
+            "emu_vs_lammps_pct": 0.033582634469722074
+          },
+          "S100": {
+            "emulator": 1.285129,
+            "lammps": 1.285126,
+            "target": 1.285358,
+            "emu_vs_target_pct": -0.017816048136008393,
+            "lammps_vs_target_pct": -0.018049446146521823,
+            "emu_vs_lammps_pct": 0.00023344014516671867
+          },
+          "S110": {
+            "emulator": 1.373647,
+            "lammps": 1.373645,
+            "target": 1.37421,
+            "emu_vs_target_pct": -0.04096899309420461,
+            "lammps_vs_target_pct": -0.041114531257953786,
+            "emu_vs_lammps_pct": 0.0001455980256949584
+          },
+          "S111": {
+            "emulator": 1.224901,
+            "lammps": 1.2249,
+            "target": 1.225731,
+            "emu_vs_target_pct": -0.067714694333413,
+            "lammps_vs_target_pct": -0.0677962783024827,
+            "emu_vs_lammps_pct": 8.163931748858955e-05
+          },
+          "VFE": {
+            "emulator": 1.110349,
+            "lammps": 1.110349,
+            "target": 1.11,
+            "emu_vs_target_pct": 0.031441441441435375,
+            "lammps_vs_target_pct": 0.031441441441435375,
+            "emu_vs_lammps_pct": 0.0
+          }
+        },
+        "mape": {
+          "emu_vs_target": 0.05344488014216694,
+          "lammps_vs_target": 0.0687913945845039,
+          "emu_vs_lammps": 0.03298454528883815,
+          "sum_lammps_vs_target": 0.6191
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 92.01,
+          "sigma_abs": 20.0,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Su et al., J. Appl. Phys. 126, 105112 (2019), Table III, relaxed full gamma-surface",
+          "doi": "https://doi.org/10.1063/1.5115282",
+          "temperature": "0 K static",
+          "geometry": "fcc (111), leading a/6<112> partial path; atoms relaxed normal to fault",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        },
+        {
+          "name": "fcc_intrinsic_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 16.0,
+          "sigma_abs": 5.0,
+          "unit": "mJ/m^2",
+          "evidence": "experiment_compilation",
+          "source": "Hartford et al., Phys. Rev. B 58, 2487 (1998), Table I experimental column (compiled from Hirth & Lothe, Theory of Dislocations, 2nd ed.)",
+          "doi": "https://doi.org/10.1103/PhysRevB.58.2487",
+          "temperature": "ambient / source compilation",
+          "geometry": "fcc intrinsic (111) a/6<112> fault; evaluated by explicit planar cut",
+          "uncertainty_basis": "15% objective sigma (5 mJ/m^2 floor) covers experimental scatter and the ANNNI-vs-explicit-fault approximation",
+          "notes": "Direct experimental magnitude; no Tran-style rescaling is required. Explicit GSFE replaces ANNNI only after emulator/LAMMPS fidelity passes."
+        }
+      ]
+    },
+    {
+      "task_id": 7,
+      "family": "Zhou",
+      "metal": "Al",
+      "structure": "fcc",
+      "path": {
+        "name": "fcc_111_112",
+        "plane": "(111)",
+        "direction": "[1 1 -2]",
+        "period_shift_over_a": [
+          0.5,
+          0.5,
+          -1.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "intrinsic (111) Shockley fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 4.049554853330939,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          6.141831298463113,
+          24.7951882297116,
+          54.60846393361114,
+          91.08003392773473,
+          127.68544632273067,
+          159.01532330760307,
+          182.51874456729976,
+          197.63846896846445,
+          204.23919932371487,
+          201.9223196544205,
+          190.61990898989083,
+          172.12201360491687,
+          150.97286084036375,
+          132.82899103617987,
+          121.4632125435923,
+          117.78452649373722
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          6.137622017821528,
+          24.720231706673726,
+          54.2137964521659,
+          89.93190144574139,
+          125.5041828811738,
+          156.03710095723324,
+          179.25149983457632,
+          194.3981619488681,
+          201.01896228947925,
+          198.3247930953734,
+          185.47009877663828,
+          163.1368896875632,
+          135.25416659856776,
+          107.85580282077156,
+          87.4742026192474,
+          79.94065446050232
+        ],
+        "gamma_usf_rigid_mJ_m2": 204.49643439915909,
+        "gamma_usf_relaxed_mJ_m2": 201.22586624261675,
+        "gamma_usf_fraction_of_period": 0.19189104042408867,
+        "gamma_isf_rigid_mJ_m2": 117.78452649373722,
+        "gamma_isf_relaxed_mJ_m2": 79.94065446050232,
+        "max_normal_force_residual_eV_A": 6.1615757154809e-09,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Al/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "0795092c0a3fdee738a0a78b846d2effc19c7ceaffdb6bc11d52b8d593a1dd26"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Al/params.json",
+        "sha256": "52edc2551725d79df6eb9ddb856d32a4a7139d413ff8b380516657491cea6b6a",
+        "selection": "ROUND 4: rank 56 of the LAMMPS-gated rounds/r4-Zhou-Al/stage2_package pool (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE); promoted by agentic_work_optimization under guards/predicates.promotion_gate",
+        "round": 4
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Al/results.json",
+        "sha256": "bc867d96eb8614ac5fbc884399c29e3de183ef6b09532864e5b1a5ae14ec1b13",
+        "properties": {
+          "a0": {
+            "emulator": 4.049555,
+            "lammps": 4.049555,
+            "target": 4.0494,
+            "emu_vs_target_pct": 0.0038277275645641606,
+            "lammps_vs_target_pct": 0.0038277275645641606,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -3.390095,
+            "lammps": -3.390095,
+            "target": -3.39,
+            "emu_vs_target_pct": -0.0028023598820046086,
+            "lammps_vs_target_pct": -0.0028023598820046086,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 114.310348,
+            "lammps": 114.170716,
+            "target": 114.3,
+            "emu_vs_target_pct": 0.009053368328965507,
+            "lammps_vs_target_pct": -0.11310936132983238,
+            "emu_vs_lammps_pct": 0.12230106361074758
+          },
+          "C12": {
+            "emulator": 61.91827,
+            "lammps": 61.722796,
+            "target": 61.92,
+            "emu_vs_target_pct": -0.002793927648582054,
+            "lammps_vs_target_pct": -0.3184819121447017,
+            "emu_vs_lammps_pct": 0.3166966059022946
+          },
+          "C44": {
+            "emulator": 31.619187,
+            "lammps": 31.604587,
+            "target": 31.62,
+            "emu_vs_target_pct": -0.002571157495258826,
+            "lammps_vs_target_pct": -0.048744465528154146,
+            "emu_vs_lammps_pct": 0.046195825941346746
+          },
+          "S100": {
+            "emulator": 1.225457,
+            "lammps": 1.225454,
+            "target": 1.267436,
+            "emu_vs_target_pct": -3.3121199019122063,
+            "lammps_vs_target_pct": -3.3123566002543687,
+            "emu_vs_lammps_pct": 0.00024480723062434367
+          },
+          "S110": {
+            "emulator": 1.293102,
+            "lammps": 1.347218,
+            "target": 1.353302,
+            "emu_vs_target_pct": -4.448378854091698,
+            "lammps_vs_target_pct": -0.44956705894175714,
+            "emu_vs_lammps_pct": -4.016870320913175
+          },
+          "S111": {
+            "emulator": 1.179583,
+            "lammps": 1.192558,
+            "target": 1.101427,
+            "emu_vs_target_pct": 7.095885610212943,
+            "lammps_vs_target_pct": 8.273902855114327,
+            "emu_vs_lammps_pct": -1.0879973971915797
+          },
+          "VFE": {
+            "emulator": 0.66832,
+            "lammps": 0.66832,
+            "target": 0.67,
+            "emu_vs_target_pct": -0.2507462686567186,
+            "lammps_vs_target_pct": -0.2507462686567186,
+            "emu_vs_lammps_pct": 0.0
+          }
+        },
+        "mape": {
+          "emu_vs_target": 1.680908797310327,
+          "lammps_vs_target": 1.4192820677129365,
+          "emu_vs_lammps": 0.6211451134210854,
+          "sum_lammps_vs_target": 12.77353860941643
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 189.4,
+          "sigma_abs": 28.41,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Liu, Han & Fan, Materials 18, 485 (2025), Table 1, periodic-supercell DFT",
+          "doi": "https://doi.org/10.3390/ma18030485",
+          "temperature": "0 K static",
+          "geometry": "fcc (111), leading a/6<112> partial path; periodic-supercell DFT",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        },
+        {
+          "name": "fcc_intrinsic_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 166.0,
+          "sigma_abs": 24.9,
+          "unit": "mJ/m^2",
+          "evidence": "experiment_compilation",
+          "source": "Hartford et al., Phys. Rev. B 58, 2487 (1998), Table I experimental column (compiled from Hirth & Lothe, Theory of Dislocations, 2nd ed.)",
+          "doi": "https://doi.org/10.1103/PhysRevB.58.2487",
+          "temperature": "ambient / source compilation",
+          "geometry": "fcc intrinsic (111) a/6<112> fault; evaluated by explicit planar cut",
+          "uncertainty_basis": "15% objective sigma (5 mJ/m^2 floor) covers experimental scatter and the ANNNI-vs-explicit-fault approximation",
+          "notes": "Direct experimental magnitude; no Tran-style rescaling is required. Explicit GSFE replaces ANNNI only after emulator/LAMMPS fidelity passes."
+        }
+      ]
+    },
+    {
+      "task_id": 8,
+      "family": "Zhou",
+      "metal": "Au",
+      "structure": "fcc",
+      "path": {
+        "name": "fcc_111_112",
+        "plane": "(111)",
+        "direction": "[1 1 -2]",
+        "period_shift_over_a": [
+          0.5,
+          0.5,
+          -1.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "intrinsic (111) Shockley fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 4.066989491707043,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          5.117289940484001,
+          19.185566796768768,
+          39.52691251539788,
+          63.077634812185906,
+          87.3018630928501,
+          110.11641338308601,
+          129.19209642323264,
+          142.2175194419478,
+          147.9941061414964,
+          147.01043222793834,
+          140.87646826456782,
+          131.2531812767992,
+          119.63395102698418,
+          108.0940104142683,
+          99.39468290211528,
+          96.07215674410713
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          5.108696332096864,
+          19.029219999309902,
+          38.6226334580255,
+          60.05063535618238,
+          80.34353820246974,
+          98.08868455898204,
+          112.63489148961584,
+          123.4990208309556,
+          130.44599757690042,
+          133.43173878074668,
+          132.32135466303868,
+          126.91621355573199,
+          117.80376798095621,
+          107.32578728492179,
+          98.95541929085091,
+          95.69750846178123
+        ],
+        "gamma_usf_rigid_mJ_m2": 148.41886811238797,
+        "gamma_usf_relaxed_mJ_m2": 133.53906472674564,
+        "gamma_usf_fraction_of_period": 0.21310246711556363,
+        "gamma_isf_rigid_mJ_m2": 96.07215674410713,
+        "gamma_isf_relaxed_mJ_m2": 95.69750846178123,
+        "max_normal_force_residual_eV_A": 2.179192860957112e-08,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Au/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "ac9672984ca470622e91b33190dd60a19661420dc08e56647af70c3296d2dddd"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Au/params.json",
+        "sha256": "52a69669b6355cda0a5c228be9a79122eba8ddb824642499ff7d1b5eec11347a",
+        "selection": "rank 0 of RANKED.csv (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE); see campaign/franken_v3/",
+        "round": null
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Au/results.json",
+        "sha256": "22ddb6f195523d60f12ec0247b42d95a584f62036029cbc3fc9cf4149f789d6f",
+        "properties": {
+          "a0": {
+            "emulator": 4.066989,
+            "lammps": 4.066989,
+            "target": 4.0672,
+            "emu_vs_target_pct": -0.0051878442171345174,
+            "lammps_vs_target_pct": -0.0051878442171345174,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -3.809612,
+            "lammps": -3.809612,
+            "target": -3.81,
+            "emu_vs_target_pct": 0.010183727034122177,
+            "lammps_vs_target_pct": 0.010183727034122177,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 201.611419,
+            "lammps": 200.981407,
+            "target": 201.63,
+            "emu_vs_target_pct": -0.00921539453453519,
+            "lammps_vs_target_pct": -0.32167484997272494,
+            "emu_vs_lammps_pct": 0.3134678025216641
+          },
+          "C12": {
+            "emulator": 169.745001,
+            "lammps": 169.068654,
+            "target": 169.67,
+            "emu_vs_target_pct": 0.04420404314257944,
+            "lammps_vs_target_pct": -0.3544209347556894,
+            "emu_vs_lammps_pct": 0.40004281337686204
+          },
+          "C44": {
+            "emulator": 45.471689,
+            "lammps": 45.448376,
+            "target": 45.44,
+            "emu_vs_target_pct": 0.06973811619718327,
+            "lammps_vs_target_pct": 0.018433098591561378,
+            "emu_vs_lammps_pct": 0.05129556224406036
+          },
+          "S100": {
+            "emulator": 1.656423,
+            "lammps": 1.656415,
+            "target": 1.710829,
+            "emu_vs_target_pct": -3.1800957313676563,
+            "lammps_vs_target_pct": -3.1805633409300387,
+            "emu_vs_lammps_pct": 0.00048297075310281545
+          },
+          "S110": {
+            "emulator": 1.741297,
+            "lammps": 1.74127,
+            "target": 1.789158,
+            "emu_vs_target_pct": -2.675057205679986,
+            "lammps_vs_target_pct": -2.676566295430584,
+            "emu_vs_lammps_pct": 0.0015505923837198855
+          },
+          "S111": {
+            "emulator": 1.535592,
+            "lammps": 1.535583,
+            "target": 1.474956,
+            "emu_vs_target_pct": 4.111037888587872,
+            "lammps_vs_target_pct": 4.110427700894127,
+            "emu_vs_lammps_pct": 0.000586096616083128
+          },
+          "VFE": {
+            "emulator": 0.948842,
+            "lammps": 0.948842,
+            "target": 0.93,
+            "emu_vs_target_pct": 2.0260215053763346,
+            "lammps_vs_target_pct": 2.0260215053763346,
+            "emu_vs_lammps_pct": 0.0
+          }
+        },
+        "mape": {
+          "emu_vs_target": 1.3478601617930448,
+          "lammps_vs_target": 1.4114976996891464,
+          "emu_vs_lammps": 0.08526953754394359,
+          "sum_lammps_vs_target": 12.7035
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 76.68,
+          "sigma_abs": 20.0,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Su et al., J. Appl. Phys. 126, 105112 (2019), Table III, relaxed full gamma-surface",
+          "doi": "https://doi.org/10.1063/1.5115282",
+          "temperature": "0 K static",
+          "geometry": "fcc (111), leading a/6<112> partial path; atoms relaxed normal to fault",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        },
+        {
+          "name": "fcc_intrinsic_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 43.0,
+          "sigma_abs": 11.0,
+          "unit": "mJ/m^2",
+          "evidence": "experimental_measurement_compilation",
+          "source": "Weinberg, Canadian Journal of Physics 45, 1189 (1967), Table II; Au experimental compilation 43+/-11 erg/cm^2",
+          "doi": "https://doi.org/10.1139/p67-087",
+          "temperature": "room-temperature experimental compilation",
+          "geometry": "fcc intrinsic (111) a/6<112> fault; evaluated by explicit planar cut",
+          "uncertainty_basis": "reported +/-11 experimental spread; Li et al. 2016 independently place explicit-supercell DFT at 32.7 and experiments at 32--50 mJ/m^2",
+          "notes": "Li et al., doi:10.1088/0953-8984/28/39/395001, find first-order ANNNI within about 5% of their explicit-supercell Au SFE. Explicit GSFE replaces ANNNI only after emulator/LAMMPS fidelity passes."
+        }
+      ]
+    },
+    {
+      "task_id": 9,
+      "family": "Zhou",
+      "metal": "Co",
+      "structure": "hcp",
+      "path": {
+        "name": "hcp_0001_10m10",
+        "plane": "(0001)",
+        "direction": "[1 -1 0 0]",
+        "period_shift_over_a": [
+          0.0,
+          1.7320508075688772,
+          0.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "basal I2 intrinsic fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 2.510274131179355,
+        "c_over_a": 1.6042134286981644
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          14.543299722294483,
+          52.861444845436004,
+          106.80857220611331,
+          167.9389124842993,
+          227.36212770538813,
+          276.2812905739663,
+          307.5764456220128,
+          317.0938458940941,
+          303.6036303045219,
+          268.48085744196123,
+          216.04310471807648,
+          153.59302324129973,
+          90.09988809671984,
+          34.561931752506084,
+          -4.586471266332599,
+          -19.352094098852973
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          14.390550832206937,
+          50.93080895278694,
+          99.41482449705047,
+          150.7521364256086,
+          197.06573491336215,
+          231.89514530240413,
+          251.37808126448633,
+          254.34903264703112,
+          240.99829782611306,
+          212.06995992210568,
+          169.57209343181162,
+          118.0281888081309,
+          64.32813566099139,
+          16.253111094156022,
+          -18.32750289061472,
+          -31.53172407721987
+        ],
+        "gamma_usf_rigid_mJ_m2": 317.17959609547194,
+        "gamma_usf_relaxed_mJ_m2": 255.1741611209252,
+        "gamma_usf_fraction_of_period": 0.16004218297044281,
+        "gamma_isf_rigid_mJ_m2": -19.352094098852973,
+        "gamma_isf_relaxed_mJ_m2": -31.53172407721987,
+        "max_normal_force_residual_eV_A": 2.0408273335658719e-07,
+        "full_period_closure_mJ_m2": 4.255570877724042e-08
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Co/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "b1994a243626eb44cdcc9d1e8e3c8ece3ac0d0fceb1c0cd48c2b74ffa2023621"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Co/params.json",
+        "sha256": "274a38e1be239c614da30854fb189bd3b512c00219993b2bf37337a2833f0456",
+        "selection": "rank 0 of RANKED.csv (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,B,S0001,S10m10,VFE); see campaign/franken_v3/",
+        "round": null
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Co/results.json",
+        "sha256": "7a3f7fc7e8ef1534ff523b5a60153c031423482a6735bd5de34426742841627e",
+        "properties": {
+          "a0": {
+            "emulator": 2.496479,
+            "lammps": 2.510274,
+            "target": 2.498328,
+            "emu_vs_target_pct": -0.07400949755196233,
+            "lammps_vs_target_pct": 0.4781597932697393,
+            "emu_vs_lammps_pct": -0.5495416038249212
+          },
+          "E_coh": {
+            "emulator": -4.386412,
+            "lammps": -4.388118,
+            "target": -4.39,
+            "emu_vs_target_pct": 0.08173120728928708,
+            "lammps_vs_target_pct": 0.042870159453286406,
+            "emu_vs_lammps_pct": 0.038877714774316216
+          },
+          "C11": {
+            "emulator": 305.957918,
+            "lammps": 305.588295,
+            "target": 306.0,
+            "emu_vs_target_pct": -0.013752287581697227,
+            "lammps_vs_target_pct": -0.13454411764705346,
+            "emu_vs_lammps_pct": 0.12095456732071168
+          },
+          "C12": {
+            "emulator": 164.263138,
+            "lammps": 163.760422,
+            "target": 165.0,
+            "emu_vs_target_pct": -0.4465830303030316,
+            "lammps_vs_target_pct": -0.7512593939393906,
+            "emu_vs_lammps_pct": 0.3069825992509914
+          },
+          "C44": {
+            "emulator": 74.759957,
+            "lammps": 74.705798,
+            "target": 75.0,
+            "emu_vs_target_pct": -0.32005733333333336,
+            "lammps_vs_target_pct": -0.39226933333333136,
+            "emu_vs_lammps_pct": 0.0724963810707149
+          },
+          "B": {
+            "emulator": 192.2555602879989,
+            "lammps": 191.889365,
+            "target": 189.667,
+            "emu_vs_target_pct": 1.3647921293629826,
+            "lammps_vs_target_pct": 1.1717193818640017,
+            "emu_vs_lammps_pct": 0.1908366771649339
+          },
+          "S0001": {
+            "emulator": 2.224139,
+            "lammps": 2.238752,
+            "target": 2.27296,
+            "emu_vs_target_pct": -2.1479040546247967,
+            "lammps_vs_target_pct": -1.5049978882162476,
+            "emu_vs_lammps_pct": -0.6527297351381379
+          },
+          "S10m10": {
+            "emulator": 2.402133,
+            "lammps": 2.472237,
+            "target": 2.43382,
+            "emu_vs_target_pct": -1.3019450904339598,
+            "lammps_vs_target_pct": 1.5784651288920266,
+            "emu_vs_lammps_pct": -2.835650465550015
+          },
+          "VFE": {
+            "emulator": 1.931655,
+            "lammps": 1.931363,
+            "target": 1.93,
+            "emu_vs_target_pct": 0.0857512953367856,
+            "lammps_vs_target_pct": 0.07062176165803125,
+            "emu_vs_lammps_pct": 0.015118856475968473
+          }
+        },
+        "mape": {
+          "emu_vs_target": 0.6485028806464261,
+          "lammps_vs_target": 0.6805452175859008,
+          "emu_vs_lammps": 0.5314654000634124,
+          "sum_lammps_vs_target": 6.1249
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "hcp_basal_I2_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 31.0,
+          "sigma_abs": 5.0,
+          "unit": "mJ/m^2",
+          "evidence": "primary_TEM_experiment",
+          "source": "Hitzenberger et al., Acta Metall. 33 (1985), electron microscopy of HCP cobalt; 31+/-5 mJ/m^2 at 293 K",
+          "doi": "https://doi.org/10.1016/0001-6160(85)90240-8",
+          "temperature": "293 K",
+          "geometry": "hcp basal intrinsic I2 fault",
+          "uncertainty_basis": "reported experimental +/-5 mJ/m^2",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "task_id": 10,
+      "family": "Zhou",
+      "metal": "Cu",
+      "structure": "fcc",
+      "path": {
+        "name": "fcc_111_112",
+        "plane": "(111)",
+        "direction": "[1 1 -2]",
+        "period_shift_over_a": [
+          0.5,
+          0.5,
+          -1.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "intrinsic (111) Shockley fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 3.5985982931489966,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          7.817240020202358,
+          28.72487725643611,
+          57.364942077512865,
+          87.10216801481889,
+          112.6227528279358,
+          132.36615613144025,
+          148.22285420980916,
+          162.98240430408734,
+          177.64074419369064,
+          190.26054311080853,
+          197.0640896786086,
+          195.1219081644066,
+          184.9632327484933,
+          170.98251268832814,
+          159.11766084043364,
+          154.3399066894937
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          7.808144379030556,
+          28.579465899850607,
+          56.59128685701474,
+          84.6385405297341,
+          107.21273995242359,
+          123.49689824127455,
+          136.6706543349196,
+          150.60160653041248,
+          166.64459545897404,
+          182.33001134252694,
+          192.6750147553726,
+          193.40200102695337,
+          184.4263886808154,
+          170.6396977332655,
+          158.68751077285958,
+          153.85190981460795
+        ],
+        "gamma_usf_rigid_mJ_m2": 197.40186701919646,
+        "gamma_usf_relaxed_mJ_m2": 194.2785681560111,
+        "gamma_usf_fraction_of_period": 0.2411443117805857,
+        "gamma_isf_rigid_mJ_m2": 154.3399066894937,
+        "gamma_isf_relaxed_mJ_m2": 153.85190981460795,
+        "max_normal_force_residual_eV_A": 1.3500299724314324e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Cu/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "2517564be83a221f225374ace8d20b5aa636c3b384bfd49b3ec2dc73bdbebe06"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Cu/params.json",
+        "sha256": "45b59a278450957e6e6c5f4a54d1bee9b4cf91b8ce7bfb7cb1bab977bbcbc63f",
+        "selection": "rank 0 of RANKED.csv (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE); see campaign/franken_v3/",
+        "round": null
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Cu/results.json",
+        "sha256": "c479d62437febbed8ff9e68db8ccce41ada8e97ddbfed1a6c2780f3b610b52f0",
+        "properties": {
+          "a0": {
+            "emulator": 3.598598,
+            "lammps": 3.598598,
+            "target": 3.5986,
+            "emu_vs_target_pct": -5.557716889444414e-05,
+            "lammps_vs_target_pct": -5.557716889444414e-05,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -3.490033,
+            "lammps": -3.490033,
+            "target": -3.49,
+            "emu_vs_target_pct": -0.0009455587392472117,
+            "lammps_vs_target_pct": -0.0009455587392472117,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 176.714632,
+            "lammps": 176.380458,
+            "target": 176.2,
+            "emu_vs_target_pct": 0.2920726447219103,
+            "lammps_vs_target_pct": 0.10241657207719398,
+            "emu_vs_lammps_pct": 0.18946203212602508
+          },
+          "C12": {
+            "emulator": 124.760552,
+            "lammps": 124.452783,
+            "target": 124.94,
+            "emu_vs_target_pct": -0.1436273411237343,
+            "lammps_vs_target_pct": -0.3899607811749649,
+            "emu_vs_lammps_pct": 0.24729780450149316
+          },
+          "C44": {
+            "emulator": 81.596989,
+            "lammps": 81.567451,
+            "target": 81.77,
+            "emu_vs_target_pct": -0.21158248746484346,
+            "lammps_vs_target_pct": -0.2477057600586897,
+            "emu_vs_lammps_pct": 0.03621297421687
+          },
+          "S100": {
+            "emulator": 1.839358,
+            "lammps": 1.839355,
+            "target": 1.892041,
+            "emu_vs_target_pct": -2.7844534024368413,
+            "lammps_vs_target_pct": -2.7846119613687024,
+            "emu_vs_lammps_pct": 0.00016310065212942824
+          },
+          "S110": {
+            "emulator": 1.972326,
+            "lammps": 1.972318,
+            "target": 2.01236,
+            "emu_vs_target_pct": -1.9894054741696376,
+            "lammps_vs_target_pct": -1.9898030173527665,
+            "emu_vs_lammps_pct": 0.0004056141048252868
+          },
+          "S111": {
+            "emulator": 1.769093,
+            "lammps": 1.769093,
+            "target": 1.694125,
+            "emu_vs_target_pct": 4.425175237954691,
+            "lammps_vs_target_pct": 4.425175237954691,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "VFE": {
+            "emulator": 1.283104,
+            "lammps": 1.283106,
+            "target": 1.28,
+            "emu_vs_target_pct": 0.24249999999999966,
+            "lammps_vs_target_pct": 0.24265625000000415,
+            "emu_vs_lammps_pct": -0.00015587176741886573
+          }
+        },
+        "mape": {
+          "emu_vs_target": 1.1210908581977557,
+          "lammps_vs_target": 1.131481190655017,
+          "emu_vs_lammps": 0.052633044152084654,
+          "sum_lammps_vs_target": 10.1833
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 160.52,
+          "sigma_abs": 24.078,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Su et al., J. Appl. Phys. 126, 105112 (2019), Table III, relaxed full gamma-surface",
+          "doi": "https://doi.org/10.1063/1.5115282",
+          "temperature": "0 K static",
+          "geometry": "fcc (111), leading a/6<112> partial path; atoms relaxed normal to fault",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        },
+        {
+          "name": "fcc_intrinsic_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 45.0,
+          "sigma_abs": 6.75,
+          "unit": "mJ/m^2",
+          "evidence": "experiment_compilation",
+          "source": "Hartford et al., Phys. Rev. B 58, 2487 (1998), Table I experimental column (compiled from Hirth & Lothe, Theory of Dislocations, 2nd ed.)",
+          "doi": "https://doi.org/10.1103/PhysRevB.58.2487",
+          "temperature": "ambient / source compilation",
+          "geometry": "fcc intrinsic (111) a/6<112> fault; evaluated by explicit planar cut",
+          "uncertainty_basis": "15% objective sigma (5 mJ/m^2 floor) covers experimental scatter and the ANNNI-vs-explicit-fault approximation",
+          "notes": "Direct experimental magnitude; no Tran-style rescaling is required. Explicit GSFE replaces ANNNI only after emulator/LAMMPS fidelity passes."
+        }
+      ]
+    },
+    {
+      "task_id": 11,
+      "family": "Zhou",
+      "metal": "Fe",
+      "structure": "bcc",
+      "path": {
+        "name": "bcc_110_111",
+        "plane": "(110)",
+        "direction": "[1 -1 1]",
+        "period_shift_over_a": [
+          0.5,
+          -0.5,
+          0.5
+        ],
+        "intrinsic_fraction": null,
+        "fault_kind": "unstable barrier; no intrinsic minimum expected"
+      },
+      "equilibrium": {
+        "a0_A": 2.855431715816663,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.0625,
+          0.125,
+          0.1875,
+          0.25,
+          0.3125,
+          0.375,
+          0.4375,
+          0.5,
+          0.5625,
+          0.625,
+          0.6875,
+          0.75,
+          0.8125,
+          0.875,
+          0.9375,
+          1.0
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          39.50129473732318,
+          125.79327790572412,
+          203.99047566021937,
+          241.47215484189073,
+          240.89497171838156,
+          230.8152247651756,
+          226.42178786271776,
+          225.91435429647015,
+          226.42178786271776,
+          230.8152247651756,
+          240.89497171838156,
+          241.47215484189073,
+          203.99047566021937,
+          125.79327790572412,
+          39.50129473732318,
+          0.0
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          39.48724129274539,
+          125.51994051172709,
+          203.10526793490493,
+          238.95030505433337,
+          233.29344133656957,
+          212.7112455883553,
+          192.99132288971734,
+          184.3339863494881,
+          192.99132288971734,
+          212.7112455883553,
+          233.29344133656957,
+          238.95030505433337,
+          203.10526793490493,
+          125.51994051172709,
+          39.48724129274539,
+          0.0
+        ],
+        "gamma_usf_rigid_mJ_m2": 245.94529771458744,
+        "gamma_usf_relaxed_mJ_m2": 241.69513660103775,
+        "gamma_usf_fraction_of_period": 0.2727310171286565,
+        "gamma_isf_rigid_mJ_m2": null,
+        "gamma_isf_relaxed_mJ_m2": null,
+        "max_normal_force_residual_eV_A": 1.2211065957175066e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Fe/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "8079c25f742e6a20f40b43eedfe57aa5547f2326141dd1b59bc402460d8f3bf1"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Fe/params.json",
+        "sha256": "1ee2c749212f564a7c9b9fc5dcf4daa10a01b27eb01259b7234f42a23a43ff16",
+        "selection": "rank 0 of RANKED.csv (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE); see campaign/franken_v3/",
+        "round": null
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Fe/results.json",
+        "sha256": "e4684ee0a30d25fd62cd613fe493b3084a0c93d8839c3e56a7948e69ac0d626a",
+        "properties": {
+          "a0": {
+            "emulator": 2.855432,
+            "lammps": 2.855431,
+            "target": 2.8554,
+            "emu_vs_target_pct": 0.0011206836170074947,
+            "lammps_vs_target_pct": 0.0010856622539711504,
+            "emu_vs_lammps_pct": 3.5020982826752884e-05
+          },
+          "E_coh": {
+            "emulator": -4.279947,
+            "lammps": -4.279947,
+            "target": -4.28,
+            "emu_vs_target_pct": 0.0012383177570164208,
+            "lammps_vs_target_pct": 0.0012383177570164208,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 243.055012,
+            "lammps": 243.006523,
+            "target": 243.1,
+            "emu_vs_target_pct": -0.018505964623607308,
+            "lammps_vs_target_pct": -0.03845207733443321,
+            "emu_vs_lammps_pct": 0.019953785355802063
+          },
+          "C12": {
+            "emulator": 138.101624,
+            "lammps": 138.502138,
+            "target": 138.1,
+            "emu_vs_target_pct": 0.001175959449668733,
+            "lammps_vs_target_pct": 0.29119333816075876,
+            "emu_vs_lammps_pct": -0.28917531944526037
+          },
+          "C44": {
+            "emulator": 121.891625,
+            "lammps": 121.661709,
+            "target": 121.9,
+            "emu_vs_target_pct": -0.006870385561936759,
+            "lammps_vs_target_pct": -0.19548072190320245,
+            "emu_vs_lammps_pct": 0.18897975533123812
+          },
+          "S100": {
+            "emulator": 2.357202,
+            "lammps": 2.357165,
+            "target": 2.390563,
+            "emu_vs_target_pct": -1.3955290030005565,
+            "lammps_vs_target_pct": -1.3970767555592567,
+            "emu_vs_lammps_pct": 0.001569682224190615
+          },
+          "S110": {
+            "emulator": 2.343364,
+            "lammps": 2.343365,
+            "target": 2.340643,
+            "emu_vs_target_pct": 0.11625010734228805,
+            "lammps_vs_target_pct": 0.11629283064524967,
+            "emu_vs_lammps_pct": -4.267367653522938e-05
+          },
+          "S111": {
+            "emulator": 2.647738,
+            "lammps": 2.649749,
+            "target": 2.611262,
+            "emu_vs_target_pct": 1.396872470093003,
+            "lammps_vs_target_pct": 1.4738850410261375,
+            "emu_vs_lammps_pct": -0.07589398090158672
+          },
+          "VFE": {
+            "emulator": 1.805781,
+            "lammps": 1.80578,
+            "target": 1.8,
+            "emu_vs_target_pct": 0.32116666666666865,
+            "lammps_vs_target_pct": 0.32111111111110535,
+            "emu_vs_lammps_pct": 5.5377731514347145e-05
+          }
+        },
+        "mape": {
+          "emu_vs_target": 0.362081062012417,
+          "lammps_vs_target": 0.4262017617501257,
+          "emu_vs_lammps": 0.06396728840543936,
+          "sum_lammps_vs_target": 3.8358
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 956.0,
+          "sigma_abs": 143.4,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Tu et al., Comput. Mater. Sci. 159, 357-364 (2019), Table 1, DFT/CI-NEB",
+          "doi": "https://doi.org/10.1016/j.commatsci.2018.12.013",
+          "temperature": "0 K static",
+          "geometry": "bcc (110)<111>, full a/2<111> period; magnetic DFT/CI-NEB",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "task_id": 12,
+      "family": "Zhou",
+      "metal": "Mg",
+      "structure": "hcp",
+      "path": {
+        "name": "hcp_0001_10m10",
+        "plane": "(0001)",
+        "direction": "[1 -1 0 0]",
+        "period_shift_over_a": [
+          0.0,
+          1.7320508075688772,
+          0.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "basal I2 intrinsic fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 3.2026918761763947,
+        "c_over_a": 1.6376085266941416
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          3.6896995994232182,
+          13.270895116232516,
+          26.44701324955873,
+          40.94549846663926,
+          54.92029819269274,
+          67.20316863772949,
+          77.5734148051732,
+          86.05013474034153,
+          92.18627532168865,
+          95.07202592231688,
+          93.70424837986822,
+          87.83914247595446,
+          78.6664142106923,
+          68.5551688710562,
+          60.399029190516586,
+          57.08767912934833
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          3.663217928631562,
+          12.964947205306263,
+          25.378314946117317,
+          38.69337998474801,
+          51.277992977614204,
+          62.18693264051465,
+          71.36188330285697,
+          79.09083783208544,
+          85.23898676169038,
+          89.00533549980882,
+          89.23897894467598,
+          85.29507397592585,
+          77.7282508415036,
+          68.40476858067342,
+          60.29363283724044,
+          56.86422199762352
+        ],
+        "gamma_usf_rigid_mJ_m2": 95.13974153767931,
+        "gamma_usf_relaxed_mJ_m2": 89.65088442166382,
+        "gamma_usf_fraction_of_period": 0.21991517423285847,
+        "gamma_isf_rigid_mJ_m2": 57.08767912934833,
+        "gamma_isf_relaxed_mJ_m2": 56.86422199762352,
+        "max_normal_force_residual_eV_A": 1.3528718142751826e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Mg/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "8a5434194655c06f24de323b5e4eee23d214f2de5dd787c0bce46e83ebf8a5c2"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Mg/params.json",
+        "sha256": "0dcaca99fe97f16ebe80d58795ec8d91ae829a75fae2cca1984ad9b37c18d8eb",
+        "selection": "ROUND 2: rank 0 of RANKED.csv over the merged r1+r2 top-100 (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,B,S0001,S10m10,VFE); see campaign/franken_v3/",
+        "round": 2
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Mg/results.json",
+        "sha256": "5ce2975282e097e3d007af9c758ee8494f99a4163f7f6da0659e03d5f2cc3696",
+        "properties": {
+          "a0": {
+            "emulator": 3.210577,
+            "lammps": 3.202692,
+            "target": 3.2094,
+            "emu_vs_target_pct": 0.03667352153049672,
+            "lammps_vs_target_pct": -0.20901103009908886,
+            "emu_vs_lammps_pct": 0.24619913497769755
+          },
+          "E_coh": {
+            "emulator": -1.505815,
+            "lammps": -1.50749,
+            "target": -1.51,
+            "emu_vs_target_pct": 0.2771523178808017,
+            "lammps_vs_target_pct": 0.16622516556291472,
+            "emu_vs_lammps_pct": 0.11111184817146999
+          },
+          "C11": {
+            "emulator": 63.009036,
+            "lammps": 63.479065,
+            "target": 63.48,
+            "emu_vs_target_pct": -0.7419092627599166,
+            "lammps_vs_target_pct": -0.001472904851919272,
+            "emu_vs_lammps_pct": -0.7404472639916746
+          },
+          "C12": {
+            "emulator": 25.924356,
+            "lammps": 26.565956,
+            "target": 25.94,
+            "emu_vs_target_pct": -0.06030840400925894,
+            "lammps_vs_target_pct": 2.413091750192747,
+            "emu_vs_lammps_pct": -2.4151210669776026
+          },
+          "C44": {
+            "emulator": 18.456844,
+            "lammps": 18.44053,
+            "target": 18.42,
+            "emu_vs_target_pct": 0.2000217155265936,
+            "lammps_vs_target_pct": 0.11145494028228704,
+            "emu_vs_lammps_pct": 0.08846817309481492
+          },
+          "B": {
+            "emulator": 36.18457211393502,
+            "lammps": 36.723127,
+            "target": 36.899,
+            "emu_vs_target_pct": -1.9361714031951596,
+            "lammps_vs_target_pct": -0.4766335131033438,
+            "emu_vs_lammps_pct": -1.4665278533197328
+          },
+          "S0001": {
+            "emulator": 0.7228,
+            "lammps": 0.721973,
+            "target": 0.7115,
+            "emu_vs_target_pct": 1.588193956430074,
+            "lammps_vs_target_pct": 1.4719606465214272,
+            "emu_vs_lammps_pct": 0.1145472199098889
+          },
+          "S10m10": {
+            "emulator": 0.738918,
+            "lammps": 0.739929,
+            "target": 0.779273,
+            "emu_vs_target_pct": -5.178544617868196,
+            "lammps_vs_target_pct": -5.048808312362938,
+            "emu_vs_lammps_pct": -0.13663473117015068
+          },
+          "VFE": {
+            "emulator": 0.786842,
+            "lammps": 0.787708,
+            "target": 0.79,
+            "emu_vs_target_pct": -0.3997468354430372,
+            "lammps_vs_target_pct": -0.2901265822784901,
+            "emu_vs_lammps_pct": -0.10993921605467032
+          }
+        },
+        "mape": {
+          "emu_vs_target": 1.1576357816270595,
+          "lammps_vs_target": 1.1320872050283508,
+          "emu_vs_lammps": 0.6032218341853003,
+          "sum_lammps_vs_target": 10.1888
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 93.8,
+          "sigma_abs": 20.0,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Wang et al., Nat. Commun. 15 (2024), pure-Mg basal GSFE",
+          "doi": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11473787/",
+          "temperature": "0 K static",
+          "geometry": "hcp (0001)<10-10>, first barrier preceding basal I2",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": "Primary DFT literature spans about 91-96 mJ/m^2 for this barrier."
+        },
+        {
+          "name": "hcp_basal_I2_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 36.4,
+          "sigma_abs": 8.0,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT_consensus",
+          "source": "Wang et al., Nat. Commun. 15 (2024); value lies within the reported 21-44 mJ/m^2 first-principles range",
+          "doi": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11473787/",
+          "temperature": "0 K static",
+          "geometry": "hcp (0001)<10-10> basal I2 endpoint",
+          "uncertainty_basis": "8 mJ/m^2 covers published first-principles scatter",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "task_id": 13,
+      "family": "Zhou",
+      "metal": "Mo",
+      "structure": "bcc",
+      "path": {
+        "name": "bcc_110_111",
+        "plane": "(110)",
+        "direction": "[1 -1 1]",
+        "period_shift_over_a": [
+          0.5,
+          -0.5,
+          0.5
+        ],
+        "intrinsic_fraction": null,
+        "fault_kind": "unstable barrier; no intrinsic minimum expected"
+      },
+      "equilibrium": {
+        "a0_A": 3.1419242687169993,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.0625,
+          0.125,
+          0.1875,
+          0.25,
+          0.3125,
+          0.375,
+          0.4375,
+          0.5,
+          0.5625,
+          0.625,
+          0.6875,
+          0.75,
+          0.8125,
+          0.875,
+          0.9375,
+          1.0
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          84.51390924599971,
+          313.0250420476958,
+          634.0127710638158,
+          1014.4089364867581,
+          1437.934088330025,
+          1867.600254600196,
+          2215.4807584633063,
+          2354.0064671406694,
+          2215.4807584633063,
+          1867.6002546000655,
+          1437.934088330025,
+          1014.4089364867581,
+          634.0127710638158,
+          313.0250420476958,
+          84.51390924599971,
+          0.0
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          84.27368831241402,
+          305.8664326261266,
+          592.2093239489291,
+          914.422700377801,
+          1276.6617843720087,
+          1613.1150343154677,
+          1808.3678251254632,
+          1863.5485801430493,
+          1808.3678251254632,
+          1613.1150343154677,
+          1276.6617843720087,
+          914.422700377801,
+          592.2093239489291,
+          305.8664326261266,
+          84.27368831241402,
+          0.0
+        ],
+        "gamma_usf_rigid_mJ_m2": 2354.0064671406694,
+        "gamma_usf_relaxed_mJ_m2": 1863.5485801430493,
+        "gamma_usf_fraction_of_period": 0.5,
+        "gamma_isf_rigid_mJ_m2": null,
+        "gamma_isf_relaxed_mJ_m2": null,
+        "max_normal_force_residual_eV_A": 3.901748508804298e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Mo/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "846fb7c9495b903f9f95cd5b60e3713607cb591b7e3c8b5ff3661289f36154a3"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Mo/params.json",
+        "sha256": "568cef609c2e5faf9f430518b91993690e2b77d6762a5236b83281ad662065a1",
+        "selection": "ROUND 2 EXTENSION: merged emu-top-100 all S111-collapse under LAMMPS; winner = best LAMMPS sum |%err| among merged dedup'd emu ranks 100-400 (top100_ext idx 268; 29/300 sane-S111); beats the r1 winner 19.83",
+        "round": 2
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Mo/results.json",
+        "sha256": "26f42ebced9a9d4f4ccf434ac1de65665cd94baca3d1f4e77d6b0cf2def3616e",
+        "properties": {
+          "a0": {
+            "emulator": 3.141924,
+            "lammps": 3.141924,
+            "target": 3.1421,
+            "emu_vs_target_pct": -0.005601349416001274,
+            "lammps_vs_target_pct": -0.005601349416001274,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -6.820533,
+            "lammps": -6.820533,
+            "target": -6.82,
+            "emu_vs_target_pct": -0.007815249266860625,
+            "lammps_vs_target_pct": -0.007815249266860625,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 448.408631,
+            "lammps": 447.233214,
+            "target": 450.02,
+            "emu_vs_target_pct": -0.35806608595172834,
+            "lammps_vs_target_pct": -0.6192582551886597,
+            "emu_vs_lammps_pct": 0.26281970193744125
+          },
+          "C12": {
+            "emulator": 172.901285,
+            "lammps": 172.759331,
+            "target": 172.92,
+            "emu_vs_target_pct": -0.010822923895434912,
+            "lammps_vs_target_pct": -0.0929152209113951,
+            "emu_vs_lammps_pct": 0.08216864419323223
+          },
+          "C44": {
+            "emulator": 124.843619,
+            "lammps": 124.88246,
+            "target": 125.03,
+            "emu_vs_target_pct": -0.14906902343437353,
+            "lammps_vs_target_pct": -0.11800367911701708,
+            "emu_vs_lammps_pct": -0.031102045875770545
+          },
+          "S100": {
+            "emulator": 2.946413,
+            "lammps": 2.946356,
+            "target": 3.162959,
+            "emu_vs_target_pct": -6.846310685658577,
+            "lammps_vs_target_pct": -6.848112795644827,
+            "emu_vs_lammps_pct": 0.0019345931041589587
+          },
+          "S110": {
+            "emulator": 2.787392,
+            "lammps": 2.787391,
+            "target": 2.780799,
+            "emu_vs_target_pct": 0.23709013128960674,
+            "lammps_vs_target_pct": 0.23705417040210136,
+            "emu_vs_lammps_pct": 3.587584232494752e-05
+          },
+          "S111": {
+            "emulator": 3.146834,
+            "lammps": 3.065916,
+            "target": 2.944621,
+            "emu_vs_target_pct": 6.867199547921446,
+            "lammps_vs_target_pct": 4.119205833280409,
+            "emu_vs_lammps_pct": 2.6392764837653755
+          },
+          "VFE": {
+            "emulator": 2.988197,
+            "lammps": 2.988197,
+            "target": 3.0,
+            "emu_vs_target_pct": -0.3934333333333336,
+            "lammps_vs_target_pct": -0.3934333333333336,
+            "emu_vs_lammps_pct": 0.0
+          }
+        },
+        "mape": {
+          "emu_vs_target": 1.6528231477963737,
+          "lammps_vs_target": 1.3823777651734006,
+          "emu_vs_lammps": 0.33525970496870033,
+          "sum_lammps_vs_target": 12.441399886560605
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored (derived). ROUND 2 EXTENSION: merged emu-top-100 all S111-collapse under LAMMPS; winner = best LAMMPS sum |%err| among merged dedup'd emu ranks 100-400 (top100_ext idx 268; 29/300 sane-S111); beats the r1 winner 19.83"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 1443.39,
+          "sigma_abs": 216.5085,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Wang et al., Comput. Mater. Sci. 192, 110364 (2021), Table 4 DFT column (DFT curves from Xu et al.)",
+          "doi": "https://doi.org/10.1016/j.commatsci.2021.110364",
+          "temperature": "0 K static",
+          "geometry": "bcc (110)<111>, full a/2<111> period",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "task_id": 14,
+      "family": "Zhou",
+      "metal": "Ni",
+      "structure": "fcc",
+      "path": {
+        "name": "fcc_111_112",
+        "plane": "(111)",
+        "direction": "[1 1 -2]",
+        "period_shift_over_a": [
+          0.5,
+          0.5,
+          -1.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "intrinsic (111) Shockley fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 3.509945319036875,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          14.492244015245314,
+          54.24960247083857,
+          111.58729514840951,
+          176.29969296808105,
+          238.13527946944686,
+          289.99510444060616,
+          328.63592879890865,
+          353.0372856303479,
+          362.75108255635325,
+          357.29085443176245,
+          336.63548746149166,
+          302.8333785653285,
+          261.68653601562613,
+          222.19047396254672,
+          193.52748347189151,
+          182.7779271416111
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          14.46722368577486,
+          53.910299139288384,
+          110.09770391976707,
+          172.27690050479336,
+          230.30753473643367,
+          278.2572985655745,
+          314.34224394024346,
+          338.40152879548435,
+          350.06528811472566,
+          348.2332222994084,
+          331.61404604293995,
+          300.68178569595347,
+          260.41707392268154,
+          220.31457822308104,
+          190.58565553362556,
+          179.28628207349152
+        ],
+        "gamma_usf_rigid_mJ_m2": 362.9001271200735,
+        "gamma_usf_relaxed_mJ_m2": 350.9605853287839,
+        "gamma_usf_fraction_of_period": 0.19508853000673224,
+        "gamma_isf_rigid_mJ_m2": 182.7779271416111,
+        "gamma_isf_relaxed_mJ_m2": 179.28628207349152,
+        "max_normal_force_residual_eV_A": 4.1529551413683034e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Ni/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "333968d0d631a3074fa6b6f16de38ec5c4236a30bf42fd3a6fae9cf919bcc871"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Ni/params.json",
+        "sha256": "4209813bd6e111c64790daa7baf0b1e388b202d3a1d04d71cf595963fa321a10",
+        "selection": "rank 0 of RANKED.csv (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE); see campaign/franken_v3/",
+        "round": null
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Ni/results.json",
+        "sha256": "d83ad3c8e0cee56471abfb9eab0dcb9559c4250fde4aab9aed0e3cef29b07199",
+        "properties": {
+          "a0": {
+            "emulator": 3.509945,
+            "lammps": 3.509945,
+            "target": 3.5099,
+            "emu_vs_target_pct": 0.0012820878087715535,
+            "lammps_vs_target_pct": 0.0012820878087715535,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -4.439743,
+            "lammps": -4.439743,
+            "target": -4.44,
+            "emu_vs_target_pct": 0.005788288288297203,
+            "lammps_vs_target_pct": 0.005788288288297203,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 261.144683,
+            "lammps": 261.61479,
+            "target": 261.2,
+            "emu_vs_target_pct": -0.021178024502297964,
+            "lammps_vs_target_pct": 0.1588016845329399,
+            "emu_vs_lammps_pct": -0.17969435137823872
+          },
+          "C12": {
+            "emulator": 150.814909,
+            "lammps": 151.336979,
+            "target": 150.8,
+            "emu_vs_target_pct": 0.00988660477452834,
+            "lammps_vs_target_pct": 0.3560868700265267,
+            "emu_vs_lammps_pct": -0.34497186573283817
+          },
+          "C44": {
+            "emulator": 131.689715,
+            "lammps": 131.670381,
+            "target": 131.7,
+            "emu_vs_target_pct": -0.007809415337875393,
+            "lammps_vs_target_pct": -0.022489749430521438,
+            "emu_vs_lammps_pct": 0.014683636405680973
+          },
+          "S100": {
+            "emulator": 2.478408,
+            "lammps": 2.478401,
+            "target": 2.582264,
+            "emu_vs_target_pct": -4.021897063971769,
+            "lammps_vs_target_pct": -4.022168143923318,
+            "emu_vs_lammps_pct": 0.00028244017009718234
+          },
+          "S110": {
+            "emulator": 2.668162,
+            "lammps": 2.66815,
+            "target": 2.673264,
+            "emu_vs_target_pct": -0.19085283009833445,
+            "lammps_vs_target_pct": -0.19130171954585423,
+            "emu_vs_lammps_pct": 0.0004497498266718539
+          },
+          "S111": {
+            "emulator": 2.337545,
+            "lammps": 2.337541,
+            "target": 2.249168,
+            "emu_vs_target_pct": 3.929319641751969,
+            "lammps_vs_target_pct": 3.929141798211597,
+            "emu_vs_lammps_pct": 0.00017111999319434495
+          },
+          "VFE": {
+            "emulator": 1.789716,
+            "lammps": 1.789719,
+            "target": 1.79,
+            "emu_vs_target_pct": -0.01586592178770676,
+            "lammps_vs_target_pct": -0.01569832402234501,
+            "emu_vs_lammps_pct": -0.00016762407953289005
+          }
+        },
+        "mape": {
+          "emu_vs_target": 0.9115422087023946,
+          "lammps_vs_target": 0.9669731850877967,
+          "emu_vs_lammps": 0.06004675417625046,
+          "sum_lammps_vs_target": 8.7028
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 300.89,
+          "sigma_abs": 45.1335,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Su et al., J. Appl. Phys. 126, 105112 (2019), Table III, relaxed full gamma-surface",
+          "doi": "https://doi.org/10.1063/1.5115282",
+          "temperature": "0 K static",
+          "geometry": "fcc (111), leading a/6<112> partial path; atoms relaxed normal to fault",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        },
+        {
+          "name": "fcc_intrinsic_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 125.0,
+          "sigma_abs": 18.75,
+          "unit": "mJ/m^2",
+          "evidence": "experiment_compilation",
+          "source": "Hartford et al., Phys. Rev. B 58, 2487 (1998), Table I experimental column (compiled from Hirth & Lothe, Theory of Dislocations, 2nd ed.)",
+          "doi": "https://doi.org/10.1103/PhysRevB.58.2487",
+          "temperature": "ambient / source compilation",
+          "geometry": "fcc intrinsic (111) a/6<112> fault; evaluated by explicit planar cut",
+          "uncertainty_basis": "15% objective sigma (5 mJ/m^2 floor) covers experimental scatter and the ANNNI-vs-explicit-fault approximation",
+          "notes": "Direct experimental magnitude; no Tran-style rescaling is required. Explicit GSFE replaces ANNNI only after emulator/LAMMPS fidelity passes."
+        }
+      ]
+    },
+    {
+      "task_id": 15,
+      "family": "Zhou",
+      "metal": "Pb",
+      "structure": "fcc",
+      "path": {
+        "name": "fcc_111_112",
+        "plane": "(111)",
+        "direction": "[1 1 -2]",
+        "period_shift_over_a": [
+          0.5,
+          0.5,
+          -1.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "intrinsic (111) Shockley fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 4.949652827960737,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          2.1177160852795294,
+          7.132124864526037,
+          12.76449857109222,
+          17.419810864284944,
+          20.86450867932427,
+          23.870366832708537,
+          27.399191251576156,
+          31.989904213315036,
+          37.63580333787266,
+          43.864319445902254,
+          49.70292705835991,
+          53.83739072265722,
+          55.240384976101495,
+          53.987623719517956,
+          51.60097503301314,
+          50.351815364110564
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          2.1008041311504955,
+          6.856216232403744,
+          11.404514368943532,
+          13.455322584209364,
+          12.30869928681957,
+          8.953574556639486,
+          5.872096739925745,
+          5.904820770051004,
+          10.462127040743177,
+          18.762641795329852,
+          28.489716196670457,
+          37.00992442460171,
+          42.37157396929467,
+          44.02824676159491,
+          43.25819206765675,
+          42.49480858458581
+        ],
+        "gamma_usf_rigid_mJ_m2": 55.24144728931428,
+        "gamma_usf_relaxed_mJ_m2": 44.06873810522542,
+        "gamma_usf_fraction_of_period": 0.2954724525423553,
+        "gamma_isf_rigid_mJ_m2": 50.351815364110564,
+        "gamma_isf_relaxed_mJ_m2": 42.49480858458581,
+        "max_normal_force_residual_eV_A": 1.1369120775250668e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Pb/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "1bf98680ed7004aca405b8ebd82c5572aaad36d30cf6c92f7e8ca2c75b71f2a1"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Pb/params.json",
+        "sha256": "40a2b8a3f3aa9dd1745c63b5e2ca0e55cc55fb68be3227cbd1a9a7b7e4a944e6",
+        "selection": "ROUND 8: rank 9 of the LAMMPS-gated rounds/r8-Zhou-Pb/stage2_package pool (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE); promoted by agentic_work_optimization under guards/predicates.promotion_gate",
+        "round": 8
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Pb/results.json",
+        "sha256": "14dbbf445da24f2a7692993b49c82f0cd272fc4e1a27de8cfc99ea5bc667affc",
+        "properties": {
+          "a0": {
+            "emulator": 4.949653,
+            "lammps": 4.949653,
+            "target": 4.9505,
+            "emu_vs_target_pct": -0.017109382890622447,
+            "lammps_vs_target_pct": -0.017109382890622447,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -2.030116,
+            "lammps": -2.030116,
+            "target": -2.03,
+            "emu_vs_target_pct": -0.005714285714296898,
+            "lammps_vs_target_pct": -0.005714285714296898,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 55.972494,
+            "lammps": 55.617329,
+            "target": 55.5,
+            "emu_vs_target_pct": 0.851340540540536,
+            "lammps_vs_target_pct": 0.21140360360360003,
+            "emu_vs_lammps_pct": 0.6385869411312426
+          },
+          "C12": {
+            "emulator": 45.28744,
+            "lammps": 44.953111,
+            "target": 45.4,
+            "emu_vs_target_pct": -0.2479295154185066,
+            "lammps_vs_target_pct": -0.9843370044052837,
+            "emu_vs_lammps_pct": 0.743728281675537
+          },
+          "C44": {
+            "emulator": 19.321018,
+            "lammps": 19.300157,
+            "target": 19.4,
+            "emu_vs_target_pct": -0.4071237113402056,
+            "lammps_vs_target_pct": -0.5146546391752572,
+            "emu_vs_lammps_pct": 0.10808720364295493
+          },
+          "S100": {
+            "emulator": 0.644872,
+            "lammps": 0.644868,
+            "target": 0.646262,
+            "emu_vs_target_pct": -0.21508304681383128,
+            "lammps_vs_target_pct": -0.21570199083344005,
+            "emu_vs_lammps_pct": 0.0006202819801888139
+          },
+          "S110": {
+            "emulator": 0.705487,
+            "lammps": 0.733984,
+            "target": 0.75117,
+            "emu_vs_target_pct": -6.0815794027983054,
+            "lammps_vs_target_pct": -2.2878975464941402,
+            "emu_vs_lammps_pct": -3.882509700483934
+          },
+          "S111": {
+            "emulator": 0.619007,
+            "lammps": 0.619006,
+            "target": 0.574675,
+            "emu_vs_target_pct": 7.714273284900147,
+            "lammps_vs_target_pct": 7.714099273502397,
+            "emu_vs_lammps_pct": 0.0001615493226283357
+          },
+          "VFE": {
+            "emulator": 0.583825,
+            "lammps": 0.583825,
+            "target": 0.58,
+            "emu_vs_target_pct": 0.6594827586207032,
+            "lammps_vs_target_pct": 0.6594827586207032,
+            "emu_vs_lammps_pct": 0.0
+          }
+        },
+        "mape": {
+          "emu_vs_target": 1.7999595476707952,
+          "lammps_vs_target": 1.4011556094710822,
+          "emu_vs_lammps": 0.5970771064707205,
+          "sum_lammps_vs_target": 12.61040048523974
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "fcc_intrinsic_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 25.0,
+          "sigma_abs": 12.5,
+          "unit": "mJ/m^2",
+          "evidence": "primary_single_crystal_experiment",
+          "source": "Bolling, Hays & Wiedersich, Acta Metallurgica 10, 185 (1962); stage-III deformation of zone-refined lead single crystals",
+          "doi": "https://doi.org/10.1016/0001-6160(62)90115-3",
+          "temperature": "4.2--273 K deformation study",
+          "geometry": "fcc intrinsic (111) a/6<112> fault; evaluated by explicit planar cut",
+          "uncertainty_basis": "50% objective sigma covers the indirect mechanical inference, temperature range, and observed 19.6% ANNNI-vs-explicit-slab mismatch",
+          "notes": "Explicit GSFE replaces ANNNI only after emulator/LAMMPS fidelity passes."
+        }
+      ]
+    },
+    {
+      "task_id": 16,
+      "family": "Zhou",
+      "metal": "Pd",
+      "structure": "fcc",
+      "path": {
+        "name": "fcc_111_112",
+        "plane": "(111)",
+        "direction": "[1 1 -2]",
+        "period_shift_over_a": [
+          0.5,
+          0.5,
+          -1.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "intrinsic (111) Shockley fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 3.8760727562369817,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          8.743944030808995,
+          32.47543022978678,
+          66.74060563427972,
+          106.2063066063059,
+          144.98632087136164,
+          177.65323824996818,
+          200.47703846940453,
+          211.6783722872875,
+          210.76604186351605,
+          198.1025269426792,
+          175.26192642164816,
+          145.6370610465738,
+          114.17357977094339,
+          86.1815106349443,
+          66.444176477517,
+          59.0578704380642
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          8.723059708602268,
+          32.22035938548977,
+          65.76800337747801,
+          103.88663830302211,
+          140.7534205422655,
+          171.3831177701484,
+          192.81987318417788,
+          203.92239456272736,
+          204.28673504532682,
+          193.72999805923217,
+          172.86889418731073,
+          144.25476134318356,
+          112.54973842190545,
+          83.3128943390013,
+          62.02738481412337,
+          53.88377032087407
+        ],
+        "gamma_usf_rigid_mJ_m2": 212.77077080449268,
+        "gamma_usf_relaxed_mJ_m2": 205.47577690935367,
+        "gamma_usf_fraction_of_period": 0.1777783587777165,
+        "gamma_isf_rigid_mJ_m2": 59.0578704380642,
+        "gamma_isf_relaxed_mJ_m2": 53.88377032087407,
+        "max_normal_force_residual_eV_A": 1.4059934245970969e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Pd/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "006b8be31192ec84c42e1825a27b75acd3460a8b1973e36b9bb982a8551df31b"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Pd/params.json",
+        "sha256": "1529fd52a71b43df15b8b3a29dac78159ad08f6084fa6f308864c6135a4e0685",
+        "selection": "rank 0 of RANKED.csv (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE); see campaign/franken_v3/",
+        "round": null
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Pd/results.json",
+        "sha256": "0921e7a809b8afd385fd1bffc69c0fe95bcd727cf8d3f8f433b2667a4dbf3203",
+        "properties": {
+          "a0": {
+            "emulator": 3.876073,
+            "lammps": 3.876073,
+            "target": 3.8762,
+            "emu_vs_target_pct": -0.00327640472627801,
+            "lammps_vs_target_pct": -0.00327640472627801,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -3.889684,
+            "lammps": -3.889684,
+            "target": -3.89,
+            "emu_vs_target_pct": 0.008123393316200642,
+            "lammps_vs_target_pct": 0.008123393316200642,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 233.061163,
+            "lammps": 232.632529,
+            "target": 234.1,
+            "emu_vs_target_pct": -0.4437577958137552,
+            "lammps_vs_target_pct": -0.6268564715933315,
+            "emu_vs_lammps_pct": 0.18425368190877048
+          },
+          "C12": {
+            "emulator": 176.308406,
+            "lammps": 175.935998,
+            "target": 176.1,
+            "emu_vs_target_pct": 0.1183452583759208,
+            "lammps_vs_target_pct": -0.09313003975013187,
+            "emu_vs_lammps_pct": 0.21167242874308118
+          },
+          "C44": {
+            "emulator": 71.350904,
+            "lammps": 71.352291,
+            "target": 71.2,
+            "emu_vs_target_pct": 0.21194382022471495,
+            "lammps_vs_target_pct": 0.21389185393257173,
+            "emu_vs_lammps_pct": -0.001943875915622712
+          },
+          "S100": {
+            "emulator": 2.078518,
+            "lammps": 2.078464,
+            "target": 2.139638,
+            "emu_vs_target_pct": -2.85655797849918,
+            "lammps_vs_target_pct": -2.859081769906885,
+            "emu_vs_lammps_pct": 0.0025980724227120844
+          },
+          "S110": {
+            "emulator": 2.227992,
+            "lammps": 2.227968,
+            "target": 2.207503,
+            "emu_vs_target_pct": 0.9281527590222971,
+            "lammps_vs_target_pct": 0.9270655577818094,
+            "emu_vs_lammps_pct": 0.0010772147535243752
+          },
+          "S111": {
+            "emulator": 1.903789,
+            "lammps": 1.903746,
+            "target": 1.876743,
+            "emu_vs_target_pct": 1.4411136740619201,
+            "lammps_vs_target_pct": 1.438822470631295,
+            "emu_vs_lammps_pct": 0.0022587046801419543
+          },
+          "VFE": {
+            "emulator": 1.703137,
+            "lammps": 1.703137,
+            "target": 1.7,
+            "emu_vs_target_pct": 0.1845294117647027,
+            "lammps_vs_target_pct": 0.1845294117647027,
+            "emu_vs_lammps_pct": 0.0
+          }
+        },
+        "mape": {
+          "emu_vs_target": 0.6884222773116633,
+          "lammps_vs_target": 0.7060863748225785,
+          "emu_vs_lammps": 0.04486710871376142,
+          "sum_lammps_vs_target": 6.3548
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 214.93,
+          "sigma_abs": 32.2395,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Su et al., J. Appl. Phys. 126, 105112 (2019), Table III, relaxed full gamma-surface",
+          "doi": "https://doi.org/10.1063/1.5115282",
+          "temperature": "0 K static",
+          "geometry": "fcc (111), leading a/6<112> partial path; atoms relaxed normal to fault",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        },
+        {
+          "name": "fcc_intrinsic_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 180.0,
+          "sigma_abs": 27.0,
+          "unit": "mJ/m^2",
+          "evidence": "experiment_compilation",
+          "source": "Hartford et al., Phys. Rev. B 58, 2487 (1998), Table I experimental column (compiled from Hirth & Lothe, Theory of Dislocations, 2nd ed.)",
+          "doi": "https://doi.org/10.1103/PhysRevB.58.2487",
+          "temperature": "ambient / source compilation",
+          "geometry": "fcc intrinsic (111) a/6<112> fault; evaluated by explicit planar cut",
+          "uncertainty_basis": "15% objective sigma (5 mJ/m^2 floor) covers experimental scatter and the ANNNI-vs-explicit-fault approximation",
+          "notes": "Direct experimental magnitude; no Tran-style rescaling is required. Explicit GSFE replaces ANNNI only after emulator/LAMMPS fidelity passes."
+        }
+      ]
+    },
+    {
+      "task_id": 17,
+      "family": "Zhou",
+      "metal": "Pt",
+      "structure": "fcc",
+      "path": {
+        "name": "fcc_111_112",
+        "plane": "(111)",
+        "direction": "[1 1 -2]",
+        "period_shift_over_a": [
+          0.5,
+          0.5,
+          -1.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "intrinsic (111) Shockley fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 3.9169685421237763,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          12.362514583617264,
+          49.16152431205017,
+          107.01339047855224,
+          177.60396652924624,
+          249.55269287671558,
+          312.7233980488674,
+          360.85721620805714,
+          391.07699777914416,
+          402.2226491379224,
+          394.0540672344667,
+          368.00725152508556,
+          328.87299734380366,
+          285.3848156832614,
+          247.72493282181847,
+          223.336302208178,
+          215.13822622526112
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          12.338081059782292,
+          48.71814908585125,
+          104.64714991384962,
+          170.73477218627212,
+          236.45954509466364,
+          294.2109211540643,
+          339.2306958221879,
+          368.42054532340495,
+          380.2251564045164,
+          374.86747329166684,
+          354.22378277622886,
+          321.5777582404205,
+          282.8184830375798,
+          247.15883062954651,
+          223.22663619699614,
+          215.07257996465566
+        ],
+        "gamma_usf_rigid_mJ_m2": 402.28000931384474,
+        "gamma_usf_relaxed_mJ_m2": 380.5278758410777,
+        "gamma_usf_fraction_of_period": 0.19141296751532352,
+        "gamma_isf_rigid_mJ_m2": 215.13822622526112,
+        "gamma_isf_relaxed_mJ_m2": 215.07257996465566,
+        "max_normal_force_residual_eV_A": 3.2063661222900965e-08,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Pt/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "5cffd450ce1ebd67a41f30650264a8b5b68ecc6159b2698ec36f526c9e68ba19"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Pt/params.json",
+        "sha256": "d84f3e6fca6613e37373f66d643e576917404433215d130d8f7b44384bb75101",
+        "selection": "ROUND 4: rank 39 of the LAMMPS-gated rounds/r4-Zhou-Pt/stage2_package pool (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE); promoted by agentic_work_optimization under guards/predicates.promotion_gate",
+        "round": 4
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Pt/results.json",
+        "sha256": "c4df5bca7baf2ffe1097ef325707c5a8bcb2e42c235d9b61d89274faf3c22f92",
+        "properties": {
+          "a0": {
+            "emulator": 3.916969,
+            "lammps": 3.916969,
+            "target": 3.9166,
+            "emu_vs_target_pct": 0.009421436960630745,
+            "lammps_vs_target_pct": 0.009421436960630745,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -5.835991,
+            "lammps": -5.835991,
+            "target": -5.84,
+            "emu_vs_target_pct": 0.0686472602739714,
+            "lammps_vs_target_pct": 0.0686472602739714,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 357.908472,
+            "lammps": 357.931566,
+            "target": 358.0,
+            "emu_vs_target_pct": -0.02556648044692249,
+            "lammps_vs_target_pct": -0.01911564245810747,
+            "emu_vs_lammps_pct": -0.0064520713437042215
+          },
+          "C12": {
+            "emulator": 253.953881,
+            "lammps": 253.766662,
+            "target": 254.0,
+            "emu_vs_target_pct": -0.018157086614174985,
+            "lammps_vs_target_pct": -0.09186535433070998,
+            "emu_vs_lammps_pct": 0.07377604233924112
+          },
+          "C44": {
+            "emulator": 77.308626,
+            "lammps": 77.265095,
+            "target": 77.4,
+            "emu_vs_target_pct": -0.11805426356589384,
+            "lammps_vs_target_pct": -0.17429586563307928,
+            "emu_vs_lammps_pct": 0.05633980000930761
+          },
+          "S100": {
+            "emulator": 2.602985,
+            "lammps": 2.602926,
+            "target": 2.885709,
+            "emu_vs_target_pct": -9.797384282337546,
+            "lammps_vs_target_pct": -9.799428840537969,
+            "emu_vs_lammps_pct": 0.002266679882555601
+          },
+          "S110": {
+            "emulator": 2.824963,
+            "lammps": 2.824805,
+            "target": 2.633479,
+            "emu_vs_target_pct": 7.271142089988186,
+            "lammps_vs_target_pct": 7.265142421868568,
+            "emu_vs_lammps_pct": 0.0055933064406173336
+          },
+          "S111": {
+            "emulator": 2.377726,
+            "lammps": 2.377644,
+            "target": 2.317107,
+            "emu_vs_target_pct": 2.6161502252593416,
+            "lammps_vs_target_pct": 2.6126113295588014,
+            "emu_vs_lammps_pct": 0.0034487921656865144
+          },
+          "VFE": {
+            "emulator": 1.34781,
+            "lammps": 1.34781,
+            "target": 1.35,
+            "emu_vs_target_pct": -0.1622222222222323,
+            "lammps_vs_target_pct": -0.1622222222222323,
+            "emu_vs_lammps_pct": 0.0
+          }
+        },
+        "mape": {
+          "emu_vs_target": 2.2318605941854335,
+          "lammps_vs_target": 2.2447500415382304,
+          "emu_vs_lammps": 0.016430743575679155,
+          "sum_lammps_vs_target": 20.202750373844072
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 297.92,
+          "sigma_abs": 44.688,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Su et al., J. Appl. Phys. 126, 105112 (2019), Table III, relaxed full gamma-surface",
+          "doi": "https://doi.org/10.1063/1.5115282",
+          "temperature": "0 K static",
+          "geometry": "fcc (111), leading a/6<112> partial path; atoms relaxed normal to fault",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        },
+        {
+          "name": "fcc_intrinsic_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 322.0,
+          "sigma_abs": 48.3,
+          "unit": "mJ/m^2",
+          "evidence": "experiment_compilation_supported_by_primary_DFT_supercell",
+          "source": "Li et al., Journal of Physics: Condensed Matter 28, 395001 (2016), Table III: experiment 322 and explicit-supercell DFT 308.0 mJ/m^2",
+          "doi": "https://doi.org/10.1088/0953-8984/28/39/395001",
+          "temperature": "experimental literature value; DFT corroboration at 0 K static",
+          "geometry": "fcc intrinsic (111) a/6<112> fault; evaluated by explicit planar cut",
+          "uncertainty_basis": "15% objective sigma covers source scatter and Li et al.'s documented >15% first-order-ANNNI error for Pt",
+          "notes": "Use explicit-fault validation for any final Pt claim; ANNNI is only the search surrogate. Explicit GSFE replaces ANNNI only after emulator/LAMMPS fidelity passes."
+        }
+      ]
+    },
+    {
+      "task_id": 18,
+      "family": "Zhou",
+      "metal": "Ta",
+      "structure": "bcc",
+      "path": {
+        "name": "bcc_110_111",
+        "plane": "(110)",
+        "direction": "[1 -1 1]",
+        "period_shift_over_a": [
+          0.5,
+          -0.5,
+          0.5
+        ],
+        "intrinsic_fraction": null,
+        "fault_kind": "unstable barrier; no intrinsic minimum expected"
+      },
+      "equilibrium": {
+        "a0_A": 3.2975521864975077,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.0625,
+          0.125,
+          0.1875,
+          0.25,
+          0.3125,
+          0.375,
+          0.4375,
+          0.5,
+          0.5625,
+          0.625,
+          0.6875,
+          0.75,
+          0.8125,
+          0.875,
+          0.9375,
+          1.0
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          42.51564498389435,
+          140.52491655935012,
+          229.51095748839867,
+          278.1647153434091,
+          308.109599739361,
+          338.3540455838822,
+          363.8874531500941,
+          373.8690536338622,
+          363.8874531500941,
+          338.3540455838822,
+          308.109599739361,
+          278.1647153434091,
+          229.51095748839867,
+          140.52491655935012,
+          42.51564498389435,
+          0.0
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          42.378938167035194,
+          138.9212980081879,
+          225.79273949049366,
+          273.8450602056325,
+          301.64058215529843,
+          326.9402081646434,
+          347.8059770417215,
+          356.0637536299656,
+          347.8059770417215,
+          326.9402081646434,
+          301.64058215529843,
+          273.8450602056325,
+          225.79273949049366,
+          138.9212980081879,
+          42.378938167035194,
+          0.0
+        ],
+        "gamma_usf_rigid_mJ_m2": 373.8690536338622,
+        "gamma_usf_relaxed_mJ_m2": 356.0637536299656,
+        "gamma_usf_fraction_of_period": 0.5,
+        "gamma_isf_rigid_mJ_m2": null,
+        "gamma_isf_relaxed_mJ_m2": null,
+        "max_normal_force_residual_eV_A": 1.218356448749074e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Ta/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "34d9a170795d7f2aad371edf8160f8ff28c0b740bd44267b4b00d65100b3f339"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Ta/params.json",
+        "sha256": "7ad692cae15d91ad58fa1e3ab26890809e99d07276cd65309a69c86afce0363f",
+        "selection": "rank 0 of RANKED.csv (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,S100,S110,S111,VFE); see campaign/franken_v3/",
+        "round": null
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Ta/results.json",
+        "sha256": "573945a657c65b17094d43a5ee5581bf1c3865ee4a3366e72ae2b0b5f513c740",
+        "properties": {
+          "a0": {
+            "emulator": 3.297552,
+            "lammps": 3.297552,
+            "target": 3.2976,
+            "emu_vs_target_pct": -0.0014556040756928677,
+            "lammps_vs_target_pct": -0.0014556040756928677,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -8.100423,
+            "lammps": -8.100424,
+            "target": -8.1,
+            "emu_vs_target_pct": -0.005222222222217508,
+            "lammps_vs_target_pct": -0.005234567901242544,
+            "emu_vs_lammps_pct": 1.2345032815911319e-05
+          },
+          "C11": {
+            "emulator": 266.280384,
+            "lammps": 265.421451,
+            "target": 266.32,
+            "emu_vs_target_pct": -0.014875337939308647,
+            "lammps_vs_target_pct": -0.33739448783418546,
+            "emu_vs_lammps_pct": 0.3236109955559078
+          },
+          "C12": {
+            "emulator": 158.167618,
+            "lammps": 157.920656,
+            "target": 158.16,
+            "emu_vs_target_pct": 0.004816641375826945,
+            "lammps_vs_target_pct": -0.15133029843196033,
+            "emu_vs_lammps_pct": 0.15638359556966147
+          },
+          "C44": {
+            "emulator": 87.370082,
+            "lammps": 87.322427,
+            "target": 87.36,
+            "emu_vs_target_pct": 0.011540750915747525,
+            "lammps_vs_target_pct": -0.04300938644688044,
+            "emu_vs_lammps_pct": 0.054573609137079745
+          },
+          "S100": {
+            "emulator": 2.945672,
+            "lammps": 2.94564,
+            "target": 2.958719,
+            "emu_vs_target_pct": -0.4409678648090545,
+            "lammps_vs_target_pct": -0.44204941395245173,
+            "emu_vs_lammps_pct": 0.0010863513531874907
+          },
+          "S110": {
+            "emulator": 2.797732,
+            "lammps": 2.797725,
+            "target": 2.804582,
+            "emu_vs_target_pct": -0.2442431706400463,
+            "lammps_vs_target_pct": -0.24449276220128752,
+            "emu_vs_lammps_pct": 0.00025020329017649227
+          },
+          "S111": {
+            "emulator": 3.249962,
+            "lammps": 3.248826,
+            "target": 3.233423,
+            "emu_vs_target_pct": 0.5115012789851454,
+            "lammps_vs_target_pct": 0.47636823267478634,
+            "emu_vs_lammps_pct": 0.03496647712126792
+          },
+          "VFE": {
+            "emulator": 3.098937,
+            "lammps": 3.098934,
+            "target": 3.1,
+            "emu_vs_target_pct": -0.03429032258065349,
+            "lammps_vs_target_pct": -0.03438709677420108,
+            "emu_vs_lammps_pct": 9.680748283039408e-05
+          }
+        },
+        "mape": {
+          "emu_vs_target": 0.14099035483818811,
+          "lammps_vs_target": 0.19285798336585425,
+          "emu_vs_lammps": 0.06344226494921414,
+          "sum_lammps_vs_target": 1.7357
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 724.46,
+          "sigma_abs": 108.669,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Wang et al., Comput. Mater. Sci. 192, 110364 (2021), Table 4 DFT column (DFT curves from Xu et al.)",
+          "doi": "https://doi.org/10.1016/j.commatsci.2021.110364",
+          "temperature": "0 K static",
+          "geometry": "bcc (110)<111>, full a/2<111> period",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "task_id": 19,
+      "family": "Zhou",
+      "metal": "Ti",
+      "structure": "hcp",
+      "path": {
+        "name": "hcp_0001_10m10",
+        "plane": "(0001)",
+        "direction": "[1 -1 0 0]",
+        "period_shift_over_a": [
+          0.0,
+          1.7320508075688772,
+          0.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "basal I2 intrinsic fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 2.940079122153117,
+        "c_over_a": 1.6292186615101463
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          9.894858864942899,
+          36.21252952209562,
+          73.43032254476482,
+          115.55835582883185,
+          156.63864931318184,
+          191.6485409921448,
+          217.43604343754564,
+          232.71525769751142,
+          236.90532897293085,
+          229.40148779640975,
+          210.43406517657294,
+          182.3677454772278,
+          149.83286945108253,
+          118.84180095145388,
+          95.81887843928992,
+          86.89389672474175
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          9.850400458488402,
+          35.658704491027756,
+          71.33284060708817,
+          110.76937576473283,
+          148.41036828859197,
+          179.85155444723443,
+          202.52526126154427,
+          215.70875487656005,
+          219.3939972224058,
+          213.3681258193017,
+          197.78688512087743,
+          174.20096473357287,
+          145.84413986724996,
+          117.55027846352165,
+          95.58419165597536,
+          86.83507794530934
+        ],
+        "gamma_usf_rigid_mJ_m2": 237.0227091803954,
+        "gamma_usf_relaxed_mJ_m2": 219.46451622420767,
+        "gamma_usf_fraction_of_period": 0.18498931447925723,
+        "gamma_isf_rigid_mJ_m2": 86.89389672474175,
+        "gamma_isf_relaxed_mJ_m2": 86.83507794530934,
+        "max_normal_force_residual_eV_A": 1.0323268121725187e-06,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Ti/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "45f15092af4a9113bbb3359ae512581a387d037b1dd2f7b9f524c7f3572d544f"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Ti/params.json",
+        "sha256": "0c574cb712088ff7556d3b524b9ccdd7b3aae2b0dd8dfb50608b4597269a6103",
+        "selection": "ROUND 7: rank 0 of the LAMMPS-gated rounds/r7-Zhou-Ti/stage2_package pool (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,B,S0001,S10m10,VFE); promoted by agentic_work_optimization under guards/predicates.promotion_gate",
+        "round": 7
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Ti/results.json",
+        "sha256": "bd2d26e7de6c3171b07217d8f75d9f13d99ef7e97509f706cd9e871b390f78a6",
+        "properties": {
+          "a0": {
+            "emulator": 2.938852,
+            "lammps": 2.940076,
+            "target": 2.941166,
+            "emu_vs_target_pct": -0.0786762800875622,
+            "lammps_vs_target_pct": -0.03706013193407089,
+            "emu_vs_lammps_pct": -0.041631576870805855
+          },
+          "E_coh": {
+            "emulator": -4.864665,
+            "lammps": -4.865807,
+            "target": -4.85,
+            "emu_vs_target_pct": -0.3023711340206171,
+            "lammps_vs_target_pct": -0.32591752577320765,
+            "emu_vs_lammps_pct": 0.023469899237693614
+          },
+          "C11": {
+            "emulator": 176.096723,
+            "lammps": 175.529262,
+            "target": 176.1,
+            "emu_vs_target_pct": -0.001860874503121572,
+            "lammps_vs_target_pct": -0.3240988074957443,
+            "emu_vs_lammps_pct": 0.32328569808492025
+          },
+          "C12": {
+            "emulator": 86.118305,
+            "lammps": 85.67233,
+            "target": 86.9,
+            "emu_vs_target_pct": -0.8995339470655915,
+            "lammps_vs_target_pct": -1.4127387802071385,
+            "emu_vs_lammps_pct": 0.5205589716072905
+          },
+          "C44": {
+            "emulator": 50.63982,
+            "lammps": 50.600865,
+            "target": 50.8,
+            "emu_vs_target_pct": -0.31531496062991515,
+            "lammps_vs_target_pct": -0.39199803149605966,
+            "emu_vs_lammps_pct": 0.07698484996254788
+          },
+          "B": {
+            "emulator": 112.5884055063843,
+            "lammps": 112.142912,
+            "target": 109.967,
+            "emu_vs_target_pct": 2.3838110582122876,
+            "lammps_vs_target_pct": 1.978695426809858,
+            "emu_vs_lammps_pct": 0.39725516168539443
+          },
+          "S0001": {
+            "emulator": 1.979226,
+            "lammps": 1.98021,
+            "target": 1.993743,
+            "emu_vs_target_pct": -0.7281279482862191,
+            "lammps_vs_target_pct": -0.6787735430293682,
+            "emu_vs_lammps_pct": -0.04969169936522368
+          },
+          "S10m10": {
+            "emulator": 2.063498,
+            "lammps": 2.064229,
+            "target": 2.059817,
+            "emu_vs_target_pct": 0.17870519565574358,
+            "lammps_vs_target_pct": 0.21419378517607657,
+            "emu_vs_lammps_pct": -0.035412737637153496
+          },
+          "VFE": {
+            "emulator": 2.110662,
+            "lammps": 2.107452,
+            "target": 2.03,
+            "emu_vs_target_pct": 3.9734975369458247,
+            "lammps_vs_target_pct": 3.815369458128083,
+            "emu_vs_lammps_pct": 0.15231663639314952
+          }
+        },
+        "mape": {
+          "emu_vs_target": 0.9846554372674314,
+          "lammps_vs_target": 1.019871721116623,
+          "emu_vs_lammps": 0.18006747009379773,
+          "sum_lammps_vs_target": 9.178845490049607
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 411.0,
+          "sigma_abs": 61.65,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Yu et al., Metals 12, 1607 (2022), pure HCP-Ti GSFE",
+          "doi": "https://doi.org/10.3390/met12101607",
+          "temperature": "0 K static",
+          "geometry": "hcp (0001)<1-100>, first barrier preceding basal intrinsic fault",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        },
+        {
+          "name": "hcp_basal_intrinsic_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 309.0,
+          "sigma_abs": 46.0,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Yu et al., Metals 12, 1607 (2022), pure HCP-Ti GSFE",
+          "doi": "https://doi.org/10.3390/met12101607",
+          "temperature": "0 K static",
+          "geometry": "hcp (0001)<1-100> intrinsic endpoint",
+          "uncertainty_basis": "15% objective sigma for functional/protocol scatter",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "task_id": 20,
+      "family": "Zhou",
+      "metal": "W",
+      "structure": "bcc",
+      "path": {
+        "name": "bcc_110_111",
+        "plane": "(110)",
+        "direction": "[1 -1 1]",
+        "period_shift_over_a": [
+          0.5,
+          -0.5,
+          0.5
+        ],
+        "intrinsic_fraction": null,
+        "fault_kind": "unstable barrier; no intrinsic minimum expected"
+      },
+      "equilibrium": {
+        "a0_A": 3.1614886590429063,
+        "c_over_a": null
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.0625,
+          0.125,
+          0.1875,
+          0.25,
+          0.3125,
+          0.375,
+          0.4375,
+          0.5,
+          0.5625,
+          0.625,
+          0.6875,
+          0.75,
+          0.8125,
+          0.875,
+          0.9375,
+          1.0
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          104.07909365955301,
+          381.50648920626503,
+          740.4102414888721,
+          1096.5996775879378,
+          1426.5531030772424,
+          1733.4740746839825,
+          1983.8754607059154,
+          2086.9030253420037,
+          1983.8754607059154,
+          1733.4740746839825,
+          1426.5531030772424,
+          1096.5996775879378,
+          740.4102414888721,
+          381.50648920626503,
+          104.07909365955301,
+          0.0
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          104.06851655848892,
+          380.5648380554322,
+          717.4529680663007,
+          1017.9102008394,
+          1312.8851026349193,
+          1621.9090579112965,
+          1882.8111960861909,
+          1985.964705924793,
+          1882.8111960861909,
+          1621.9090579112965,
+          1312.8851026346617,
+          1017.9102008394,
+          717.4529680663007,
+          380.5648380554322,
+          104.06851655848892,
+          0.0
+        ],
+        "gamma_usf_rigid_mJ_m2": 2086.9030253420037,
+        "gamma_usf_relaxed_mJ_m2": 1985.964705924793,
+        "gamma_usf_fraction_of_period": 0.5,
+        "gamma_isf_rigid_mJ_m2": null,
+        "gamma_isf_relaxed_mJ_m2": null,
+        "max_normal_force_residual_eV_A": 8.46068564688123e-09,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/W/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "b79e20cb9c27dde588e4106de55895511ff795f5c8058ad06b52600287d725b5"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/W/params.json",
+        "sha256": "7ca8025cb22ae56738e8fb0785c1bea55b93f9d3b6f8d10aef785fdf218817ac",
+        "selection": "ROUND 3: rank 0 of RANKED.csv over the merged r1+r2+r3 top-100. This candidate sits EXACTLY on the r3 Fn3 ceiling (4.00123) and F2 floor (-0.44084), as do all 100 merged top candidates -- the round-4 box releases both walls.",
+        "round": 3
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/W/results.json",
+        "sha256": "fe369faa536af6adbe1b4d3deb706b061d188e339f844b0a4698a74b87ee2594",
+        "properties": {
+          "a0": {
+            "emulator": 3.161489,
+            "lammps": 3.161489,
+            "target": 3.1615,
+            "emu_vs_target_pct": -0.00034793610628515865,
+            "lammps_vs_target_pct": -0.00034793610628515865,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "E_coh": {
+            "emulator": -8.902011,
+            "lammps": -8.902011,
+            "target": -8.9,
+            "emu_vs_target_pct": -0.02259550561797237,
+            "lammps_vs_target_pct": -0.02259550561797237,
+            "emu_vs_lammps_pct": 0.0
+          },
+          "C11": {
+            "emulator": 531.959173,
+            "lammps": 530.551741,
+            "target": 532.55,
+            "emu_vs_target_pct": -0.11094301004600324,
+            "lammps_vs_target_pct": -0.3752246737395478,
+            "emu_vs_lammps_pct": 0.26527704863378665
+          },
+          "C12": {
+            "emulator": 205.106085,
+            "lammps": 204.875415,
+            "target": 204.95,
+            "emu_vs_target_pct": 0.07615759941450045,
+            "lammps_vs_target_pct": -0.0363918028787435,
+            "emu_vs_lammps_pct": 0.11259037596092408
+          },
+          "C44": {
+            "emulator": 163.096204,
+            "lammps": 163.076321,
+            "target": 163.13,
+            "emu_vs_target_pct": -0.020717219395571185,
+            "lammps_vs_target_pct": -0.03290565806411344,
+            "emu_vs_lammps_pct": 0.012192450674670905
+          },
+          "S100": {
+            "emulator": 3.40647,
+            "lammps": 3.406463,
+            "target": 3.860382,
+            "emu_vs_target_pct": -11.758214601560153,
+            "lammps_vs_target_pct": -11.758395930765401,
+            "emu_vs_lammps_pct": 0.00020549173732667191
+          },
+          "S110": {
+            "emulator": 3.189222,
+            "lammps": 3.189209,
+            "target": 3.151984,
+            "emu_vs_target_pct": 1.1814146264701813,
+            "lammps_vs_target_pct": 1.1810021878283596,
+            "emu_vs_lammps_pct": 0.0004076245865366853
+          },
+          "S111": {
+            "emulator": 3.655861,
+            "lammps": 3.654321,
+            "target": 3.383545,
+            "emu_vs_target_pct": 8.048245257562705,
+            "lammps_vs_target_pct": 8.002730863635628,
+            "emu_vs_lammps_pct": 0.04214189174951721
+          },
+          "VFE": {
+            "emulator": 3.849623,
+            "lammps": 3.849623,
+            "target": 3.85,
+            "emu_vs_target_pct": -0.009792207792215422,
+            "lammps_vs_target_pct": -0.009792207792215422,
+            "emu_vs_lammps_pct": 0.0
+          }
+        },
+        "mape": {
+          "emu_vs_target": 2.3587142182183984,
+          "lammps_vs_target": 2.3799318629364743,
+          "emu_vs_lammps": 0.04809054259364024,
+          "sum_lammps_vs_target": 21.4194
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored (derived). ROUND 3: rank 0 of RANKED.csv over the merged r1+r2+r3 top-100. This candidate sits EXACTLY on the r3 Fn3 ceiling (4.00123) and F2 floor (-0.44084), as do all 100 merged top candidates -- the round-4 box releases both walls."
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 1772.74,
+          "sigma_abs": 265.911,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Wang et al., Comput. Mater. Sci. 192, 110364 (2021), Table 4 DFT column (DFT curves from Xu et al.)",
+          "doi": "https://doi.org/10.1016/j.commatsci.2021.110364",
+          "temperature": "0 K static",
+          "geometry": "bcc (110)<111>, full a/2<111> period",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "task_id": 21,
+      "family": "Zhou",
+      "metal": "Zr",
+      "structure": "hcp",
+      "path": {
+        "name": "hcp_0001_10m10",
+        "plane": "(0001)",
+        "direction": "[1 -1 0 0]",
+        "period_shift_over_a": [
+          0.0,
+          1.7320508075688772,
+          0.0
+        ],
+        "intrinsic_fraction": 0.3333333333333333,
+        "fault_kind": "basal I2 intrinsic fault and preceding unstable barrier"
+      },
+      "equilibrium": {
+        "a0_A": 3.2251953640628686,
+        "c_over_a": 1.630883774876068
+      },
+      "emulator": {
+        "fractions_of_period": [
+          0.0,
+          0.020833333333333332,
+          0.041666666666666664,
+          0.0625,
+          0.08333333333333333,
+          0.10416666666666666,
+          0.125,
+          0.14583333333333331,
+          0.16666666666666666,
+          0.1875,
+          0.20833333333333331,
+          0.22916666666666666,
+          0.25,
+          0.2708333333333333,
+          0.29166666666666663,
+          0.3125,
+          0.3333333333333333
+        ],
+        "gamma_rigid_mJ_m2": [
+          0.0,
+          8.619041165331154,
+          33.96839716090885,
+          73.15923526334149,
+          119.84449383165648,
+          165.88982629787705,
+          204.8806595860528,
+          233.486051192818,
+          250.3855815594574,
+          254.6355573766245,
+          245.18009559596263,
+          221.8113693798065,
+          187.20388585731027,
+          148.0059508902416,
+          113.05245927646301,
+          89.66692237657402,
+          81.5717071790249
+        ],
+        "gamma_relaxed_mJ_m2": [
+          0.0,
+          8.574230863399894,
+          33.38418569892679,
+          71.06610869751675,
+          115.76633717217285,
+          160.3250670620313,
+          198.52269106061365,
+          226.57301645158347,
+          242.81683124533257,
+          246.36313504632597,
+          236.5490869644757,
+          213.87995148569357,
+          181.48170753134693,
+          145.20462741972318,
+          112.31842890580825,
+          89.61672818044771,
+          81.57028968415761
+        ],
+        "gamma_usf_rigid_mJ_m2": 254.8826954552404,
+        "gamma_usf_relaxed_mJ_m2": 246.73068354649553,
+        "gamma_usf_fraction_of_period": 0.18261322729385357,
+        "gamma_isf_rigid_mJ_m2": 81.5717071790249,
+        "gamma_isf_relaxed_mJ_m2": 81.57028968415761,
+        "max_normal_force_residual_eV_A": 2.2168143138830366e-07,
+        "full_period_closure_mJ_m2": 0.0
+      },
+      "potential": {
+        "path": "paper_quality_v3/Zhou/Zr/lammps_sims/best_run/work_0/b0/POT.eam.alloy",
+        "sha256": "aed05b78b26c1fdc7e5f6141cd2c05f25d12141a06f39cd00f5bdcc4c0a4ed68"
+      },
+      "params": {
+        "path": "paper_quality_v3/Zhou/Zr/params.json",
+        "sha256": "a3b4000eaf2eadf51e5a86324c32d776f94a426de5a2ff96a6fe04f27cebebba",
+        "selection": "ROUND 9: rank 1 of the LAMMPS-gated rounds/r9-Zhou-Zr/stage2_package pool (LAMMPS-vs-franken_v3-target sum |%err| over a0,E_coh,C11,C12,C44,B,S0001,S10m10,VFE); promoted by agentic_work_optimization under guards/predicates.promotion_gate",
+        "round": 9
+      },
+      "original_nine_property_validation": {
+        "path": "paper_quality_v3/Zhou/Zr/results.json",
+        "sha256": "54e6010728e0f15a4f28e086749fb500b43edc8b982b738dfdabfeb7e05ea821",
+        "properties": {
+          "a0": {
+            "emulator": 3.225927,
+            "lammps": 3.225195,
+            "target": 3.227331,
+            "emu_vs_target_pct": -0.04350343983929634,
+            "lammps_vs_target_pct": -0.06618472043927746,
+            "emu_vs_lammps_pct": 0.02269630208406552
+          },
+          "E_coh": {
+            "emulator": -6.254854,
+            "lammps": -6.25684,
+            "target": -6.25,
+            "emu_vs_target_pct": -0.07766399999999862,
+            "lammps_vs_target_pct": -0.10944000000000641,
+            "emu_vs_lammps_pct": 0.0317412623624783
+          },
+          "C11": {
+            "emulator": 143.532301,
+            "lammps": 142.835611,
+            "target": 155.4,
+            "emu_vs_target_pct": -7.636871943371953,
+            "lammps_vs_target_pct": -8.08519240669241,
+            "emu_vs_lammps_pct": 0.4877565161253727
+          },
+          "C12": {
+            "emulator": 70.11377,
+            "lammps": 69.620549,
+            "target": 67.2,
+            "emu_vs_target_pct": 4.335967261904761,
+            "lammps_vs_target_pct": 3.6020074404761813,
+            "emu_vs_lammps_pct": 0.7084416987289277
+          },
+          "C44": {
+            "emulator": 37.01926,
+            "lammps": 37.015758,
+            "target": 36.3,
+            "emu_vs_target_pct": 1.9814325068870677,
+            "lammps_vs_target_pct": 1.9717851239669448,
+            "emu_vs_lammps_pct": 0.009460835571716664
+          },
+          "B": {
+            "emulator": 96.24213847204413,
+            "lammps": 95.801022,
+            "target": 97.344,
+            "emu_vs_target_pct": -1.1319254683964721,
+            "lammps_vs_target_pct": -1.5850776627218843,
+            "emu_vs_lammps_pct": 0.46045069544678674
+          },
+          "S0001": {
+            "emulator": 1.886831,
+            "lammps": 1.887473,
+            "target": 1.90177,
+            "emu_vs_target_pct": -0.7855313734047775,
+            "lammps_vs_target_pct": -0.7517733479863499,
+            "emu_vs_lammps_pct": -0.034013731587155496
+          },
+          "S10m10": {
+            "emulator": 1.97242,
+            "lammps": 1.973022,
+            "target": 1.960233,
+            "emu_vs_target_pct": 0.6217118067087011,
+            "lammps_vs_target_pct": 0.652422441617918,
+            "emu_vs_lammps_pct": -0.030511570575492385
+          },
+          "VFE": {
+            "emulator": 1.986357,
+            "lammps": 1.974935,
+            "target": 1.94,
+            "emu_vs_target_pct": 2.3895360824742258,
+            "lammps_vs_target_pct": 1.8007731958762971,
+            "emu_vs_lammps_pct": 0.5783481481668926
+          }
+        },
+        "mape": {
+          "emu_vs_target": 2.1115715425541395,
+          "lammps_vs_target": 2.0694062599752523,
+          "emu_vs_lammps": 0.2626023067387654,
+          "sum_lammps_vs_target": 18.62465633977727
+        },
+        "note": "targets = FRANKEN v3 (0 K exp; Tran-scaled PBE surfaces); B unscored for cubic (derived); hcp c_over_a not LAMMPS-measured"
+      },
+      "literature_targets": [
+        {
+          "name": "unstable_stacking_fault_energy",
+          "prediction_key": "gamma_usf_explicit",
+          "value": 271.0,
+          "sigma_abs": 40.65,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Liyanage et al., J. Nucl. Mater. 602, 155341 (2024), Table 1 DFT",
+          "doi": "https://doi.org/10.1016/j.jnucmat.2024.155341",
+          "temperature": "0 K static",
+          "geometry": "hcp basal <a> GSFE, first unstable barrier",
+          "uncertainty_basis": "15% objective sigma (20 mJ/m^2 floor) covers functional, magnetic, cell-size and relaxation-protocol scatter; printed DFT precision is not treated as experimental uncertainty",
+          "notes": ""
+        },
+        {
+          "name": "hcp_basal_I2_stacking_fault_energy",
+          "prediction_key": "gamma_isf_explicit",
+          "value": 215.0,
+          "sigma_abs": 32.0,
+          "unit": "mJ/m^2",
+          "evidence": "primary_DFT",
+          "source": "Liyanage et al., J. Nucl. Mater. 602, 155341 (2024), Table 1",
+          "doi": "https://doi.org/10.1016/j.jnucmat.2024.155341",
+          "temperature": "0 K static",
+          "geometry": "hcp basal I2 endpoint",
+          "uncertainty_basis": "15% objective sigma for functional/protocol scatter",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}

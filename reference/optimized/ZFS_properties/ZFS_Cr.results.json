@@ -1,0 +1,80 @@
+{
+ "metal": "Cr",
+ "structure": "bcc",
+ "variant": "ZFS_Cr_xdens",
+ "lammps_worst_over_tol": 0.9671192955636846,
+ "lammps_pass": true,
+ "phase_margin_lammps_eV": 0.04543331044399945,
+ "terms": {
+  "a0": {
+   "target": 2.87,
+   "lammps": 2.89258443157799,
+   "emulator": 2.8925844315942753,
+   "lammps_err_pct": 0.7869139922644581,
+   "fidelity_pct": -5.629981008172649e-10
+  },
+  "E_coh": {
+   "target": -4.1,
+   "lammps": -4.04596176958777,
+   "emulator": -4.045961769588006,
+   "lammps_err_pct": 1.3180056198104877,
+   "fidelity_pct": 5.839290460332027e-12
+  },
+  "C11": {
+   "target": 350.0,
+   "lammps": 353.36660420450534,
+   "emulator": 353.36569523259885,
+   "lammps_err_pct": 0.9618869155729531,
+   "fidelity_pct": 0.00025723263993831727
+  },
+  "C12": {
+   "target": 67.8,
+   "lammps": 71.07853441196089,
+   "emulator": 71.08040620577844,
+   "lammps_err_pct": 4.835596477818423,
+   "fidelity_pct": -0.002633347102910634
+  },
+  "C44": {
+   "target": 100.8,
+   "lammps": 95.93333145088383,
+   "emulator": 95.92357706635809,
+   "lammps_err_pct": -4.828044195551756,
+   "fidelity_pct": 0.010168912403034087
+  },
+  "S100": {
+   "target": 2.563979,
+   "lammps": 2.3904982006531,
+   "emulator": 2.3933450915496084,
+   "lammps_err_pct": -6.766077231790894,
+   "fidelity_pct": -0.11895028872184937
+  },
+  "S110": {
+   "target": 2.259771,
+   "lammps": 2.10687771428245,
+   "emulator": 2.107691761048529,
+   "lammps_err_pct": -6.7658752022904185,
+   "fidelity_pct": -0.03862266680181602
+  },
+  "S111": {
+   "target": 2.425241,
+   "lammps": 2.5855026134249903,
+   "emulator": 2.630476442984441,
+   "lammps_err_pct": 6.608069607308721,
+   "fidelity_pct": -1.7097218140613712
+  },
+  "VFE": {
+   "target": 2.27,
+   "lammps": 2.2566095262805,
+   "emulator": 2.2566095268214212,
+   "lammps_err_pct": -0.5898887101101261,
+   "fidelity_pct": -2.3970522116112454e-08
+  },
+  "SFE": {
+   "target": 1630.0,
+   "lammps": 1569.4862904762701,
+   "emulator": 1569.4962990710458,
+   "lammps_err_pct": -3.712497516793243,
+   "fidelity_pct": -0.0006376947038072584
+  }
+ }
+}

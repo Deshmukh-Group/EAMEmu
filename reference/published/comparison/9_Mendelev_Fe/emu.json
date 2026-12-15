@@ -1,0 +1,53 @@
+{
+ "pot": {
+  "family": "Mendelev",
+  "metal": "Fe",
+  "structure": "bcc",
+  "fmt": "fs",
+  "file": "Fe_mm.eam.fs",
+  "csv": "eam_mendelev.csv",
+  "id": 9,
+  "name": "Mendelev_Fe"
+ },
+ "published": {
+  "rep_a0": 2.8553,
+  "rep_E_coh": -4.013,
+  "rep_C11": 243.0,
+  "rep_C12": 145.0,
+  "rep_C44": 116.0,
+  "rep_VFE": 1.73,
+  "rep_VFE_source": "Malerba 2010 Table 2 for Mendelev 2003 (unrelaxed fit value)",
+  "rep_source": "Mendelev2003"
+ },
+ "variants": {
+  "family_class": {
+   "a0": 2.855324860793764,
+   "E_coh": -4.122435102061062,
+   "a0_newton_iters": 2,
+   "r_cut": 5.3,
+   "r_cut_over_a0": 1.8561810856529406,
+   "C11": 243.40255684760973,
+   "C12": 145.03866197451669,
+   "C44": 116.05100941759096,
+   "surf_layers": 15,
+   "S100": 1.7852539456068843,
+   "S110": 1.650588078457766,
+   "S111": 1.9986661741161427,
+   "surf_s": 9.33918023109436,
+   "VFE": 1.7129317915250795,
+   "VFE_L": 6,
+   "VFE_unrelaxed": 1.8363596845267693,
+   "VFE_max_force": 2.4320940464590377e-05,
+   "VFE_s": 4.594757556915283,
+   "SFE_L8": 664.7647477041982,
+   "USF_L8": 664.7647477041982,
+   "SFE_L8_force": 1.3608512267017324e-11,
+   "SFE_L16": 664.0102394589427,
+   "USF_L16": 664.0102394589427,
+   "SFE_L16_force": 3.854236337496027e-11,
+   "SFE": 663.2557312136872,
+   "SFE_observable": "gamma_usf",
+   "seconds": 66.79313039779663
+  }
+ }
+}
