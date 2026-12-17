@@ -2,7 +2,7 @@
 
 EAMEmu is a physics-based differentiable PyTorch emulator for embedded-atom method (EAM) interatomic potentials. This repository provides the nine EAM functional-form implementations used in the study, their shared crystal and property-evaluation routines, and all 19 optimized single-element LAMMPS potentials reported in **Tables 4-7** of the main manuscript and **Tables S60-S78** of the Supporting Information.
 
-The `cdhm_` filename prefix identifies potentials parameterized by the Computational Design of Hierarchical Materials (CDHM) group using EAMEmu, distinguishing them from the original published Zhou-Johnson-Wadley (ZJW) and Zhou-Foster-Sills (ZFS) parameter sets.
+The `cdhm_` filename prefix identifies potentials parameterized by the Computational Design of Hybrid Materials (CDHM) group using EAMEmu, distinguishing them from the original published Zhou-Johnson-Wadley (ZJW) and Zhou-Foster-Sills (ZFS) parameter sets.
 
 ## Optimized Potentials (19 Single-Element Sets)
 
